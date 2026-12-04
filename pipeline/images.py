@@ -82,12 +82,14 @@ def gen_clip(img_path, motion, out_path):
 
 def ensure_images(story, cache_dir):
     os.makedirs(cache_dir, exist_ok=True)
-    ch = story.get("character", ""); n = 0
+    ch = story.get("character", ""); n = 0; cast = story.get("cast", {})
     for k, sc in enumerate(story["scenes"]):
         shots = sc.get("shots") or ([{"prompt": sc["prompt"], "move": "push"}] if sc.get("prompt") else [])
         for j, sh in enumerate(shots):
-            use_char = ch and "industrialist" in sh["prompt"]
-            full = f"{sh['prompt']}. {ch}. {STYLE}" if use_char else f"{sh['prompt']}. {STYLE}"
+            pr_ = sh["prompt"]
+            for tag, desc in cast.items(): pr_ = pr_.replace(tag, desc)
+            use_char = ch and "industrialist" in pr_
+            full = f"{pr_}, Italy in the 1950s and 1960s. {ch + '. ' if use_char else ''}{STYLE}"
             key = hashlib.sha1(f"{full}|{k}|{j}".encode()).hexdigest()[:10]
             p = os.path.join(cache_dir, f"{story['id']}_{k:02d}_{j}_{key}.jpg")
             if not os.path.exists(p):

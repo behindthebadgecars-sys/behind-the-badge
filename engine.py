@@ -1061,11 +1061,25 @@ def audio(story, tl, total, path):
     tt = T(0.6); kick = np.sin(2 * np.pi * (45 + 100 * np.exp(-tt * 28)) * tt) * np.exp(-tt * 7)
     hat = rs.randn(int(.04 * SR)) * np.exp(-T(.04) * 110) * 0.18
     beat = 60 / 92
-    for b in range(int(total / beat * 2) + 1):
-        if b % 2 == 0: put(a, kick * 0.6, b * beat / 2)
-        else: put(a, hat, b * beat / 2)
+    film = story.get("mode") == "film"
+    if film:
+        # cinematic bed: slow overlapping chords (Am - F - C - G), no percussion
+        chords = [(220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (196.0, 261.6, 329.6), (196.0, 246.9, 293.7)]
+        L = 4.0
+        for c in range(int(total / L) + 2):
+            x = T(L + 1.5); env = np.minimum(1, x / 1.2) * np.minimum(1, np.maximum(0, (L + 1.5 - x)) / 1.5)
+            tone = 0
+            for f in chords[c % 4]:
+                tone = tone + np.sin(2 * np.pi * f * x) + 0.6 * np.sin(2 * np.pi * f * 1.003 * x) + 0.25 * np.sin(2 * np.pi * f * 2 * x)
+            tone = tone + 0.8 * np.sin(2 * np.pi * chords[c % 4][0] / 2 * x)        # soft bass note
+            trem = 0.85 + 0.15 * np.sin(2 * np.pi * 0.25 * x)
+            put(a, tone * env * trem * 0.022, c * L)
+    else:
+        for b in range(int(total / beat * 2) + 1):
+            if b % 2 == 0: put(a, kick * 0.6, b * beat / 2)
+            else: put(a, hat, b * beat / 2)
     pad_notes = [(55, 65.4, 82.4), (49, 61.7, 73.4), (43.6, 55, 65.4), (49, 58.3, 73.4)]
-    for bar in range(int(total / (beat * 4)) + 1):
+    for bar in range(0 if film else int(total / (beat * 4)) + 1):
         x = T(beat * 4); env = np.minimum(1, x * 3) * np.minimum(1, (beat * 4 - x) * 3)
         tone = sum(np.sin(2 * np.pi * f * x) + 0.4 * np.sin(4 * np.pi * f * x) for f in pad_notes[bar % 4])
         put(a, tone * env * 0.05, bar * beat * 4)
@@ -1090,13 +1104,11 @@ def audio(story, tl, total, path):
         return out
     W1 = whoosh()
     if story.get("mode") == "film":
-        soft = whoosh(0.9) * 0.35
+        xb = T(2.5); boom = np.sin(2 * np.pi * (42 + 30 * np.exp(-xb * 6)) * xb) * np.minimum(1, xb * 40) * np.exp(-xb * 1.6) * 0.5
         for k, (s0, d0) in enumerate(tl):
             sc = story["scenes"][k]
-            if k < len(tl) - 1: put(a, soft, s0 + d0 - FILM_TR)
             rt = film_reveal_time(sc, d0)
-            if rt is not None: put(a, impact() * (1.0 if sc["visual"] in ("clutch_reveal", "faceoff", "hero") else 0.6), s0 + rt)
-            if sc["visual"] == "coins": put(a, sparkle(), s0 + 0.4)
+            if rt is not None and sc.get("big"): put(a, boom, s0 + rt)
         tl_iter = []
     else:
         tl_iter = tl
