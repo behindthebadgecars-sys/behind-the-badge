@@ -1,94 +1,124 @@
 {
- "caption": "The first gas station was a pharmacy. #behindthebadge #berthabenz #carstory #cartok #carhistory",
+ "id": "S08",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "The first road trip in history was a secret. #behindthebadge #berthabenz #carstory #cartok #carhistory",
  "sources": [
   "britannica.com Bertha Benz",
   "dpma.de Bertha Benz",
-  "wikipedia Bertha Benz Memorial Route"
+  "wikipedia Bertha Benz Memorial Route",
+  "mercedes-benz-publicarchive.com Bertha Benz 1888"
  ],
+ "cast": {
+  "{B}": "Bertha, a determined German woman in her late 30s with dark hair in a bun and a long dark green 1880s travel dress",
+  "{E1}": "Eugen, a 15-year-old boy with short brown hair, a cap and a brown jacket",
+  "{R}": "Richard, a 14-year-old boy with blond hair and a grey jacket"
+ },
  "scenes": [
   {
-   "visual": "slam",
-   "text": "The first road trip in history was made in secret. By a mom.",
-   "cam": "push",
-   "big": "THE SECRET ROAD TRIP",
-   "sfx": "impact"
+   "text": "The first long road trip in history was a secret. And it was driven by a mom.",
+   "shots": [
+    {
+     "prompt": "{B} at dawn quietly pushing an early three-wheeled motor car out of a barn with {E1} and {R}",
+     "move": "push",
+     "video": "the three push the car out of the barn in the morning mist"
+    }
+   ],
+   "big": "A SECRET",
+   "sync": "secret."
   },
   {
-   "visual": "hills_year",
-   "text": "Germany, August 1888.",
-   "cam": "panr",
+   "text": "Germany, August 1888. Her husband Carl has built a motor car. But nobody wants to buy it.",
+   "shots": [
+    {
+     "prompt": "a lonely early three-wheeled motor car in an empty workshop, dusty window light, 1888",
+     "move": "push"
+    }
+   ],
    "year": "1888",
-   "place": "MANNHEIM",
-   "bg": "sunset"
+   "place": "GERMANY"
   },
   {
-   "visual": "car_drive",
-   "text": "Bertha Benz takes her husband's new car. Without telling him.",
-   "cam": "push",
-   "color": [
-    90,
-    60,
-    40
+   "text": "So early one morning, Bertha Benz takes the car. Without telling him.",
+   "shots": [
+    {
+     "prompt": "a husband asleep in bed at dawn, a note on the kitchen table in the foreground, soft light",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "text": "She takes her two sons. Destination: her mother's house. More than a hundred kilometers away.",
+   "shots": [
+    {
+     "prompt": "{B} driving an early three-wheeled motor car on a dirt road with {E1} and {R}, rolling hills",
+     "move": "left",
+     "video": "the little car rattles along the dirt road, dust rising"
+    }
    ],
-   "old": true
+   "big": "106 KM",
+   "sync": "hundred"
   },
   {
-   "visual": "counter_reveal",
-   "text": "She brings her two teenage sons.",
-   "cam": "pull",
-   "value": 2,
-   "start": 0,
-   "label": "TEENAGE SONS"
+   "text": "Then the fuel runs out. No gas stations. They don't exist yet.",
+   "shots": [
+    {
+     "prompt": "the early three-wheeled motor car stopped on an empty country road, the woman checking the engine, worried",
+     "move": "push"
+    }
+   ]
   },
   {
-   "visual": "route",
-   "text": "Destination: her mother's home in Pforzheim, about 106 kilometers away.",
-   "cam": "push",
-   "a": "MANNHEIM",
-   "b": "PFORZHEIM",
-   "km": 106
+   "text": "So she walks into a pharmacy in Wiesloch and buys a cleaning fluid. It burns.",
+   "shots": [
+    {
+     "prompt": "{B} in a 19th century pharmacy buying bottles of fluid from a pharmacist, glass bottles on wooden shelves",
+     "move": "push"
+    }
+   ],
+   "big": "A PHARMACY",
+   "sync": "pharmacy"
   },
   {
-   "visual": "gear_break",
-   "text": "On the way, the fuel runs out.",
-   "cam": "push",
-   "big": "OUT OF FUEL",
-   "sfx": "crack"
-  },
-  {
-   "visual": "stamp",
-   "text": "So she stops at a pharmacy in Wiesloch and buys a cleaning fluid called ligroin.",
-   "cam": "push",
-   "stamp": "PHARMACY"
-  },
-  {
-   "visual": "name_reveal",
    "text": "That pharmacy is now known as the world's first gas station.",
-   "cam": "push",
-   "name": "FIRST GAS STATION",
-   "small": true,
-   "sfx": "impact_late"
+   "shots": [
+    {
+     "prompt": "a charming old pharmacy building on a German small town square, golden afternoon",
+     "move": "pull"
+    }
+   ]
   },
   {
-   "visual": "hero",
-   "text": "She arrives after dark and sends her husband a telegram. It works.",
-   "cam": "push",
-   "big": "IT WORKS",
-   "color": [
-    150,
-    100,
-    60
+   "text": "As the story goes, she fixed a blocked fuel line with her hat pin. And kept driving.",
+   "shots": [
+    {
+     "prompt": "close-up of a woman's hand using a long hat pin on a small engine part, dramatic light",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "After dark, they arrive. She sends Carl a telegram. They made it.",
+   "shots": [
+    {
+     "prompt": "the early motor car arriving in a small town at night, lantern light, people coming out of their houses",
+     "move": "push",
+     "video": "villagers walk toward the little car carrying lanterns"
+    }
    ],
-   "old": true,
-   "sfx": "impact"
+   "sync": "telegram."
   },
   {
-   "visual": "loop",
-   "text": "And that's how the car was proven. Because",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "The whole country hears about it. And the car is no longer a toy. It's the future.",
+   "shots": [
+    {
+     "prompt": "a modern highway at sunset full of cars, wide aerial view",
+     "move": "left",
+     "video": "traffic flows along the highway into the sunset"
+    }
+   ],
+   "big": "THE FUTURE",
+   "sync": "future."
   }
- ],
- "id": "S08",
- "series": "BEHIND THE BADGE"
+ ]
 }

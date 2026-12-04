@@ -1,91 +1,105 @@
 {
+ "id": "S07",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
  "caption": "911 or 901? #behindthebadge #porsche #porsche911 #carstory #cartok",
  "sources": [
   "newsroom.porsche.com 901 911",
   "porsche.com classic 901",
   "wikipedia Porsche 901"
  ],
+ "cast": {
+  "{B}": "Ferry, a German car boss in his 50s with slicked-back grey hair, round glasses and a grey suit"
+ },
  "scenes": [
   {
-   "visual": "slam",
-   "text": "The Porsche 911 was almost called the 901.",
-   "cam": "push",
-   "big": "THE 901",
-   "sfx": "impact"
+   "text": "The most famous sports car number in the world was almost a different number. And one letter changed it.",
+   "shots": [
+    {
+     "prompt": "a low silver 1960s sports coupe with round headlights under a single spotlight in a dark room, mysterious",
+     "move": "push",
+     "video": "the camera glides slowly around the silver coupe"
+    }
+   ],
+   "big": "ONE LETTER",
+   "sync": "letter"
   },
   {
-   "visual": "hills_year",
-   "text": "1963. Porsche shows its new sports car in Frankfurt.",
-   "cam": "panr",
+   "text": "Frankfurt, 1963. Porsche shows off its brand-new sports car. And the crowd goes crazy.",
+   "shots": [
+    {
+     "prompt": "a crowded 1963 motor show hall with people gathering around a silver sports coupe on a turntable, camera flashes",
+     "move": "push",
+     "video": "camera flashes pop, the car turns slowly on the turntable"
+    }
+   ],
    "year": "1963",
-   "place": "FRANKFURT",
-   "bg": "city"
+   "place": "FRANKFURT"
   },
   {
-   "visual": "hero",
-   "text": "Its name: the 901.",
-   "cam": "push",
+   "text": "Its name? The 901.",
+   "shots": [
+    {
+     "prompt": "close-up of shiny chrome numbers on the back of a silver 1960s sports car, dramatic light",
+     "move": "push"
+    }
+   ],
    "big": "901",
-   "color": [
-    205,
-    210,
-    222
-   ]
+   "sync": "901."
   },
   {
-   "visual": "counter_reveal",
-   "text": "Production starts in 1964. Eighty-two cars are built.",
-   "cam": "push",
-   "value": 82,
-   "start": 0,
-   "label": "BUILT AS 901",
-   "sfx": "counter"
-  },
-  {
-   "visual": "letter",
-   "text": "Then a letter arrives. From Peugeot.",
-   "cam": "push",
-   "title": "OBJECTION",
-   "lines": [
-    "From: Peugeot",
-    "Re: 901"
+   "text": "In 1964, production starts. The first 901s roll out of the factory.",
+   "shots": [
+    {
+     "prompt": "a row of silver and red 1960s sports coupes on a factory floor, workers in white coats",
+     "move": "right",
+     "video": "workers push a car down the line"
+    }
    ],
-   "stamp": "DENIED",
-   "sfx": "impact_late"
+   "year": "1964"
   },
   {
-   "visual": "slam",
-   "text": "Peugeot owned three-digit car names with a zero in the middle. In France, at least.",
-   "cam": "push",
-   "big": "X 0 X"
+   "text": "Then a letter arrives. From France. From Peugeot.",
+   "shots": [
+    {
+     "prompt": "{B} opening a letter at his desk, frowning, 1964 office, dramatic window light",
+     "move": "push"
+    }
+   ],
+   "sync": "letter."
   },
   {
-   "visual": "flip",
-   "text": "So Porsche simply swaps the zero for a one.",
-   "cam": "push",
-   "a": "901",
-   "b": "911",
-   "sfx": "impact_late"
+   "text": "Peugeot says: car names with three numbers and a zero in the middle? In France, those are ours.",
+   "shots": [
+    {
+     "prompt": "a row of 1960s French sedans parked in a French street, a zero glowing in the middle of a big chrome number sign above them",
+     "move": "left"
+    }
+   ],
+   "big": "X0X",
+   "sync": "zero"
   },
   {
-   "visual": "hero",
-   "text": "The 911 is born. And it's still being built today.",
-   "cam": "push",
+   "text": "So Porsche makes the simplest fix in history. The zero becomes a one.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand replacing a metal number on a silver car's rear, workshop light",
+     "move": "push",
+     "video": "the hand slides the new number into place"
+    }
+   ],
    "big": "911",
-   "color": [
-    255,
-    120,
-    20
-   ],
-   "sfx": "impact"
+   "sync": "one."
   },
   {
-   "visual": "loop",
-   "text": "All because of one zero. That's why",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "The 911 is born. And more than sixty years later, it's still being built.",
+   "shots": [
+    {
+     "prompt": "a modern silver sports coupe racing along a mountain road at sunset",
+     "move": "left",
+     "video": "the car speeds through the curve, the camera follows"
+    }
+   ]
   }
- ],
- "id": "S07",
- "series": "BEHIND THE BADGE"
+ ]
 }

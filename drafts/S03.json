@@ -1,83 +1,107 @@
 {
+ "id": "S03",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
  "caption": "It was never a propeller. #behindthebadge #bmw #carstory #cartok #mythbusting",
  "sources": [
   "bmwgroup.com BMW logo propeller myth",
   "africacheck.org BMW logo",
   "thedrive.com BMW logo"
  ],
+ "cast": {},
  "scenes": [
   {
-   "visual": "slam",
-   "text": "You've been lied to about the BMW logo.",
-   "cam": "push",
-   "big": "THE BMW LOGO MYTH",
-   "sfx": "impact"
-  },
-  {
-   "visual": "propeller",
-   "text": "Everyone says it's a spinning propeller.",
-   "cam": "push"
-  },
-  {
-   "visual": "hills_year",
-   "text": "But the logo was created in 1917.",
-   "cam": "panr",
-   "year": "1917",
-   "place": "MUNICH",
-   "bg": "city"
-  },
-  {
-   "visual": "stamp",
-   "text": "It kept the black ring of Rapp, the engine company BMW grew out of.",
-   "cam": "push",
-   "stamp": "RAPP MOTORENWERKE"
-  },
-  {
-   "visual": "flag",
-   "text": "And it filled the ring with the blue and white of Bavaria.",
-   "cam": "push"
-  },
-  {
-   "visual": "letter",
-   "text": "But the law banned state symbols in company logos. So the colors were flipped.",
-   "cam": "push",
-   "title": "TRADEMARK LAW",
-   "lines": [
-    "No state symbols",
-    "in company logos"
+   "text": "Everyone thinks they know what the BMW logo means. And almost everyone is wrong.",
+   "shots": [
+    {
+     "prompt": "a crowd of people pointing up at a giant round blue and white checkered emblem glowing on a dark building, dramatic",
+     "move": "push"
+    }
    ],
-   "stamp": "FLIPPED"
+   "big": "EVERYONE IS WRONG",
+   "sync": "wrong"
   },
   {
-   "visual": "hills_year",
-   "text": "Then, in 1929, an ad showed the logo on a spinning propeller.",
-   "cam": "push",
-   "year": "1929",
-   "place": "ONE ADVERTISEMENT",
-   "bg": "night"
+   "text": "The story goes: it's a spinning propeller. White blades. Blue sky. Makes sense, right?",
+   "shots": [
+    {
+     "prompt": "a vintage 1920s propeller airplane flying through a bright blue sky with white clouds, the spinning propeller catching the sun",
+     "move": "left",
+     "video": "the propeller spins, the plane flies through the clouds"
+    }
+   ],
+   "sync": "propeller"
   },
   {
-   "visual": "propeller",
-   "text": "People loved it. The myth was born.",
-   "cam": "push",
-   "big": "MYTH",
-   "sfx": "impact_late"
+   "text": "But rewind to 1917. Munich. A company that builds aircraft engines needs a new logo.",
+   "shots": [
+    {
+     "prompt": "a 1917 German aircraft engine workshop in Munich, engineers in waistcoats around a big engine, gas lamps",
+     "move": "push",
+     "video": "engineers lean over the engine, steam and dust in the lamp light"
+    }
+   ],
+   "year": "1917",
+   "place": "MUNICH"
   },
   {
-   "visual": "quote",
-   "text": "Even BMW's archive boss admits it: for a long time, BMW made little effort to correct the myth.",
-   "cam": "push",
-   "quote": "BMW made little effort to correct the myth.",
-   "who": "BMW Group Classic archive director",
-   "sfx": "impact_late"
+   "text": "It keeps the black ring of Rapp, the engine company it grew out of.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand painting a thick black circle on a white board in an old design studio, brushes and ink",
+     "move": "push"
+    }
+   ]
   },
   {
-   "visual": "loop",
-   "text": "So next time someone says propeller, tell them:",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "And inside the ring? Not a propeller. The blue and white of its home state, Bavaria.",
+   "shots": [
+    {
+     "prompt": "a blue and white checkered flag waving over the Bavarian Alps on a sunny day",
+     "move": "right",
+     "video": "the flag waves in the wind over the mountains"
+    }
+   ],
+   "big": "BAVARIA",
+   "sync": "bavaria."
+  },
+  {
+   "text": "There's a twist. Using state symbols in company logos was not allowed. So the colors were flipped.",
+   "shots": [
+    {
+     "prompt": "two round checkered emblems side by side on an old drafting table, one blue and white, one with the colors reversed, spotlight",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "Then 1929. An advert shows the logo on a spinning propeller. People love it.",
+   "shots": [
+    {
+     "prompt": "a vintage 1929 poster artwork of a propeller airplane, round checkered emblem glowing in the spinning propeller, warm paper texture",
+     "move": "push"
+    }
+   ],
+   "year": "1929"
+  },
+  {
+   "text": "And the myth takes off. For decades, nobody really bothered to correct it.",
+   "shots": [
+    {
+     "prompt": "a vintage propeller plane taking off from a grass airfield at sunset",
+     "move": "left",
+     "video": "the plane lifts off the grass into the sunset sky"
+    }
+   ]
+  },
+  {
+   "text": "So next time someone says propeller, you know the truth. It's Bavaria.",
+   "shots": [
+    {
+     "prompt": "a modern blue sports sedan parked in front of a mountain lake in Bavaria at sunrise",
+     "move": "pull"
+    }
+   ]
   }
- ],
- "id": "S03",
- "series": "BEHIND THE BADGE"
+ ]
 }

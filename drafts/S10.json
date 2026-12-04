@@ -1,74 +1,100 @@
 {
+ "id": "S10",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
  "caption": "Look up tonight. #behindthebadge #subaru #carstory #cartok #space",
  "sources": [
   "media.subaru.com origin of Subaru",
   "jalopnik.com Subaru badge meaning",
   "slashgear.com Subaru logo"
  ],
+ "cast": {},
  "scenes": [
   {
-   "visual": "slam",
-   "text": "The Subaru logo is a real star cluster. You can see it at night.",
-   "cam": "push",
-   "big": "LOOK UP",
-   "sfx": "impact"
-  },
-  {
-   "visual": "stars",
-   "text": "It's called the Pleiades. In Japanese: Subaru.",
-   "cam": "push"
-  },
-  {
-   "visual": "hills_year",
-   "text": "Japan, 1953.",
-   "cam": "panr",
-   "year": "1953",
-   "place": "JAPAN",
-   "bg": "night"
-  },
-  {
-   "visual": "merge",
-   "text": "Five companies merge into one: Fuji Heavy Industries.",
-   "cam": "push",
-   "labels": [
-    "1",
-    "2",
-    "3",
-    "4",
-    "5"
+   "text": "This car logo is a real star cluster. And tonight, you can see it yourself.",
+   "shots": [
+    {
+     "prompt": "a small bright cluster of blue stars in a clear winter night sky above a snowy mountain, stunning",
+     "move": "push",
+     "video": "the stars twinkle, the camera slowly moves up to the sky"
+    }
    ],
-   "stage": "join",
-   "into": "FUJI HEAVY",
-   "sfx": "impact_late"
+   "big": "LOOK UP",
+   "sync": "see"
   },
   {
-   "visual": "stars",
-   "text": "So the badge gets one big star, and five smaller ones.",
-   "cam": "push",
-   "highlight": true
+   "text": "It's called the Pleiades. Seven sisters in Greek myths. In Japanese: Subaru.",
+   "shots": [
+    {
+     "prompt": "a person standing on a hill at night looking up at the starry sky, silhouette, a bright star cluster above",
+     "move": "push"
+    }
+   ],
+   "big": "SUBARU",
+   "sync": "subaru."
   },
   {
-   "visual": "name_reveal",
-   "text": "And the name Subaru also means: unite.",
-   "cam": "push",
-   "name": "UNITE"
+   "text": "Japan, 1953. After the war, five companies join together.",
+   "shots": [
+    {
+     "prompt": "a 1953 Japanese industrial town with factories and an aircraft hangar, morning light",
+     "move": "left"
+    }
+   ],
+   "year": "1953",
+   "place": "JAPAN"
   },
   {
-   "visual": "counter_reveal",
+   "text": "And they form one big company. Fuji Heavy Industries.",
+   "shots": [
+    {
+     "prompt": "five men in suits shaking hands around a table in a 1953 Japanese boardroom, warm window light",
+     "move": "push",
+     "video": "the men shake hands and bow"
+    }
+   ]
+  },
+  {
+   "text": "So the badge gets one big star for the new company. And five small stars for the companies that formed it.",
+   "shots": [
+    {
+     "prompt": "six glowing silver stars slowly appearing in a dark blue night sky, one large and five small, magical",
+     "move": "push",
+     "video": "the six stars light up one by one"
+    }
+   ],
+   "big": "1 + 5",
+   "sync": "five"
+  },
+  {
+   "text": "And the name fits perfectly. Because in Japanese, Subaru also means: to unite.",
+   "shots": [
+    {
+     "prompt": "hands joining together in a circle under a starry night sky",
+     "move": "pull"
+    }
+   ],
+   "big": "TO UNITE",
+   "sync": "unite."
+  },
+  {
    "text": "Six stars. Five companies. One brand.",
-   "cam": "pull",
-   "value": 6,
-   "start": 0,
-   "label": "STARS ON THE BADGE",
-   "sfx": "counter"
+   "shots": [
+    {
+     "prompt": "a modern blue rally car speeding along a gravel forest road, dust flying",
+     "move": "left",
+     "video": "the rally car slides through the corner, gravel and dust fly"
+    }
+   ]
   },
   {
-   "visual": "loop",
-   "text": "So next time you see them in the sky, remember:",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "So next time you see them in the night sky, you'll know exactly what you're looking at.",
+   "shots": [
+    {
+     "prompt": "a blue car parked on a mountain at night under a bright star cluster, wide shot",
+     "move": "push"
+    }
+   ]
   }
- ],
- "id": "S10",
- "series": "BEHIND THE BADGE"
+ ]
 }

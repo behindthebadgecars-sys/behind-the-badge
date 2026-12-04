@@ -1,98 +1,114 @@
 {
- "caption": "Four rings. Four companies. #behindthebadge #audi #carstory #cartok #carhistory",
+ "id": "S04",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "He lost the right to his own name\u2026 so he translated it. #behindthebadge #audi #carstory #cartok #carhistory",
  "sources": [
   "audi.com history of the logo",
   "audi-mediacenter.com Auto Union 90 years",
-  "audi.com 75th anniversary four rings"
+  "audi.com 75th anniversary four rings",
+  "audi.com August Horch and the name Audi"
  ],
+ "cast": {
+  "{H}": "August, a German car engineer in his 40s with short dark hair, a neat moustache and a dark three-piece suit"
+ },
  "scenes": [
   {
-   "visual": "slam",
-   "text": "Audi's badge has four rings. Here's why.",
-   "cam": "push",
-   "big": "WHY FOUR RINGS?",
-   "sfx": "impact"
-  },
-  {
-   "visual": "hills_year",
-   "text": "Germany, 1932.",
-   "cam": "panr",
-   "year": "1932",
-   "place": "SAXONY, GERMANY",
-   "bg": "city"
-  },
-  {
-   "visual": "merge",
-   "text": "Four car companies: Audi, DKW, Horch and Wanderer.",
-   "cam": "push",
-   "labels": [
-    "AUDI",
-    "DKW",
-    "HORCH",
-    "WANDERER"
+   "text": "This man lost the right to use his own name. So he translated it into Latin. And built a car brand with it.",
+   "shots": [
+    {
+     "prompt": "{H} standing alone in front of a closed factory gate at dusk, looking back sadly, rain on the cobblestones",
+     "move": "push",
+     "video": "rain falls on the cobblestones, the man turns away from the gate"
+    }
    ],
-   "stage": "apart"
+   "big": "HIS OWN NAME",
+   "sync": "name."
   },
   {
-   "visual": "letter",
-   "text": "The State Bank of Saxony pushes them together.",
-   "cam": "push",
-   "title": "STATE BANK OF SAXONY",
-   "lines": [
-    "Merge.",
-    "Now."
+   "text": "Germany, 1909. August Horch builds cars under his own name. Horch. But he falls out with his partners and leaves.",
+   "shots": [
+    {
+     "prompt": "{H} arguing with businessmen around a long table in a 1909 German boardroom, papers flying",
+     "move": "push"
+    }
    ],
-   "stamp": "MERGE"
+   "year": "1909",
+   "place": "GERMANY"
   },
   {
-   "visual": "merge",
-   "text": "On June 29, 1932, they become one company.",
-   "cam": "push",
-   "labels": [
-    "AUDI",
-    "DKW",
-    "HORCH",
-    "WANDERER"
+   "text": "He starts again. But he's no longer allowed to use the name Horch.",
+   "shots": [
+    {
+     "prompt": "{H} staring at a blank sign above a new empty workshop, holding a paintbrush",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "text": "Then a friend's son, studying Latin, has an idea. Horch means listen. And in Latin, listen is: Audi.",
+   "shots": [
+    {
+     "prompt": "a young schoolboy with Latin books on a table excitedly explaining something to {H}, cosy study room, warm lamp light",
+     "move": "push",
+     "video": "the boy points at the book, the man leans in and smiles"
+    }
    ],
-   "stage": "join",
-   "into": "AUTO UNION",
-   "sfx": "impact_late"
+   "big": "AUDI",
+   "sync": "audi."
   },
   {
-   "visual": "name_reveal",
-   "text": "Its name: Auto Union. Its logo: four linked rings, one for each company.",
-   "cam": "push",
-   "name": "AUTO UNION"
-  },
-  {
-   "visual": "counter_reveal",
-   "text": "It instantly becomes the second-largest car group in Germany.",
-   "cam": "pull",
-   "value": 2,
-   "start": 9,
-   "prefix": "#",
-   "label": "IN GERMANY",
-   "sfx": "counter"
-  },
-  {
-   "visual": "hero",
-   "text": "Decades later, the company took the name Audi. The four rings stayed.",
-   "cam": "push",
-   "big": "FOUR RINGS",
-   "color": [
-    200,
-    204,
-    216
+   "text": "Fast forward to 1932. The economy has crashed. Four car companies are fighting to survive.",
+   "shots": [
+    {
+     "prompt": "four small German car factories in a gloomy 1932 winter landscape, smokestacks, grey sky",
+     "move": "left"
+    }
    ],
-   "sfx": "impact"
+   "year": "1932"
   },
   {
-   "visual": "loop",
-   "text": "So every Audi on the road carries four companies. And that's why",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "Audi, DKW, Horch, and Wanderer. So they join forces.",
+   "shots": [
+    {
+     "prompt": "four men in suits shaking hands in a circle in a grand 1932 bank hall, dramatic light",
+     "move": "push",
+     "video": "the men join hands, light falls on them from a high window"
+    }
+   ]
+  },
+  {
+   "text": "The new company is called Auto Union. And its logo is four linked rings. One for each company.",
+   "shots": [
+    {
+     "prompt": "four large linked silver rings slowly rising into the light in a dark factory hall, dramatic",
+     "move": "push",
+     "video": "the four linked rings rotate slowly, light glints off the metal"
+    }
+   ],
+   "big": "4 RINGS",
+   "sync": "four"
+  },
+  {
+   "text": "Decades later, the company takes the name Audi. And the four rings stay.",
+   "shots": [
+    {
+     "prompt": "a modern sleek grey sports sedan driving through an autumn forest road",
+     "move": "left",
+     "video": "the car sweeps through the curve, leaves blow behind it"
+    }
+   ]
+  },
+  {
+   "text": "So every Audi carries four companies. And a name that means: listen.",
+   "shots": [
+    {
+     "prompt": "a modern grey sports car parked in a dark studio, single spotlight, front view",
+     "move": "push"
+    }
+   ],
+   "big": "LISTEN",
+   "sync": "listen."
   }
- ],
- "id": "S04",
- "series": "BEHIND THE BADGE"
+ ]
 }

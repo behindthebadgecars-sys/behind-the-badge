@@ -1,78 +1,103 @@
 {
+ "id": "S09",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
  "caption": "Respect to Volvo for this one. #behindthebadge #volvo #carstory #cartok #seatbelt",
  "sources": [
   "volvocars.com three-point safety belt turns 50",
-  "volvogroup.com three points that saved one million lives"
+  "volvogroup.com three points that saved one million lives",
+  "wikipedia Nils Bohlin"
  ],
+ "cast": {
+  "{N}": "Nils, a Swedish engineer in his late 30s with short blond hair, a long face and a white shirt with a thin dark tie"
+ },
  "scenes": [
   {
-   "visual": "slam",
-   "text": "Volvo invented the modern seatbelt. Then gave it away for free.",
-   "cam": "push",
-   "big": "VOLVO GAVE IT AWAY",
-   "sfx": "impact"
+   "text": "This invention has saved more than a million lives. And the company that owned it gave it away. For free.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand clicking a car seatbelt buckle, dramatic slow motion, warm light",
+     "move": "push",
+     "video": "the buckle clicks shut in slow motion"
+    }
+   ],
+   "big": "FOR FREE",
+   "sync": "free."
   },
   {
-   "visual": "hills_year",
-   "text": "Sweden, 1959.",
-   "cam": "panr",
+   "text": "Sweden, 1959. Car crashes are brutal. Belts exist, but they are bad. And hardly anyone wears them.",
+   "shots": [
+    {
+     "prompt": "a 1950s car on a snowy Swedish road at dusk, headlights glowing, lonely",
+     "move": "left"
+    }
+   ],
    "year": "1959",
-   "place": "SWEDEN",
-   "bg": "night"
+   "place": "SWEDEN"
   },
   {
-   "visual": "seatbelt",
-   "text": "Volvo engineer Nils Bohlin perfects the three-point belt.",
-   "cam": "push"
+   "text": "Then Volvo hires an engineer who used to design ejection seats for fighter jets. Nils Bohlin.",
+   "shots": [
+    {
+     "prompt": "{N} standing next to a 1950s fighter jet ejection seat in a hangar",
+     "move": "push"
+    }
+   ]
   },
   {
-   "visual": "seatbelt",
+   "text": "His idea is simple. One strap across the chest. One across the lap. Three points.",
+   "shots": [
+    {
+     "prompt": "{N} drawing a seatbelt diagram with three points on a big drafting board, late at night",
+     "move": "push"
+    }
+   ],
+   "big": "3 POINTS",
+   "sync": "three"
+  },
+  {
    "text": "One hand. Click. Done.",
-   "cam": "push",
-   "click": true,
-   "sfx": "impact_late"
-  },
-  {
-   "visual": "letter",
-   "text": "Volvo patents it. And then lets every carmaker use it for free.",
-   "cam": "push",
-   "title": "PATENT",
-   "lines": [
-    "Three-point belt",
-    "Nils Bohlin"
+   "shots": [
+    {
+     "prompt": "{N} sitting in a 1959 car demonstrating a seatbelt, pulling it across and clicking it in",
+     "move": "push",
+     "video": "the man pulls the belt across his chest and clicks it in"
+    }
    ],
-   "stamp": "FREE",
-   "sfx": "impact_late"
+   "sync": "click."
   },
   {
-   "visual": "counter_reveal",
+   "text": "Volvo patents it. And then does something almost no company would do. It lets every car maker use it. For free.",
+   "shots": [
+    {
+     "prompt": "a Swedish car factory in 1959 with dozens of cars, workers fitting seatbelts",
+     "move": "right",
+     "video": "workers fit belts into the cars on the line"
+    }
+   ],
+   "big": "FREE FOR ALL",
+   "sync": "free."
+  },
+  {
    "text": "Volvo estimates it has saved more than a million lives.",
-   "cam": "pull",
-   "value": 1000000,
-   "start": 0,
-   "label": "LIVES SAVED",
-   "suffix": "+",
-   "sfx": "counter"
-  },
-  {
-   "visual": "hero",
-   "text": "Every car you've ever sat in has one.",
-   "cam": "push",
-   "big": "EVERY CAR",
-   "color": [
-    60,
-    120,
-    200
+   "shots": [
+    {
+     "prompt": "a modern family car driving safely along a snowy forest road at dusk, headlights on",
+     "move": "left",
+     "video": "the car drives calmly through the falling snow"
+    }
    ],
-   "sfx": "impact"
+   "big": "1,000,000+",
+   "sync": "million"
   },
   {
-   "visual": "loop",
-   "text": "So next time you click it in, remember:",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "So every time you click it in, you have one engineer to thank.",
+   "shots": [
+    {
+     "prompt": "close-up of a modern seatbelt buckle clicking into place, soft light",
+     "move": "push"
+    }
+   ]
   }
- ],
- "id": "S09",
- "series": "BEHIND THE BADGE"
+ ]
 }

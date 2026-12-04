@@ -1,106 +1,136 @@
 {
- "caption": "Named after a 10-year-old. #behindthebadge #mercedes #carstory #cartok #carhistory",
+ "id": "S02",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "The world's most famous car name\u2026 belongs to a little girl. #behindthebadge #mercedes #carstory #cartok #carhistory",
  "sources": [
   "mercedes-benz-publicarchive.com Jellinek",
   "group.mercedes-benz.com 120 years brand name",
   "en.wikipedia.org/wiki/Emil_Jellinek"
  ],
+ "cast": {
+  "{J}": "Emil, a rich Austrian businessman in his 40s with a round face, a full dark beard and a cream linen suit with a straw boater hat",
+  "{M}": "Mercedes, a cheerful 10-year-old girl with long dark curly hair and a white lace dress"
+ },
  "scenes": [
   {
-   "visual": "slam",
-   "text": "The world's most famous car brand is named after a little girl.",
-   "cam": "push",
-   "big": "THE GIRL BEHIND THE BADGE",
-   "sfx": "impact"
+   "text": "One of the most famous car names in the world belongs to a little girl. And she never asked for it.",
+   "shots": [
+    {
+     "prompt": "{M} looking up in wonder at a huge gleaming silver 1900s racing car towering over her, dramatic low angle",
+     "move": "push",
+     "video": "the girl steps closer, sunlight glints off the chrome"
+    }
+   ],
+   "big": "A LITTLE GIRL",
+   "sync": "girl"
   },
   {
-   "visual": "hills_year",
-   "text": "Nice, France. The year 1900.",
-   "cam": "panr",
+   "text": "Nice, France. The year 1900. The rich go there to show off. And one man shows off with cars.",
+   "shots": [
+    {
+     "prompt": "the sunny seaside promenade of Nice in 1900 with palm trees, horse carriages and elegant people, wide shot",
+     "move": "left"
+    },
+    {
+     "prompt": "{J} leaning proudly on an early 1900s open racing car on the seaside promenade, crowd admiring",
+     "move": "push"
+    }
+   ],
    "year": "1900",
-   "place": "NICE, FRANCE",
-   "bg": "city"
+   "place": "NICE, FRANCE"
   },
   {
-   "visual": "car_drive",
-   "text": "A rich businessman, Emil Jellinek, races Daimler cars.",
-   "cam": "push",
-   "color": [
-    200,
-    204,
-    216
+   "text": "His name is Emil Jellinek. He races German Daimler cars. But never under his own name.",
+   "shots": [
+    {
+     "prompt": "{J} in goggles racing an early 1900s open racing car along a dusty coastal road, dust cloud behind",
+     "move": "left",
+     "video": "the racing car roars past, dust swirls behind it"
+    }
    ]
   },
   {
-   "visual": "name_reveal",
-   "text": "But he races under a fake name. His daughter's name.",
-   "cam": "push",
-   "name": "MERCEDES",
-   "sfx": "riser"
-  },
-  {
-   "visual": "garage_cars",
-   "text": "He sells so many Daimlers that the company starts listening to him.",
-   "cam": "panl",
-   "color": [
-    200,
-    204,
-    216
-   ]
-  },
-  {
-   "visual": "letter",
-   "text": "In April 1900, they sign a deal.",
-   "cam": "push",
-   "title": "CONTRACT",
-   "lines": [
-    "Daimler + Jellinek",
-    "April 1900"
+   "text": "On the entry list, he writes a secret name. His daughter's name. Mercedes.",
+   "shots": [
+    {
+     "prompt": "close-up of a fountain pen writing on an old paper race entry list, a single name being written, warm lamp light",
+     "move": "push"
+    },
+    {
+     "prompt": "{M} smiling and waving from a balcony in Nice, 1900",
+     "move": "pull"
+    }
    ],
-   "stamp": "SIGNED",
-   "sfx": "impact_late"
-  },
-  {
-   "visual": "name_reveal",
-   "text": "The new engine will carry her name.",
-   "cam": "push",
-   "name": "DAIMLER-MERCEDES"
-  },
-  {
-   "visual": "counter_reveal",
-   "text": "And Mercedes? She was only ten years old.",
-   "cam": "pull",
-   "value": 10,
-   "start": 0,
-   "label": "YEARS OLD",
-   "sfx": "counter"
-  },
-  {
-   "visual": "name_reveal",
-   "text": "In 1903, her dad even changed his own name to Jellinek-Mercedes.",
-   "cam": "push",
-   "name": "JELLINEK-MERCEDES",
-   "small": true
-  },
-  {
-   "visual": "hero",
-   "text": "Today, her name is on millions of cars.",
-   "cam": "push",
    "big": "MERCEDES",
-   "color": [
-    205,
-    210,
-    222
-   ],
-   "sfx": "impact"
+   "sync": "mercedes."
   },
   {
-   "visual": "loop",
-   "text": "So next time you see that star, remember:",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "He keeps winning. And he sells so many Daimlers to his rich friends, that the factory starts listening to him.",
+   "shots": [
+    {
+     "prompt": "{J} shaking hands with wealthy gentlemen in top hats next to a row of early 1900s cars",
+     "move": "right"
+    },
+    {
+     "prompt": "a busy early 1900s German car factory, workers building cars, sunlight through tall windows",
+     "move": "push",
+     "video": "workers push a car chassis through the bright factory"
+    }
+   ]
+  },
+  {
+   "text": "So in April 1900, he makes a deal. He orders a whole series of new cars. On one condition.",
+   "shots": [
+    {
+     "prompt": "{J} signing a contract at a large desk across from serious German engineers in dark suits, 1900 office, dramatic window light",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "The new cars will carry her name.",
+   "shots": [
+    {
+     "prompt": "a sleek white 1901 racing car with a long low body standing in a factory doorway in bright light, workers admiring it",
+     "move": "push",
+     "video": "workers gather around the new car as light pours in"
+    }
+   ],
+   "big": "HER NAME",
+   "sync": "her"
+  },
+  {
+   "text": "And Mercedes? She was only ten years old.",
+   "shots": [
+    {
+     "prompt": "{M} sitting on a garden wall in Nice swinging her legs, looking curious, golden hour",
+     "move": "push"
+    }
+   ],
+   "big": "10 YEARS OLD",
+   "sync": "ten"
+  },
+  {
+   "text": "Her father loved the name so much, he even changed his own. Emil Jellinek-Mercedes.",
+   "shots": [
+    {
+     "prompt": "{J} proudly looking at a framed family name certificate on the wall of his study, warm light",
+     "move": "push"
+    }
+   ],
+   "year": "1903",
+   "sync": "changed"
+  },
+  {
+   "text": "Today, her name is on millions of cars around the world. Not bad, for a girl who never asked for it.",
+   "shots": [
+    {
+     "prompt": "a long line of modern silver luxury cars driving through a city at night, light trails",
+     "move": "left",
+     "video": "the cars glide past, city lights reflect on their paint"
+    }
+   ]
   }
- ],
- "id": "S02",
- "series": "BEHIND THE BADGE"
+ ]
 }

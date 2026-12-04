@@ -1,82 +1,101 @@
 {
+ "id": "S06",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
  "caption": "Check your kitchen. #behindthebadge #peugeot #carstory #cartok #didyouknow",
  "sources": [
   "jalopnik.com Peugeot in your kitchen",
   "tastingtable.com Peugeot pepper mill",
   "us.peugeot-saveurs.com history"
  ],
+ "cast": {},
  "scenes": [
   {
-   "visual": "slam",
-   "text": "Peugeot made pepper mills before it made cars.",
-   "cam": "push",
-   "big": "PEUGEOT: PEPPER FIRST",
-   "sfx": "impact"
+   "text": "There's a good chance a car company is in your kitchen right now. And you've never noticed.",
+   "shots": [
+    {
+     "prompt": "a cosy modern kitchen at night, a single wooden pepper mill standing on the counter under a spotlight",
+     "move": "push",
+     "video": "the camera slowly moves toward the pepper mill on the counter"
+    }
+   ],
+   "big": "IN YOUR KITCHEN",
+   "sync": "kitchen"
   },
   {
-   "visual": "hills_year",
-   "text": "France, 1840.",
-   "cam": "panr",
+   "text": "France, 1840. The Peugeot family runs a steel works. And they start making coffee grinders.",
+   "shots": [
+    {
+     "prompt": "a 19th century French village steel workshop with glowing furnaces, workers hammering metal",
+     "move": "push",
+     "video": "sparks fly as the workers hammer glowing steel"
+    }
+   ],
    "year": "1840",
-   "place": "FRANCE",
-   "bg": "sunset"
+   "place": "FRANCE"
   },
   {
-   "visual": "mill",
-   "text": "The Peugeot family builds its first coffee mill.",
-   "cam": "push",
-   "kind": "coffee"
+   "text": "Their steel is tough. Their grinders last forever.",
+   "shots": [
+    {
+     "prompt": "an old wooden coffee grinder on a rustic farmhouse table, warm morning light",
+     "move": "push"
+    }
+   ]
   },
   {
-   "visual": "hills_year",
-   "text": "In 1874, they shrink the mechanism down.",
-   "cam": "push",
-   "year": "1874",
-   "place": "THE Z MODEL",
-   "bg": "night"
+   "text": "In 1874, they shrink the grinder down. Small enough to hold in one hand.",
+   "shots": [
+    {
+     "prompt": "close-up of hands in a workshop fitting tiny steel gears into a small wooden mill, warm light",
+     "move": "push"
+    }
+   ],
+   "year": "1874"
   },
   {
-   "visual": "mill",
-   "text": "And create a pepper mill.",
-   "cam": "push",
-   "kind": "pepper",
-   "sfx": "sparkle"
+   "text": "And the pepper mill is born.",
+   "shots": [
+    {
+     "prompt": "a classic wooden pepper mill grinding black pepper onto a plate, slow motion, dramatic light",
+     "move": "push",
+     "video": "pepper falls from the mill in slow motion"
+    }
+   ],
+   "big": "PEPPER MILL",
+   "sync": "pepper"
   },
   {
-   "visual": "counter_reveal",
-   "text": "The first Peugeot car only arrives in 1889. A steam-powered three-wheeler.",
-   "cam": "push",
-   "value": 1889,
-   "start": 1874,
-   "label": "FIRST PEUGEOT CAR",
-   "sfx": "counter"
+   "text": "The first Peugeot car only comes fifteen years later. A steam-powered three-wheeler.",
+   "shots": [
+    {
+     "prompt": "a strange 1889 steam-powered three-wheeled vehicle puffing steam on a cobblestone street, people staring",
+     "move": "left",
+     "video": "steam puffs from the vehicle as it rolls down the street"
+    }
+   ],
+   "year": "1889",
+   "sync": "steam"
   },
   {
-   "visual": "compare",
-   "text": "The car and the pepper mill come from the same family name.",
-   "cam": "push",
-   "left": "CARS",
-   "right": "PEPPER MILLS",
-   "item": "text",
-   "big": "SAME NAME"
+   "text": "Same family. Same name. From the kitchen to the road.",
+   "shots": [
+    {
+     "prompt": "a modern compact French hatchback driving through a sunny French village street",
+     "move": "right"
+    }
+   ]
   },
   {
-   "visual": "counter_reveal",
-   "text": "And that first pepper mill? Peugeot still makes it, more than 150 years later.",
-   "cam": "pull",
-   "value": 150,
-   "start": 0,
-   "suffix": "+",
-   "label": "YEARS LATER. STILL MADE.",
-   "sfx": "counter"
-  },
-  {
-   "visual": "loop",
-   "text": "So go check your kitchen. Because",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "And that pepper mill? It's still made today. More than 150 years later. So go check your kitchen.",
+   "shots": [
+    {
+     "prompt": "a wooden pepper mill on a modern kitchen counter next to a car key, morning light",
+     "move": "push"
+    }
+   ],
+   "big": "150 YEARS",
+   "sync": "150"
   }
- ],
- "id": "S06",
- "series": "BEHIND THE BADGE"
+ ]
 }

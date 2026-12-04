@@ -1,89 +1,119 @@
 {
- "caption": "From looms to the biggest car brand on Earth. #behindthebadge #toyota #carstory #cartok #japan",
+ "id": "S05",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "Toyota started with weaving looms. #behindthebadge #toyota #carstory #cartok #carhistory",
  "sources": [
   "mag.toyota.co.uk from loom to vroom",
+  "toyota-industries.com history (Type G loom 1924, Platt Brothers 1929)",
   "wikipedia History of Toyota",
   "hagerty.com Toyota loom"
  ],
+ "cast": {
+  "{T}": "Sakichi, a Japanese inventor in his 50s with short grey hair, a small grey moustache and a dark kimono-style work jacket",
+  "{K}": "Kiichiro, a young Japanese engineer in his 30s with round glasses, neat black hair and a white shirt with rolled-up sleeves"
+ },
  "scenes": [
   {
-   "visual": "slam",
-   "text": "Toyota didn't start with cars. It started with weaving looms.",
-   "cam": "push",
-   "big": "TOYOTA MADE... LOOMS?",
-   "sfx": "impact"
-  },
-  {
-   "visual": "hills_year",
-   "text": "Japan, 1924.",
-   "cam": "panr",
-   "year": "1924",
-   "place": "JAPAN",
-   "bg": "sunset"
-  },
-  {
-   "visual": "loom",
-   "text": "Inventor Sakichi Toyoda perfects his automatic loom.",
-   "cam": "push"
-  },
-  {
-   "visual": "coins",
-   "text": "It's a huge hit. The company grows fast.",
-   "cam": "pull",
-   "big": "SUCCESS",
-   "sfx": "sparkle"
-  },
-  {
-   "visual": "counter_reveal",
-   "text": "In 1933, his son Kiichiro starts a car division inside the loom company.",
-   "cam": "push",
-   "value": 1933,
-   "start": 1924,
-   "label": "CAR DIVISION",
-   "sfx": "counter"
-  },
-  {
-   "visual": "name_reveal",
-   "text": "The first cars carry the family name: Toyoda.",
-   "cam": "push",
-   "name": "TOYODA"
-  },
-  {
-   "visual": "flip",
-   "text": "Then one letter changes. Toyoda becomes Toyota.",
-   "cam": "push",
-   "a": "TOYODA",
-   "b": "TOYOTA",
-   "sfx": "impact_late"
-  },
-  {
-   "visual": "counter_reveal",
-   "text": "Written in Japanese katakana, Toyota takes eight strokes. And eight is a lucky number.",
-   "cam": "pull",
-   "value": 8,
-   "start": 0,
-   "label": "BRUSH STROKES",
-   "sfx": "counter"
-  },
-  {
-   "visual": "hero",
-   "text": "Today it's one of the biggest car brands on Earth.",
-   "cam": "push",
-   "big": "TOYOTA",
-   "color": [
-    230,
-    232,
-    238
+   "text": "The biggest car brand on Earth didn't start with cars. It started with a machine that makes cloth.",
+   "shots": [
+    {
+     "prompt": "a huge wooden and iron weaving loom in a dark old Japanese workshop, threads glowing in a beam of light",
+     "move": "push",
+     "video": "the loom shuttles back and forth, threads shimmer in the light"
+    }
    ],
-   "sfx": "impact"
+   "big": "NOT WITH CARS",
+   "sync": "cars."
   },
   {
-   "visual": "loop",
-   "text": "All because of a loom. Which is why",
-   "cam": "push",
-   "sfx": "riser"
+   "text": "Japan, 1924. Inventor Sakichi Toyoda perfects his automatic loom. It even stops by itself when a thread breaks.",
+   "shots": [
+    {
+     "prompt": "{T} proudly watching a big automatic weaving loom at work in a 1920s Japanese factory, sunlight",
+     "move": "push"
+    },
+    {
+     "prompt": "extreme close-up of a single thread snapping on a loom, the machine stopping, dramatic light",
+     "move": "push"
+    }
+   ],
+   "year": "1924",
+   "place": "JAPAN"
+  },
+  {
+   "text": "It's a hit. And a British loom maker pays a fortune for the rights.",
+   "shots": [
+    {
+     "prompt": "{T} bowing and shaking hands with a British businessman in a bowler hat in a 1920s office, contract on the table",
+     "move": "push"
+    }
+   ],
+   "big": "A FORTUNE",
+   "sync": "fortune"
+  },
+  {
+   "text": "His son Kiichiro knows exactly what to do with that money.",
+   "shots": [
+    {
+     "prompt": "{K} sketching a car engine at a desk covered with drawings late at night",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "In 1933, he starts a car department inside the loom company.",
+   "shots": [
+    {
+     "prompt": "{K} and workers building an early 1930s car body inside a corner of a weaving factory, looms in the background",
+     "move": "right",
+     "video": "workers hammer the car body, sparks fly"
+    }
+   ],
+   "year": "1933"
+  },
+  {
+   "text": "The first cars carry the family name. Toyoda. With a D.",
+   "shots": [
+    {
+     "prompt": "a gleaming dark 1930s Japanese sedan with rounded fenders in front of a factory, workers cheering",
+     "move": "push",
+     "video": "the workers cheer and throw their caps in the air"
+    }
+   ]
+  },
+  {
+   "text": "Then one letter changes. Toyoda becomes Toyota. With a T.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand changing one wooden letter block on a desk, warm light, shallow depth of field",
+     "move": "push"
+    }
+   ],
+   "big": "TOYOTA",
+   "sync": "toyota."
+  },
+  {
+   "text": "Why? Written in Japanese, Toyota takes eight brush strokes. And in Japan, eight is a lucky number.",
+   "shots": [
+    {
+     "prompt": "a calligraphy brush painting black ink strokes on white paper, close-up, soft light",
+     "move": "push",
+     "video": "the brush sweeps across the paper, ink spreading"
+    }
+   ],
+   "big": "8 = LUCKY",
+   "sync": "eight"
+  },
+  {
+   "text": "Today, it's one of the biggest car makers in the world. All because of a loom.",
+   "shots": [
+    {
+     "prompt": "a modern Japanese city street at night full of cars, neon reflections on wet asphalt",
+     "move": "left",
+     "video": "traffic flows through the neon street, reflections shimmer"
+    }
+   ]
   }
- ],
- "id": "S05",
- "series": "BEHIND THE BADGE"
+ ]
 }
