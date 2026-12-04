@@ -10,14 +10,53 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORIES, OUT, VO, PUB = (os.path.join(ROOT, d) for d in ("stories", "out", "vo", "public"))
+TTS = os.environ.get("BTB_TTS", "chatterbox")          # chatterbox (expressive) or kokoro
 VOICE = os.environ.get("BTB_VOICE", "am_michael")
 LANG = os.environ.get("BTB_LANG", "a")          # a = American English, b = British
 SPEED = float(os.environ.get("BTB_SPEED", "1.05"))
 START = datetime.date.fromisoformat(os.environ.get("BTB_START", "2026-12-04"))
 for d in (OUT, VO, PUB): os.makedirs(d, exist_ok=True)
 
+_cb = None
+_wh = None
+def speak_chatterbox(text, path):
+    global _cb
+    import torch, soundfile as sf
+    if _cb is None:
+        from chatterbox.tts import ChatterboxTTS
+        _cb = ChatterboxTTS.from_pretrained(device="cpu")
+    torch.manual_seed(7)
+    wav = _cb.generate(text, exaggeration=float(os.environ.get("BTB_EXAG", "0.6")), cfg_weight=float(os.environ.get("BTB_CFG", "0.4")))
+    a = wav.squeeze().cpu().numpy().astype(np.float32)
+    nz = np.where(np.abs(a) > 0.01)[0]
+    if len(nz): a = a[max(0, nz[0] - 600): nz[-1] + 2400]
+    sf.write(path, a, _cb.sr, subtype="PCM_16")
+    return len(a) / _cb.sr
+
+def word_times(path, text):
+    """start time of every word in `text`, measured with faster-whisper."""
+    global _wh
+    words = text.split()
+    try:
+        if _wh is None:
+            from faster_whisper import WhisperModel
+            _wh = WhisperModel("base.en", device="cpu", compute_type="int8")
+        segs, _ = _wh.transcribe(path, word_timestamps=True, language="en")
+        heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
+    except Exception as e:
+        print("whisper failed:", e); return None
+    if not heard: return None
+    if len(heard) == len(words): return [[w, round(h[1], 3)] for w, h in zip(words, heard)]
+    t0, t1 = heard[0][1], heard[-1][2]                      # spread over real speech span
+    wts = [len(w) + 2 for w in words]; tot = sum(wts); acc = 0; out = []
+    for w, x in zip(words, wts): out.append([w, round(t0 + (t1 - t0) * acc / tot, 3)]); acc += x
+    return out
+
 _pipe = None
 def speak(text, path):
+    if TTS == "chatterbox":
+        try: return speak_chatterbox(text, path)
+        except Exception as e: print("chatterbox failed, falling back to kokoro:", e)
     global _pipe
     import soundfile as sf
     if _pipe is None:
@@ -38,7 +77,7 @@ def speak(text, path):
 def story_hash(path):
     h = hashlib.sha1()
     for p in (path, os.path.join(ROOT, "engine.py")): h.update(open(p, "rb").read())
-    h.update(f"{VOICE}{LANG}{SPEED}".encode())
+    h.update(f"{TTS}{VOICE}{LANG}{SPEED}".encode())
     return h.hexdigest()[:10]
 
 manifest = []
@@ -49,8 +88,10 @@ for i, fn in enumerate(files):
     if not os.path.exists(video):
         print("== rendering", sid, flush=True)
         for k, sc in enumerate(story["scenes"]):
-            vp = os.path.join(VO, f"{sid}_{k:02d}_{VOICE}.wav")
+            vp = os.path.join(VO, f"{sid}_{k:02d}_{TTS}.wav")
             sc["voice"] = vp; sc["voice_len"] = speak(sc["text"], vp)
+            wt = word_times(vp, sc["text"])
+            if wt: sc["words"] = wt
         tmp = os.path.join(OUT, f"_{sid}.json"); json.dump(story, open(tmp, "w"))
         work = os.path.join(OUT, "_work"); os.makedirs(work, exist_ok=True)
         subprocess.run([sys.executable, os.path.join(ROOT, "engine.py"), tmp, work], check=True)
@@ -68,7 +109,7 @@ for i, fn in enumerate(files):
     manifest.append({"id": sid, "video": f"videos/{sid}.mp4", "caption": story.get("caption", ""),
                      "post_date": str(START + datetime.timedelta(days=i)), "sources": story.get("sources", []),
                      "audio": vol, "mb": round(os.path.getsize(video) / 1e6, 1)})
-json.dump({"generated": datetime.datetime.utcnow().isoformat() + "Z", "voice": VOICE, "posts": manifest},
+json.dump({"generated": datetime.datetime.utcnow().isoformat() + "Z", "voice": TTS, "posts": manifest},
           open(os.path.join(PUB, "manifest.json"), "w"), indent=1)
 open(os.path.join(PUB, "index.html"), "w").write(
     "<!doctype html><meta charset=utf-8><title>Behind The Badge</title><body style='font-family:sans-serif;background:#111;color:#eee'>"

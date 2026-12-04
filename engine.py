@@ -256,6 +256,9 @@ class Ctx: pass
 def scene_draw(sc, lt, dur, t, BG):
     v = sc["visual"]; img = BG[id(sc)].copy(); cx = W / 2
     flash = 0.0
+    ff = scene_film(img, sc, v, lt, dur, t)
+    if ff is not None:
+        return img, ff
     f3 = scene_v3(img, sc, v, lt, dur, t)
     if f3 is not None:
         return img, f3
@@ -649,6 +652,168 @@ def scene_v3(img, sc, v, lt, dur, t):
         return None
     return flash
 
+
+# ------------------------------------------------------------ film mode: sets + timing helpers
+FILM_TR, FILM_HOLD = 0.8, 0.7
+
+def word_list(sc):
+    """[(word, start_in_scene_seconds)] from real timestamps when available."""
+    words = sc["text"].split()
+    if sc.get("words") and len(sc["words"]) == len(words):
+        return [(w, VLEAD + float(s)) for w, (_, s) in zip(words, sc["words"])]
+    if sc.get("voice_len"):
+        wts = [len(w) + 3 for w in words]; tot = sum(wts); acc = 0; out = []
+        for w, x in zip(words, wts): out.append((w, VLEAD + sc["voice_len"] * acc / tot)); acc += x
+        return out
+    return [(w, LEAD + i * SPW) for i, w in enumerate(words)]
+
+def word_time(sc, key, default):
+    key = key.lower()
+    for w, s in word_list(sc):
+        if w.lower().strip(".,!?:;'\"").startswith(key): return s
+    return default
+
+def person(d, x, y, s=1.0, body=(40, 60, 120), skin=(225, 180, 140), arm=0.0, hat=False):
+    d.rounded_rectangle([x - 55 * s, y - 120 * s, x + 55 * s, y + 60 * s], radius=int(40 * s), fill=body + (255,))
+    d.ellipse([x - 38 * s, y - 210 * s, x + 38 * s, y - 134 * s], fill=skin + (255,))
+    if hat: d.rectangle([x - 46 * s, y - 214 * s, x + 46 * s, y - 196 * s], fill=(40, 34, 30, 255)); d.rectangle([x - 30 * s, y - 250 * s, x + 30 * s, y - 210 * s], fill=(40, 34, 30, 255))
+    ax, ay = x + 50 * s, y - 90 * s
+    d.line([(ax, ay), (ax + 70 * s * math.cos(arm), ay + 70 * s * math.sin(arm))], fill=body + (255,), width=int(26 * s))
+
+def clutch_sprite(r, col=(190, 194, 206)):
+    key = ("clutch", r, col)
+    if key in _cache: return _cache[key]
+    R = r * SS; n = 2 * R + 10; im = Image.new("RGBA", (n, n), (0, 0, 0, 0)); c = n / 2; d = ImageDraw.Draw(im)
+    d.ellipse([c - R, c - R, c + R, c + R], fill=(70, 60, 54, 255))                    # friction ring
+    d.ellipse([c - R * .78, c - R * .78, c + R * .78, c + R * .78], fill=col + (255,))  # plate
+    for k in range(6):
+        a = k * math.pi / 3; x, y = c + R * .5 * math.cos(a), c + R * .5 * math.sin(a)
+        d.ellipse([x - R * .1, y - R * .1, x + R * .1, y + R * .1], fill=(60, 64, 74, 255))
+    d.ellipse([c - R * .22, c - R * .22, c + R * .22, c + R * .22], fill=(30, 32, 40, 255))
+    for k in range(18):
+        a = k * math.pi / 9; d.line([(c + R * .2 * math.cos(a), c + R * .2 * math.sin(a)), (c + R * .3 * math.cos(a), c + R * .3 * math.sin(a))], fill=(30, 32, 40, 255), width=int(R * .03) + 1)
+    im = im.resize((n // SS, n // SS), Image.LANCZOS); _cache[key] = im; return im
+
+def building(img, cx, base, w, h, label, modern=False, lit=1.0):
+    d = ImageDraw.Draw(img)
+    top, bot = (210, 214, 224) if modern else (170, 120, 90), (120, 124, 136) if modern else (110, 70, 50)
+    fill_poly_grad(img, [(cx - w / 2, base - h), (cx + w / 2, base - h), (cx + w / 2, base), (cx - w / 2, base)], top, bot, base - h, base)
+    if modern:
+        d.rectangle([cx - w / 2, base - h, cx + w / 2, base - h + 26], fill=ORANGE + (255,))
+        for k in range(5):
+            x = cx - w / 2 + 40 + k * (w - 80) / 5; d.rectangle([x, base - h + 70, x + (w - 80) / 5 - 20, base - 150], fill=(60, 90, 130, 255))
+    else:
+        for k in range(4):  # sawtooth roof
+            x = cx - w / 2 + k * w / 4; d.polygon([(x, base - h), (x + w / 4, base - h), (x + w / 4, base - h - 70)], fill=(90, 60, 45, 255))
+        for k in range(6):
+            x = cx - w / 2 + 30 + k * (w - 60) / 6
+            d.rectangle([x, base - h + 50, x + (w - 60) / 6 - 24, base - h + 140], fill=(255, 210, 130, int(220 * lit)))
+    d.rectangle([cx - 110, base - 190, cx + 110, base], fill=(30, 28, 32, 255))               # door
+    f = F(BOLD, 40)
+    while f.getlength(label) > w - 60: f = F(BOLD, f.size - 2)
+    sw = f.getlength(label) + 50
+    d.rounded_rectangle([cx - sw / 2, base - h - (130 if not modern else 70), cx + sw / 2, base - h - (70 if not modern else 10)], radius=12, fill=(250, 246, 236, 255))
+    d.text((cx - f.getlength(label) / 2, base - h - (124 if not modern else 64)), label, font=f, fill=(40, 36, 40))
+
+def scene_film(img, sc, v, lt, dur, t):
+    cx = W / 2; d = ImageDraw.Draw(img); flash = 0.0; floor = 1300
+    if v == "factory":
+        modern = sc.get("new", False); p = eo(pr(lt, 0, 0.8))
+        ctext(img, cx, 430, sc["year"], F(BOLD, 200), WHITE if not modern else ORANGE, p, scale=1.15 - 0.15 * p, stroke=4)
+        if not modern:
+            for k in range(5):
+                ph = (lt * 0.5 + k / 5) % 1; r = 30 + 70 * ph; x, y = cx + 300 + 50 * ph, floor - 520 - 300 * ph
+                d.ellipse([x - r, y - r, x + r, y + r], fill=(120, 116, 124, int(150 * (1 - ph))))
+            d.rectangle([cx + 270, floor - 560, cx + 330, floor - 380], fill=(80, 56, 44, 255))
+        paste_c(img, soft_ellipse(820, 60, 150), cx, floor + 10)
+        building(img, cx, floor, 760, 380, sc["label"], modern, 0.6 + 0.4 * math.sin(t * 2) ** 2)
+        x = cx + 520 * eio(pr(lt, 1.2, 4.5)) - 10
+        if modern:
+            paste_c(img, car_sprite((255, 150, 20), -t * 8, 0.55), x, floor - 60)
+            add_glow(img, glow(120, (255, 235, 190), 0.8), x + 200, floor - 85)
+        else:
+            paste_c(img, tractor_sprite(t * 2, 0.45), x, floor - 115)
+    elif v == "showroom":
+        add_glow(img, glow(520, (255, 230, 200), 0.35), cx, 900)
+        d.ellipse([cx - 420, floor - 70, cx + 420, floor + 70], fill=(40, 42, 54, 255), outline=(120, 124, 140, 255), width=6)
+        p = eo(pr(lt, 0.2, 1.4)); col = tuple(sc.get("color", [200, 24, 30]))
+        car = car_sprite(col, 0.3, 0.9)
+        if pr(lt, 1.8, 6) > 0:  # slow "turntable" squash
+            sq = 1 - 0.08 * math.sin(lt * 1.2) ** 2; car = car.resize((int(car.width * sq), car.height), Image.BICUBIC)
+        paste_c(img, car, cx, floor - 130 + 60 * (1 - p), p)
+        for k in range(10):
+            ph = (lt * 0.8 + k / 10) % 1; a = int(255 * math.sin(math.pi * ph))
+            add_glow(img, glow(30, (255, 245, 210), a / 255), cx - 380 + (k * 97) % 760, floor - 330 + (k * 61) % 220)
+        ctext(img, cx, 560, "FERRARI", F(BOLD, 140), (230, 40, 40), eo(pr(lt, 1.0, 1.6)), stroke=4)
+    elif v == "repairs":
+        col = (200, 24, 30); shake = 6 * math.sin(lt * 50) * (1 - pr(lt, 0.4, 1.2)) if lt > 0.4 else 0
+        paste_c(img, soft_ellipse(600, 50, 150), cx, floor + 10)
+        paste_c(img, car_sprite(col, 0, 0.85), cx + shake, floor - 130)
+        for k in range(6):
+            ph = (lt * 0.7 + k / 6) % 1; r = 30 + 60 * ph; x, y = cx + 160 + 40 * math.sin(k + ph * 3), floor - 260 - 260 * ph
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(110, 110, 120, int(170 * (1 - ph))))
+        n = sum(1 for w, s in word_list(sc) if w.lower().startswith("again") and s <= lt)
+        for k in range(n):
+            b = bo(pr(lt, [s for w, s in word_list(sc) if w.lower().startswith("again")][k], [s for w, s in word_list(sc) if w.lower().startswith("again")][k] + 0.3))
+            ctext(img, cx - 260 + k * 260, 760, f"REPAIR #{k + 1}", F(BOLD, 50), WHITE, cl(b), scale=max(.05, b))
+        if n: flash = 0.0
+        ctext(img, cx, 470, sc.get("big", ""), F(BOLD, 110), RED, eo(pr(lt, 0.3, 0.7)), stroke=5)
+    elif v == "workshop":
+        lift = eio(pr(lt, 0.5, 2.0)) * 220
+        d.rectangle([cx - 400, floor - 520, cx - 360, floor], fill=(90, 94, 110, 255)); d.rectangle([cx + 360, floor - 520, cx + 400, floor], fill=(90, 94, 110, 255))
+        d.rectangle([cx - 380, floor - 40 - lift, cx + 380, floor - 10 - lift], fill=(255, 200, 40, 255))
+        paste_c(img, car_sprite((200, 24, 30), 0, 0.75), cx, floor - 150 - lift)
+        for k, (px, sg) in enumerate(((cx - 250, -1), (cx + 240, 1))):
+            person(d, px, floor - 40, 1.0, (40, 70, 140), arm=-0.9 + 0.5 * math.sin(t * 6 + k * 2))
+        for k in range(4):
+            p = pr(lt, 2.2 + k * 0.4, 3.4 + k * 0.4)
+            if p <= 0: continue
+            g = gear_sprite(36 + 8 * k, (200, 204, 216)).rotate(lt * 90 * (1 if k % 2 else -1), resample=Image.BICUBIC)
+            paste_c(img, g, cx - 150 + k * 100, floor - 200 - lift - 260 * eo(p) + 40 * k)
+        ctext(img, cx, 470, "TAKE IT APART", F(BOLD, 100), ORANGE, eo(pr(lt, 0.4, 0.8)), stroke=4)
+    elif v == "clutch_reveal":
+        rv = word_time(sc, "same", dur * 0.5)
+        for k, (lab, xx) in enumerate(((sc["left"], cx - 230), (sc["right"], cx + 230))):
+            p = bo(pr(lt, 0.2 + k * 1.2, 0.6 + k * 1.2))
+            if p <= 0: continue
+            c = clutch_sprite(150).rotate(lt * 25 * (1 if k else -1), resample=Image.BICUBIC)
+            c = c.resize((max(1, int(c.width * p)), max(1, int(c.height * p))), Image.BICUBIC)
+            paste_c(img, soft_ellipse(260, 40, 140), xx, 1150); paste_c(img, c, xx, 930)
+            ctext(img, xx, 1170, lab, F(BOLD, 50), WHITE, cl(p))
+        e = bo(pr(lt, rv, rv + 0.35))
+        if e > 0:
+            ctext(img, cx, 930, "=", F(BOLD, 190), ORANGE, cl(e), scale=max(.05, e), stroke=5)
+            add_glow(img, glow(500, ORANGE, 0.35 * (1 - pr(lt, rv, rv + 1.5))), cx, 930)
+            ctext(img, cx, 470, sc.get("big", ""), F(BOLD, 104), ORANGE, cl(e), scale=max(.05, 2 - e), stroke=5)
+            flash = 0.5 * (1 - pr(lt, rv, rv + 0.3))
+    elif v == "office":
+        d.rectangle([cx - 300, 560, cx + 300, 900], fill=(120, 150, 200, 255)); d.line([(cx, 560), (cx, 900)], fill=(60, 50, 50, 255), width=12); d.line([(cx - 300, 730), (cx + 300, 730)], fill=(60, 50, 50, 255), width=12)
+        d.rectangle([cx - 310, 550, cx + 310, 910], outline=(60, 50, 50, 255), width=14)
+        person(d, cx + 200, floor - 160, 1.1, (30, 30, 36), arm=0.6)                  # man behind desk
+        fill_poly_grad(img, [(cx - 80, floor - 200), (cx + 420, floor - 200), (cx + 420, floor - 40), (cx - 80, floor - 40)], (120, 80, 50), (70, 44, 28), floor - 200, floor - 40)
+        enter = eo(pr(lt, 0.3, 1.6))
+        person(d, cx - 650 + 320 * enter, floor - 40, 1.1, (40, 90, 60), arm=-1.2 + 0.6 * math.sin(t * 7) * enter)
+        qt = word_time(sc, "stick", dur * 0.6); b = bo(pr(lt, qt, qt + 0.35))
+        if b > 0:
+            bx, by, bw, bh = cx - 20, 990, 520 * b, 170 * b
+            d.rounded_rectangle([bx, by - bh, bx + bw, by], radius=int(50 * b), fill=(250, 250, 252, 255))
+            d.polygon([(bx + 380 * b, by), (bx + 420 * b, by + 60 * b), (bx + 450 * b, by)], fill=(250, 250, 252, 255))
+            if b > 0.85: ctext(img, bx + bw / 2, by - bh / 2, sc["quote"], F(BOLD, 50), (25, 25, 32), 1, shadow=False)
+            flash = 0.25 * (1 - pr(lt, qt, qt + 0.3))
+        ctext(img, cx, 430, "MARANELLO", F(BOLD, 90), WHITE, eo(pr(lt, 0.2, 0.7)), stroke=4)
+    else:
+        return None
+    return flash
+
+def film_reveal_time(sc, dur):
+    v = sc["visual"]
+    if v == "clutch_reveal": return word_time(sc, "same", dur * 0.5)
+    if v == "office": return word_time(sc, "stick", dur * 0.6)
+    if v == "faceoff": return 0.45
+    if v == "hero": return 0.3
+    if v == "repairs": return 0.4
+    return None
+
 # ------------------------------------------------------------ camera, captions, finishing
 def camera(img, mode, p):
     z = {"push": 1.0 + 0.10 * p, "pull": 1.10 - 0.10 * p}.get(mode, 1.07)
@@ -670,6 +835,28 @@ def word_starts(sc):
         for w_ in wts: out.append(VLEAD + sc["voice_len"] * acc / tot); acc += w_
         return out
     return [LEAD + i * SPW for i in range(len(words))]
+
+def captions_film(img, sc, lt):
+    wl = word_list(sc)
+    if not wl or lt < wl[0][1] - 0.05: return
+    i = max(k for k in range(len(wl)) if wl[k][1] <= lt + 0.05)
+    if lt > wl[-1][1] + 1.2: return
+    # phrase = up to 4 words, broken at punctuation
+    ph, cur = [], []
+    for k, (w, _) in enumerate(wl):
+        cur.append(k)
+        if len(cur) == 4 or w[-1] in ".,?!:": ph.append(cur); cur = []
+    if cur: ph.append(cur)
+    grp = next(g for g in ph if i in g); words = [wl[k][0] for k in grp]
+    size = 66
+    while size > 44 and F(BOLD, size).getlength(" ".join(words)) > 900: size -= 2
+    f = F(BOLD, size); sp = f.getlength(" "); widths = [f.getlength(w) for w in words]
+    x = W / 2 - (sum(widths) + sp * (len(words) - 1)) / 2; y = 1460; d = ImageDraw.Draw(img)
+    for k, w in zip(grp, words):
+        wd = widths[grp.index(k)]
+        if k == i: d.rounded_rectangle([x - 12, y - 50, x + wd + 12, y + 50], radius=16, fill=ORANGE + (255,))
+        ctext(img, x + wd / 2, y, w, f, WHITE if k <= i else (200, 204, 214), 1 if k <= i else 0.55, stroke=0 if k == i else 5)
+        x += wd + sp
 
 def captions(img, sc, lt):
     words = sc["text"].split(); st = word_starts(sc)
@@ -698,12 +885,26 @@ def finishing():
 def frame(story, tl, total, t, BG, FIN):
     k = max(i for i, (s, _) in enumerate(tl) if s <= t); s0, dur = tl[k]; lt = t - s0
     sc = story["scenes"][k]
-    img, flash = scene_draw(sc, lt, dur, t, BG)
-    img = camera(img, sc.get("cam", "push"), eio(pr(lt, 0, dur)))
-    win = 1 - pr(lt, 0, 0.16) if k > 0 else 0
-    wout = pr(lt, dur - 0.1, dur) if k < len(tl) - 1 else 0
-    img = whip(img, win, 1); img = whip(img, wout, -1)
-    captions(img, sc, lt)
+    if story.get("mode") == "film":
+        img, flash = scene_draw(sc, lt, dur, t, BG)
+        img = camera(img, "push", eio(pr(lt, 0, dur)) * 0.6)
+        e = eio(pr(lt, dur - FILM_TR, dur)) if k < len(tl) - 1 else 0
+        if e > 0:
+            nsc = story["scenes"][k + 1]; nlt = lt - dur
+            nimg, _ = scene_draw(nsc, nlt, tl[k + 1][1], t, BG)
+            nimg = camera(nimg, "push", 0)
+            comp = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+            comp.alpha_composite(img, (int(-W * e), 0)); comp.alpha_composite(nimg, (int(W * (1 - e)), 0))
+            img = comp
+        else:
+            captions_film(img, sc, lt)
+    else:
+        img, flash = scene_draw(sc, lt, dur, t, BG)
+        img = camera(img, sc.get("cam", "push"), eio(pr(lt, 0, dur)))
+        win = 1 - pr(lt, 0, 0.16) if k > 0 else 0
+        wout = pr(lt, dur - 0.1, dur) if k < len(tl) - 1 else 0
+        img = whip(img, win, 1); img = whip(img, wout, -1)
+        captions(img, sc, lt)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, int(W * t / total), 9], fill=ORANGE + (255,))
     lab = story["series"]; f = F(BOLD, 34); pw = f.getlength(lab) + 90
@@ -756,7 +957,18 @@ def audio(story, tl, total, path):
             p = int(k * 0.12 * SR); out[p:p + len(tone)] += tone[:len(out) - p]
         return out
     W1 = whoosh()
-    for k, (s, d) in enumerate(tl):
+    if story.get("mode") == "film":
+        soft = whoosh(0.9) * 0.35
+        for k, (s0, d0) in enumerate(tl):
+            sc = story["scenes"][k]
+            if k < len(tl) - 1: put(a, soft, s0 + d0 - FILM_TR)
+            rt = film_reveal_time(sc, d0)
+            if rt is not None: put(a, impact() * (1.0 if sc["visual"] in ("clutch_reveal", "faceoff", "hero") else 0.6), s0 + rt)
+            if sc["visual"] == "coins": put(a, sparkle(), s0 + 0.4)
+        tl_iter = []
+    else:
+        tl_iter = tl
+    for k, (s, d) in enumerate(tl_iter):
         sc = story["scenes"][k]; fx = sc.get("sfx")
         if k > 0: put(a, W1, s - 0.12)
         if fx == "impact": put(a, impact(), s + (0.45 if sc["visual"] == "faceoff" else 0.3))
@@ -788,7 +1000,11 @@ def audio(story, tl, total, path):
 def timeline(story):
     t, out = 0.0, []
     for sc in story["scenes"]:
-        d = (sc["voice_len"] + VLEAD + VTAIL) if sc.get("voice_len") else max(1.8, len(sc["text"].split()) * SPW + 0.6)
+        if story.get("mode") == "film":
+            v_ = sc.get("voice_len") or len(sc["text"].split()) * 0.40
+            d = VLEAD + v_ + FILM_HOLD + FILM_TR
+        else:
+            d = (sc["voice_len"] + VLEAD + VTAIL) if sc.get("voice_len") else max(1.8, len(sc["text"].split()) * SPW + 0.6)
         if sc.get("visual") in ("counter_reveal", "compare", "flip", "quote", "merge", "letter") and d < 2.6: d = 2.6
         out.append((t, d)); t += d
     return out, t
@@ -798,6 +1014,10 @@ def backgrounds(story):
     for k, sc in enumerate(story["scenes"]):
         v = sc["visual"]
         bgk = sc.get("bg")
+        if v == "factory": BG[id(sc)] = city_bg() if sc.get("new") else hills_bg(); continue
+        if v in ("showroom", "office"): BG[id(sc)] = stage_bg(k, (16, 12, 14), (44, 26, 22), (255, 200, 150), 1300); continue
+        if v in ("repairs",): BG[id(sc)] = stage_bg(k, (20, 8, 10), (40, 16, 18), RED, 1300); continue
+        if v in ("workshop", "clutch_reveal"): BG[id(sc)] = stage_bg(k, (14, 16, 22), (34, 36, 44), (200, 220, 255), 1300); continue
         if v == "stars": BG[id(sc)] = night_bg()
         elif bgk == "city" or v == "car_drive" and not sc.get("old"): BG[id(sc)] = city_bg()
         elif bgk == "night": BG[id(sc)] = night_bg()

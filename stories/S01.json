@@ -1,113 +1,35 @@
 {
  "id": "S01",
  "series": "BEHIND THE BADGE",
- "caption": "He should have listened to the tractor guy. #behindthebadge #lamborghini #ferrari #carstory #cartok",
- "scenes": [
-  {
-   "visual": "faceoff",
-   "big": "FERRARI vs THE TRACTOR GUY",
-   "text": "Ferrari insulted a tractor maker.",
-   "cam": "push",
-   "sfx": "impact",
-   "right": "tractor"
-  },
-  {
-   "visual": "hills_year",
-   "year": "1948",
-   "text": "Italy, 1948.",
-   "cam": "panr"
-  },
-  {
-   "visual": "tractor_drive",
-   "text": "Ferruccio Lamborghini builds tractors.",
-   "cam": "push"
-  },
-  {
-   "visual": "coins",
-   "big": "$$$",
-   "text": "He gets rich. Really rich.",
-   "cam": "pull",
-   "sfx": "sparkle"
-  },
-  {
-   "visual": "garage_cars",
-   "text": "So he buys Ferraris.",
-   "cam": "panl",
-   "color": [
-    200,
-    24,
-    30
-   ]
-  },
-  {
-   "visual": "gear_break",
-   "big": "BROKEN. AGAIN.",
-   "text": "But the clutch keeps breaking.",
-   "cam": "push",
-   "sfx": "crack"
-  },
-  {
-   "visual": "gear_closeup",
-   "text": "So he opens it up...",
-   "cam": "push",
-   "sfx": "riser"
-  },
-  {
-   "visual": "compare",
-   "big": "THE SAME PART",
-   "text": "It's the same kind of clutch he puts in his tractors.",
-   "cam": "pull",
-   "sfx": "impact_late",
-   "left": "FERRARI",
-   "right": "TRACTOR",
-   "item": "gear"
-  },
-  {
-   "visual": "bubbles",
-   "text": "He complains to Enzo Ferrari.",
-   "cam": "push",
-   "left_text": "YOUR CLUTCH IS BAD!",
-   "right_text": "..."
-  },
-  {
-   "visual": "quote",
-   "quote": "Stick to tractors.",
-   "who": "Enzo Ferrari, as the story goes",
-   "text": "The story goes, Enzo tells him: stick to tractors.",
-   "cam": "push",
-   "sfx": "impact_late"
-  },
-  {
-   "visual": "counter_reveal",
-   "value": 1963,
-   "start": 1948,
-   "label": "HIS OWN CAR COMPANY",
-   "text": "So in 1963, he builds his own.",
-   "cam": "pull",
-   "sfx": "counter"
-  },
-  {
-   "visual": "hero",
-   "big": "SUPERCAR LEGEND",
-   "text": "Today the tractor guy's cars are famous worldwide.",
-   "cam": "push",
-   "sfx": "impact",
-   "color": [
-    255,
-    120,
-    20
-   ]
-  },
-  {
-   "visual": "loop",
-   "text": "And it all started because",
-   "cam": "push",
-   "sfx": "riser"
-  }
- ],
+ "mode": "film",
+ "caption": "All because of a broken clutch. #behindthebadge #lamborghini #ferrari #carstory #cartok",
  "sources": [
-  "autos.yahoo.com 10-lira tractor clutch (Car and Driver)",
-  "automotivehalloffame.org Lamborghini",
-  "uk.style.yahoo.com Lamborghini 1963"
+  "autos.yahoo.com - Lamborghini Supercars Exist Because of a 10-Lira Tractor Clutch (Car and Driver, Valentino Balboni)",
+  "automotivehalloffame.org - Ferruccio Lamborghini (1948 tractors, Ferrari 250GT, faulty clutch, same parts as tractors)",
+  "footmanjames.co.uk - Lamborghini Trattori 1948, built from discarded war trucks",
+  "uk.style.yahoo.com - Automobili Lamborghini founded May 1963 in Sant'Agata Bolognese, not far from Ferrari",
+  "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)"
+ ],
+ "scenes": [
+  {"visual": "faceoff", "big": "THE TRACTOR GUY vs FERRARI", "right": "tractor",
+   "text": "This is the story of how one angry tractor maker created Ferrari's biggest rival."},
+  {"visual": "factory", "label": "LAMBORGHINI TRATTORI", "year": "1948",
+   "text": "Italy, 1948. Ferruccio Lamborghini starts building tractors, out of old army trucks left over from the war."},
+  {"visual": "coins", "big": "RICH",
+   "text": "Farmers love them. His company grows fast, and Ferruccio becomes very, very rich."},
+  {"visual": "showroom", "color": [200, 24, 30],
+   "text": "So he treats himself to one of the best sports cars money can buy. A Ferrari."},
+  {"visual": "repairs", "big": "BROKEN. AGAIN.",
+   "text": "But there's a problem. The clutch keeps breaking. Again, and again, and again."},
+  {"visual": "workshop",
+   "text": "Fed up, he tells his own tractor mechanics to take the Ferrari apart."},
+  {"visual": "clutch_reveal", "left": "FERRARI", "right": "HIS TRACTOR", "big": "THE SAME PART",
+   "text": "And what do they find? The clutch inside his expensive Ferrari is the same kind of part he puts in his own cheap tractors."},
+  {"visual": "office", "quote": "Stick to tractors.",
+   "text": "So Ferruccio goes to Enzo Ferrari himself to complain. And Enzo, as the story goes, tells him: stick to your tractors."},
+  {"visual": "factory", "label": "AUTOMOBILI LAMBORGHINI", "year": "1963", "new": true,
+   "text": "Big mistake. In 1963, Ferruccio starts his own car company, just down the road from Ferrari."},
+  {"visual": "hero", "big": "LAMBORGHINI", "color": [255, 150, 20],
+   "text": "Its name? Lamborghini. And it all started with a broken clutch."}
  ]
 }

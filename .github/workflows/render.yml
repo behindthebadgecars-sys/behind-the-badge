@@ -28,8 +28,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg
       - name: Python packages
         run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install "kokoro>=0.9" soundfile numpy pillow
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts faster-whisper "kokoro>=0.9" soundfile numpy pillow
       - name: Restore rendered videos
         uses: actions/cache@v4
         with:
