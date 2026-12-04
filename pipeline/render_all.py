@@ -60,9 +60,14 @@ for i, fn in enumerate(files):
     else:
         print("== cached", sid)
     os.makedirs(os.path.join(PUB, "videos"), exist_ok=True)
+    try:
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-i", video, "-af", "volumedetect", "-vn", "-f", "null", "-"], capture_output=True, text=True).stderr
+        vol = [l.split("] ")[-1] for l in r.splitlines() if "mean_volume" in l or "max_volume" in l]
+    except Exception as e: vol = [str(e)]
     shutil.copy(video, os.path.join(PUB, "videos", f"{sid}.mp4"))
     manifest.append({"id": sid, "video": f"videos/{sid}.mp4", "caption": story.get("caption", ""),
-                     "post_date": str(START + datetime.timedelta(days=i)), "sources": story.get("sources", [])})
+                     "post_date": str(START + datetime.timedelta(days=i)), "sources": story.get("sources", []),
+                     "audio": vol, "mb": round(os.path.getsize(video) / 1e6, 1)})
 json.dump({"generated": datetime.datetime.utcnow().isoformat() + "Z", "voice": VOICE, "posts": manifest},
           open(os.path.join(PUB, "manifest.json"), "w"), indent=1)
 open(os.path.join(PUB, "index.html"), "w").write(

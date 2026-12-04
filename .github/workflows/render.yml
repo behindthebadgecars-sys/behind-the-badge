@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -38,6 +38,15 @@ jobs:
           restore-keys: renders-
       - name: Voice + render
         run: python pipeline/render_all.py
+      - name: Publish videos to dist branch (used by the upload task)
+        run: |
+          cd public
+          git init -q -b dist
+          git config user.name "Behind The Badge bot"
+          git config user.email "behindthebadgecars@gmail.com"
+          git add -A && git commit -q -m "dist ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" dist
+          rm -rf .git
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
