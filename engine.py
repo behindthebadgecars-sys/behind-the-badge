@@ -2,7 +2,7 @@
 python3 engine.py story.json out_dir [--stills]
 Scene length = voice-over length ("audio_dur") when present, else word count x SPW.
 """
-import json, math, os, subprocess, sys, wave, random
+import json, math, os, subprocess, sys, wave, random, hashlib
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
@@ -715,9 +715,58 @@ def building(img, cx, base, w, h, label, modern=False, lit=1.0):
     d.rounded_rectangle([cx - sw / 2, base - h - (130 if not modern else 70), cx + sw / 2, base - h - (70 if not modern else 10)], radius=12, fill=(250, 246, 236, 255))
     d.text((cx - f.getlength(label) / 2, base - h - (124 if not modern else 64)), label, font=f, fill=(40, 36, 40))
 
+_imgc = {}
+_shade = None
+def load_cover(path, scale=1.16):
+    if path not in _imgc:
+        im = Image.open(path).convert("RGB"); tw, th = int(W * scale), int(H * scale)
+        r = max(tw / im.width, th / im.height); im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
+        x0, y0 = (im.width - tw) // 2, (im.height - th) // 2
+        _imgc[path] = im.crop((x0, y0, x0 + tw, y0 + th)).convert("RGBA")
+        if len(_imgc) > 12: _imgc.pop(next(iter(_imgc)))
+    return _imgc[path]
+
+def shade_layer():
+    global _shade
+    if _shade is None:
+        a = np.zeros((H, W, 4), np.uint8); y = np.arange(H)[:, None]
+        top = np.clip(1 - y / 700, 0, 1) * 170; bot = np.clip((y - 1200) / 720, 0, 1) * 200
+        a[..., 3] = np.maximum(top, bot).astype(np.uint8).repeat(W, 1)
+        _shade = Image.fromarray(a, "RGBA")
+    return _shade
+
 def scene_film(img, sc, v, lt, dur, t):
     cx = W / 2; d = ImageDraw.Draw(img); flash = 0.0; floor = 1300
-    if v == "factory":
+    if v == "image":
+        src = load_cover(sc["image"]); mv = int(hashlib.md5(sc["prompt"].encode()).hexdigest(), 16) % 4
+        p = eio(pr(lt, 0, dur)); sw, sh = src.size; z = 1.0 + 0.10 * (p if mv % 2 == 0 else 1 - p)
+        cw, ch = sw / z, sh / z; ex, ey = sw - cw, sh - ch
+        fx = {0: 0.5, 1: 0.5, 2: p, 3: 1 - p}[mv]; fy = 0.5 + 0.15 * (p - 0.5) * (1 if mv < 2 else -1)
+        x0, y0 = ex * fx, ey * min(1, max(0, fy))
+        frame_ = src.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR)
+        img.paste(frame_, (0, 0)); img.alpha_composite(shade_layer())
+        dust(img, t, 5, 26, (255, 230, 200))
+        st = word_time(sc, sc["sync"], 0.35) if sc.get("sync") else 0.35
+        if sc.get("year"):
+            e = eo(pr(lt, 0.2, 0.9))
+            ctext(img, cx, 380, sc["year"], F(BOLD, 190), WHITE, e, scale=1.15 - 0.15 * e, stroke=5)
+            if sc.get("place"): ctext(img, cx, 520, sc["place"], F(BOLD, 64), (255, 220, 190), eo(pr(lt, 0.6, 1.1)), stroke=4)
+        if sc.get("big"):
+            b = bo(pr(lt, st, st + 0.35))
+            if b > 0:
+                lines = wrap(sc["big"], F(BOLD, 104), 940)
+                for i, ln in enumerate(lines):
+                    ctext(img, cx, 400 + i * 118, ln, F(BOLD, 104), ORANGE if i == 0 else WHITE, cl(b * 1.4), scale=max(.05, 1.8 - 0.8 * b), stroke=6)
+                if sc.get("sync"): flash = 0.45 * (1 - pr(lt, st, st + 0.3))
+        if sc.get("quote"):
+            b = bo(pr(lt, st, st + 0.35))
+            if b > 0:
+                f = F(BOLD, 58); tw = f.getlength(sc["quote"]) + 80; bw, bh = tw * b, 150 * b; bx, by = cx - bw / 2, 1180
+                d.rounded_rectangle([bx, by - bh, bx + bw, by], radius=int(50 * b), fill=(250, 250, 252, 240))
+                d.polygon([(cx + 60 * b, by - 2), (cx + 120 * b, by + 60 * b), (cx + 150 * b, by - 2)], fill=(250, 250, 252, 240))
+                if b > 0.85: ctext(img, cx, by - bh / 2, sc["quote"], f, (25, 25, 32), 1, shadow=False)
+                flash = 0.3 * (1 - pr(lt, st, st + 0.3))
+    elif v == "factory":
         modern = sc.get("new", False); p = eo(pr(lt, 0, 0.8))
         ctext(img, cx, 430, sc["year"], F(BOLD, 200), WHITE if not modern else ORANGE, p, scale=1.15 - 0.15 * p, stroke=4)
         if not modern:
@@ -807,6 +856,9 @@ def scene_film(img, sc, v, lt, dur, t):
 
 def film_reveal_time(sc, dur):
     v = sc["visual"]
+    if v == "image":
+        if sc.get("sync"): return word_time(sc, sc["sync"], 0.35)
+        return 0.35 if sc.get("big") and sc is not None and sc.get("year") is None and False else None
     if v == "clutch_reveal": return word_time(sc, "same", dur * 0.5)
     if v == "office": return word_time(sc, "stick", dur * 0.6)
     if v == "faceoff": return 0.45
@@ -893,9 +945,12 @@ def frame(story, tl, total, t, BG, FIN):
             nsc = story["scenes"][k + 1]; nlt = lt - dur
             nimg, _ = scene_draw(nsc, nlt, tl[k + 1][1], t, BG)
             nimg = camera(nimg, "push", 0)
-            comp = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-            comp.alpha_composite(img, (int(-W * e), 0)); comp.alpha_composite(nimg, (int(W * (1 - e)), 0))
-            img = comp
+            if sc["visual"] == "image" and nsc["visual"] == "image":
+                img = Image.blend(img, nimg, e)
+            else:
+                comp = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+                comp.alpha_composite(img, (int(-W * e), 0)); comp.alpha_composite(nimg, (int(W * (1 - e)), 0))
+                img = comp
         else:
             captions_film(img, sc, lt)
     else:
@@ -1014,6 +1069,7 @@ def backgrounds(story):
     for k, sc in enumerate(story["scenes"]):
         v = sc["visual"]
         bgk = sc.get("bg")
+        if v == "image": BG[id(sc)] = Image.new("RGBA", (W, H), (0, 0, 0, 255)); continue
         if v == "factory": BG[id(sc)] = city_bg() if sc.get("new") else hills_bg(); continue
         if v in ("showroom", "office"): BG[id(sc)] = stage_bg(k, (16, 12, 14), (44, 26, 22), (255, 200, 150), 1300); continue
         if v in ("repairs",): BG[id(sc)] = stage_bg(k, (20, 8, 10), (40, 16, 18), RED, 1300); continue

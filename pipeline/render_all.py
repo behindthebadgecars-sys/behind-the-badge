@@ -87,6 +87,9 @@ for i, fn in enumerate(files):
     hsh = story_hash(sp); video = os.path.join(OUT, f"{sid}-{hsh}.mp4")
     if not os.path.exists(video):
         print("== rendering", sid, flush=True)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from images import ensure_images
+        ensure_images(story, os.path.join(OUT, "img"))
         for k, sc in enumerate(story["scenes"]):
             vp = os.path.join(VO, f"{sid}_{k:02d}_{TTS}.wav")
             sc["voice"] = vp; sc["voice_len"] = speak(sc["text"], vp)

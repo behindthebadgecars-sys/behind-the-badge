@@ -11,25 +11,67 @@
   "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)"
  ],
  "scenes": [
-  {"visual": "faceoff", "big": "THE TRACTOR GUY vs FERRARI", "right": "tractor",
-   "text": "This is the story of how one angry tractor maker created Ferrari's biggest rival."},
-  {"visual": "factory", "label": "LAMBORGHINI TRATTORI", "year": "1948",
-   "text": "Italy, 1948. Ferruccio Lamborghini starts building tractors, out of old army trucks left over from the war."},
-  {"visual": "coins", "big": "RICH",
-   "text": "Farmers love them. His company grows fast, and Ferruccio becomes very, very rich."},
-  {"visual": "showroom", "color": [200, 24, 30],
-   "text": "So he treats himself to one of the best sports cars money can buy. A Ferrari."},
-  {"visual": "repairs", "big": "BROKEN. AGAIN.",
-   "text": "But there's a problem. The clutch keeps breaking. Again, and again, and again."},
-  {"visual": "workshop",
-   "text": "Fed up, he tells his own tractor mechanics to take the Ferrari apart."},
-  {"visual": "clutch_reveal", "left": "FERRARI", "right": "HIS TRACTOR", "big": "THE SAME PART",
-   "text": "And what do they find? The clutch inside his expensive Ferrari is the same kind of part he puts in his own cheap tractors."},
-  {"visual": "office", "quote": "Stick to tractors.",
-   "text": "So Ferruccio goes to Enzo Ferrari himself to complain. And Enzo, as the story goes, tells him: stick to your tractors."},
-  {"visual": "factory", "label": "AUTOMOBILI LAMBORGHINI", "year": "1963", "new": true,
-   "text": "Big mistake. In 1963, Ferruccio starts his own car company, just down the road from Ferrari."},
-  {"visual": "hero", "big": "LAMBORGHINI", "color": [255, 150, 20],
-   "text": "Its name? Lamborghini. And it all started with a broken clutch."}
- ]
+  {
+   "text": "This is the story of how one angry tractor maker created Ferrari's biggest rival.",
+   "visual": "image",
+   "prompt": "the industrialist standing between a green farm tractor and a shiny red 1950s Italian sports car, dramatic standoff, spotlights, smoke",
+   "big": "THE TRACTOR GUY vs FERRARI"
+  },
+  {
+   "text": "Italy, 1948. Ferruccio Lamborghini starts building tractors, out of old army trucks left over from the war.",
+   "visual": "image",
+   "prompt": "post-war Italian workshop in 1948, the industrialist building a green tractor out of old army truck parts, sparks flying, sunlight through dusty windows",
+   "year": "1948",
+   "place": "ITALY"
+  },
+  {
+   "text": "Farmers love them. His company grows fast, and Ferruccio becomes very, very rich.",
+   "visual": "image",
+   "prompt": "many green tractors rolling out of a busy Italian factory, happy farmers waving, golden sunset over the fields"
+  },
+  {
+   "text": "So he treats himself to one of the best sports cars money can buy. A Ferrari.",
+   "visual": "image",
+   "prompt": "the industrialist proudly admiring his shiny red 1950s Italian grand touring sports car in a luxurious showroom"
+  },
+  {
+   "text": "But there's a problem. The clutch keeps breaking. Again, and again, and again.",
+   "visual": "image",
+   "prompt": "a red 1950s sports car broken down at the side of a country road, smoke pouring from the engine, the industrialist frustrated with his arms raised",
+   "big": "BROKEN. AGAIN."
+  },
+  {
+   "text": "Fed up, he tells his own tractor mechanics to take the Ferrari apart.",
+   "visual": "image",
+   "prompt": "tractor mechanics in blue overalls taking apart a red 1950s sports car on a lift in a rustic tractor workshop, the industrialist watching, parts on the floor"
+  },
+  {
+   "text": "And what do they find? The clutch inside his expensive Ferrari is the same kind of part he puts in his own cheap tractors.",
+   "visual": "image",
+   "prompt": "two identical clutch discs side by side on an old wooden workbench, dramatic spotlight, close-up, mechanical detail",
+   "big": "THE SAME PART",
+   "sync": "same"
+  },
+  {
+   "text": "So Ferruccio goes to Enzo Ferrari himself to complain. And Enzo, as the story goes, tells him: stick to your tractors.",
+   "visual": "image",
+   "prompt": "the industrialist arguing with a stern older car company boss behind a large wooden desk in a 1960s Italian office, tense mood",
+   "quote": "Stick to your tractors.",
+   "sync": "stick"
+  },
+  {
+   "text": "Big mistake. In 1963, Ferruccio starts his own car company, just down the road from Ferrari.",
+   "visual": "image",
+   "prompt": "a brand new modern car factory in the Italian countryside in 1963, the industrialist proudly standing at the gates, morning light",
+   "year": "1963"
+  },
+  {
+   "text": "Its name? Lamborghini. And it all started with a broken clutch.",
+   "visual": "image",
+   "prompt": "a sleek orange 1960s Italian sports car speeding along a winding mountain road at sunset, motion blur, epic",
+   "big": "LAMBORGHINI",
+   "sync": "lamborghini"
+  }
+ ],
+ "character": "the main character is a confident Italian industrialist in his 40s with dark slicked-back hair and a thick mustache, wearing a 1950s brown suit"
 }
