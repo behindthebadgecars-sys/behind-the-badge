@@ -692,7 +692,7 @@ def finishing():
     yy, xx = np.mgrid[0:H, 0:W]
     v = 1 - 0.55 * np.clip(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2, 0, 1)
     rs = np.random.RandomState(9)
-    grains = [np.kron(rs.randn(H // 2, W // 2), np.ones((2, 2)))[..., None] * 7 for _ in range(6)]
+    grains = [np.kron(rs.randn(H // 4, W // 4), np.ones((4, 4)))[..., None] * 2.5 for _ in range(4)]
     return v[..., None].astype(np.float32), [g.astype(np.float32) for g in grains]
 
 def frame(story, tl, total, t, BG, FIN):
@@ -711,7 +711,7 @@ def frame(story, tl, total, t, BG, FIN):
     d.ellipse([(W - pw) / 2 + 24, 222, (W - pw) / 2 + 42, 240], fill=ORANGE + (255,))
     d.text(((W - pw) / 2 + 58, 208), lab, font=f, fill=WHITE)
     vig, grains = FIN
-    a = np.asarray(img.convert("RGB"), np.float32) * vig + grains[int(t * FPS) % 6]
+    a = np.asarray(img.convert("RGB"), np.float32) * vig + grains[int(t * FPS / 3) % 4]
     if flash > 0: a = a + (255 - a) * flash * 0.8
     return np.clip(a, 0, 255).astype(np.uint8)
 
@@ -822,8 +822,8 @@ if __name__ == "__main__":
     wav = os.path.join(out, story["id"] + ".wav"); audio(story, tl, total, wav)
     final = os.path.join(out, f"btb_{story['id']}.mp4"); tmp = final[:-4] + ".tmp.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-i", wav, "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp]
+           "-i", "-", "-i", wav, "-c:v", "libx264", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "160k", "-ac", "2", "-shortest", "-movflags", "+faststart", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(int(total * FPS)): p.stdin.write(frame(story, tl, total, i / FPS, BG, FIN).tobytes())
     p.stdin.close()
