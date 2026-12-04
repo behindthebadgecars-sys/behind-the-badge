@@ -1188,7 +1188,7 @@ if __name__ == "__main__":
     final = os.path.join(out, f"btb_{story['id']}.mp4"); tmp = final[:-4] + ".tmp.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
            "-i", "-", "-i", wav, "-c:v", "libx264", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "160k", "-ac", "2", "-shortest", "-movflags", "+faststart", tmp]
+           "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ac", "2", "-ar", "44100", "-shortest", "-movflags", "+faststart", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(int(total * FPS)): p.stdin.write(frame(story, tl, total, i / FPS, BG, FIN).tobytes())
     p.stdin.close()
