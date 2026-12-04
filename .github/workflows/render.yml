@@ -36,6 +36,10 @@ jobs:
           key: renders-${{ github.run_id }}
           restore-keys: renders-
       - name: Voice + render
+        env:
+          CF_ACCOUNT_ID: 38860007ba50092d0e8ffd3941f0b4ae
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python pipeline/render_all.py
       - name: Publish videos to dist branch (used by the upload task)
         run: |
