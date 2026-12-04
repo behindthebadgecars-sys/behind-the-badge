@@ -101,7 +101,7 @@ def speak(text, path):
 def story_hash(path):
     h = hashlib.sha1()
     for p in (path, os.path.join(ROOT, "engine.py")): h.update(open(p, "rb").read())
-    h.update(f"{TTS}{VOICE}{LANG}{SPEED}{bool(os.environ.get('ELEVENLABS_API_KEY'))}{bool(os.environ.get('CF_API_TOKEN'))}".encode())
+    h.update(f"{TTS}{VOICE}{LANG}{SPEED}{bool(os.environ.get('ELEVENLABS_API_KEY'))}{bool(os.environ.get('CF_API_TOKEN'))}{bool(os.environ.get('FAL_KEY'))}".encode())
     return h.hexdigest()[:10]
 
 manifest = []
