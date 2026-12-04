@@ -52,6 +52,30 @@ def word_times(path, text):
     for w, x in zip(words, wts): out.append([w, round(t0 + (t1 - t0) * acc / tot, 3)]); acc += x
     return out
 
+EL_VOICE = os.environ.get("BTB_EL_VOICE", "nPczCjzI2devNBz1zQrb")   # premade storyteller voice "Brian"
+def speak_elevenlabs(text, path, prev_text="", next_text=""):
+    """ElevenLabs TTS with character timestamps -> wav + word start times."""
+    import base64, urllib.request
+    body = {"text": text, "model_id": "eleven_multilingual_v2", "previous_text": prev_text, "next_text": next_text,
+            "voice_settings": {"stability": 0.38, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True}}
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{EL_VOICE}/with-timestamps?output_format=mp3_44100_128",
+                                 data=json.dumps(body).encode(), headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r: res = json.loads(r.read())
+    mp3 = path[:-4] + ".mp3"; open(mp3, "wb").write(base64.b64decode(res["audio_base64"]))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", "44100", path], check=True)
+    al = res.get("alignment") or {}; chars = al.get("characters", []); st = al.get("character_start_times_seconds", [])
+    words, cur, start = [], "", None
+    for c, t0 in zip(chars, st):
+        if c.isspace():
+            if cur: words.append([cur, round(start, 3)]); cur = ""
+        else:
+            if not cur: start = t0
+            cur += c
+    if cur: words.append([cur, round(start, 3)])
+    import wave as _w
+    with _w.open(path) as wf: dur = wf.getnframes() / wf.getframerate()
+    return dur, words
+
 _pipe = None
 def speak(text, path):
     if TTS == "chatterbox":
@@ -77,7 +101,7 @@ def speak(text, path):
 def story_hash(path):
     h = hashlib.sha1()
     for p in (path, os.path.join(ROOT, "engine.py")): h.update(open(p, "rb").read())
-    h.update(f"{TTS}{VOICE}{LANG}{SPEED}".encode())
+    h.update(f"{TTS}{VOICE}{LANG}{SPEED}{bool(os.environ.get('ELEVENLABS_API_KEY'))}{bool(os.environ.get('CF_API_TOKEN'))}".encode())
     return h.hexdigest()[:10]
 
 manifest = []
@@ -91,10 +115,16 @@ for i, fn in enumerate(files):
         from images import ensure_images
         ensure_images(story, os.path.join(OUT, "img"))
         for k, sc in enumerate(story["scenes"]):
-            vp = os.path.join(VO, f"{sid}_{k:02d}_{TTS}.wav")
-            sc["voice"] = vp; sc["voice_len"] = speak(sc["text"], vp)
-            wt = word_times(vp, sc["text"])
-            if wt: sc["words"] = wt
+            vp = os.path.join(VO, f"{sid}_{k:02d}_{'el' if os.environ.get('ELEVENLABS_API_KEY') else TTS}.wav")
+            sc["voice"] = vp
+            if os.environ.get("ELEVENLABS_API_KEY"):
+                prev_t = story["scenes"][k - 1]["text"] if k else ""
+                next_t = story["scenes"][k + 1]["text"] if k + 1 < len(story["scenes"]) else ""
+                sc["voice_len"], wt = speak_elevenlabs(sc["text"], vp, prev_t, next_t)
+            else:
+                sc["voice_len"] = speak(sc["text"], vp); wt = word_times(vp, sc["text"])
+            if wt and len(wt) == len(sc["text"].split()): sc["words"] = wt
+            elif wt: sc["words"] = None
         tmp = os.path.join(OUT, f"_{sid}.json"); json.dump(story, open(tmp, "w"))
         work = os.path.join(OUT, "_work"); os.makedirs(work, exist_ok=True)
         subprocess.run([sys.executable, os.path.join(ROOT, "engine.py"), tmp, work], check=True)

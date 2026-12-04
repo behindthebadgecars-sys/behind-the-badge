@@ -36,7 +36,8 @@ def ensure_images(story, cache_dir):
     ch = story.get("character", "")
     for k, sc in enumerate(story["scenes"]):
         if not sc.get("prompt"): continue
-        key = hashlib.sha1(f"{sc['prompt']}|{ch}|{k}".encode()).hexdigest()[:8]
+        prov = "cf" if os.environ.get("CF_API_TOKEN") else "pol"
+        key = hashlib.sha1(f"{sc['prompt']}|{ch}|{k}|{prov}|{STYLE}".encode()).hexdigest()[:8]
         p = os.path.join(cache_dir, f"{story['id']}_{k:02d}_{key}.jpg")
         if not os.path.exists(p):
             print("image", story["id"], k, flush=True); generate(sc["prompt"], p, seed=1000 + k, character=ch)
