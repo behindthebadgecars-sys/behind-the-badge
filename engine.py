@@ -791,10 +791,13 @@ class ClipReader:
 _clips = {}
 def shot_frame(sh, ls, sd):
     if sh.get("clip"):
-        r = _clips.get(sh["clip"])
-        if r is None: r = _clips[sh["clip"]] = ClipReader(sh["clip"], sd)
-        f = r.frame(int(max(0, ls) * FPS))
-        if f is not None: return f
+        try:
+            r = _clips.get(sh["clip"])
+            if r is None: r = _clips[sh["clip"]] = ClipReader(sh["clip"], sd)
+            f = r.frame(int(max(0, ls) * FPS))
+            if f is not None: return f
+        except Exception as e:
+            print("clip error, using still:", e); sh.pop("clip", None)
     return parallax_frame(sh, cl(ls / max(0.1, sd)))
 
 def shots_base(sc, lt, dur):

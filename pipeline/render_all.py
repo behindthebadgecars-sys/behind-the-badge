@@ -104,33 +104,51 @@ def story_hash(path):
     h.update(f"{TTS}{VOICE}{LANG}{SPEED}{bool(os.environ.get('ELEVENLABS_API_KEY'))}{bool(os.environ.get('CF_API_TOKEN'))}{bool(os.environ.get('FAL_KEY'))}".encode())
     return h.hexdigest()[:10]
 
+def voice_scene(story, k, sc, vp):
+    """ElevenLabs -> Chatterbox -> Kokoro; never raises."""
+    if os.environ.get("ELEVENLABS_API_KEY"):
+        try:
+            prev_t = story["scenes"][k - 1]["text"] if k else ""
+            next_t = story["scenes"][k + 1]["text"] if k + 1 < len(story["scenes"]) else ""
+            return speak_elevenlabs(sc["text"], vp, prev_t, next_t)
+        except Exception as e: print("elevenlabs failed, fallback:", e)
+    try:
+        ln = speak(sc["text"], vp); return ln, word_times(vp, sc["text"])
+    except Exception as e:
+        print("all voices failed, silent scene:", e); return None, None
+
+def build(story, sid, video):
+    print("== rendering", sid, flush=True)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from images import ensure_images
+    try: ensure_images(story, os.path.join(OUT, "img"))
+    except Exception as e: print("media step failed (continuing):", e)
+    for k, sc in enumerate(story["scenes"]):
+        vp = os.path.join(VO, f"{sid}_{k:02d}_{'el' if os.environ.get('ELEVENLABS_API_KEY') else TTS}.wav")
+        ln, wt = voice_scene(story, k, sc, vp)
+        if ln: sc["voice"], sc["voice_len"] = vp, ln
+        else: sc.pop("voice", None)
+        sc["words"] = wt if wt and len(wt) == len(sc["text"].split()) else None
+    tmp = os.path.join(OUT, f"_{sid}.json"); json.dump(story, open(tmp, "w"))
+    work = os.path.join(OUT, "_work"); os.makedirs(work, exist_ok=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, "engine.py"), tmp, work], check=True)
+    shutil.move(os.path.join(work, f"btb_{sid}.mp4"), video)
+    for old in os.listdir(OUT):
+        if old.startswith(sid + "-") and old != os.path.basename(video): os.remove(os.path.join(OUT, old))
+
 manifest = []
 files = sorted(f for f in os.listdir(STORIES) if f.endswith(".json"))
 for i, fn in enumerate(files):
     sp = os.path.join(STORIES, fn); story = json.load(open(sp)); sid = story["id"]
     hsh = story_hash(sp); video = os.path.join(OUT, f"{sid}-{hsh}.mp4")
     if not os.path.exists(video):
-        print("== rendering", sid, flush=True)
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from images import ensure_images
-        ensure_images(story, os.path.join(OUT, "img"))
-        for k, sc in enumerate(story["scenes"]):
-            vp = os.path.join(VO, f"{sid}_{k:02d}_{'el' if os.environ.get('ELEVENLABS_API_KEY') else TTS}.wav")
-            sc["voice"] = vp
-            if os.environ.get("ELEVENLABS_API_KEY"):
-                prev_t = story["scenes"][k - 1]["text"] if k else ""
-                next_t = story["scenes"][k + 1]["text"] if k + 1 < len(story["scenes"]) else ""
-                sc["voice_len"], wt = speak_elevenlabs(sc["text"], vp, prev_t, next_t)
-            else:
-                sc["voice_len"] = speak(sc["text"], vp); wt = word_times(vp, sc["text"])
-            if wt and len(wt) == len(sc["text"].split()): sc["words"] = wt
-            elif wt: sc["words"] = None
-        tmp = os.path.join(OUT, f"_{sid}.json"); json.dump(story, open(tmp, "w"))
-        work = os.path.join(OUT, "_work"); os.makedirs(work, exist_ok=True)
-        subprocess.run([sys.executable, os.path.join(ROOT, "engine.py"), tmp, work], check=True)
-        shutil.move(os.path.join(work, f"btb_{sid}.mp4"), video)
-        for old in os.listdir(OUT):                          # drop stale renders of this story
-            if old.startswith(sid + "-") and old != os.path.basename(video): os.remove(os.path.join(OUT, old))
+        try:
+            build(story, sid, video)
+        except Exception as e:
+            import traceback; traceback.print_exc(); print("== FAILED", sid, e)
+            prev = sorted(f for f in os.listdir(OUT) if f.startswith(sid + "-") and f.endswith(".mp4"))
+            if not prev: continue
+            video = os.path.join(OUT, prev[-1]); print("   using previous render", video)
     else:
         print("== cached", sid)
     os.makedirs(os.path.join(PUB, "videos"), exist_ok=True)

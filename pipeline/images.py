@@ -45,7 +45,13 @@ def gen_image(full, path, seed):
             open(path, "wb").write(img); print("  pollinations ok"); time.sleep(16); return
         except Exception as e:
             print("  pollinations retry", k, e); time.sleep(20 * (k + 1))
-    raise RuntimeError("no image provider worked")
+    # last resort: never crash -> soft gradient frame so the video still renders
+    print("  ALL IMAGE PROVIDERS FAILED, using placeholder")
+    from PIL import Image
+    import numpy as np
+    y = np.linspace(0, 1, IH)[:, None, None]
+    arr = (np.array([20, 18, 28]) * (1 - y) + np.array([70, 40, 30]) * y).repeat(IW, 1).astype("uint8")
+    Image.fromarray(arr, "RGB").save(path)
 
 _depth = None
 def gen_depth(img_path, out_path):
@@ -85,7 +91,9 @@ def ensure_images(story, cache_dir):
             key = hashlib.sha1(f"{full}|{k}|{j}".encode()).hexdigest()[:10]
             p = os.path.join(cache_dir, f"{story['id']}_{k:02d}_{j}_{key}.jpg")
             if not os.path.exists(p):
-                print("shot", story["id"], k, j, flush=True); gen_image(full, p, 1000 + 10 * k + j); n += 1
+                print("shot", story["id"], k, j, flush=True)
+                try: gen_image(full, p, 1000 + 10 * k + j); n += 1
+                except Exception as e: print("  image error", e)
             sh["image"] = p
             dp = p[:-4] + "_depth.png"
             if os.path.exists(dp) or gen_depth(p, dp): sh["depth"] = dp
