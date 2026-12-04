@@ -2,8 +2,9 @@
 are set, otherwise Pollinations (free, no key). Images are cached in out/img/."""
 import base64, hashlib, json, os, time, urllib.parse, urllib.request
 
-STYLE = ("cinematic 3D animated film still, stylized characters, warm dramatic lighting, rich detail, "
-         "depth of field, vertical 9:16 composition, no text, no letters, no logos, no watermark")
+STYLE = ("Pixar-style 3D animated movie still, stylized cartoon characters with exaggerated proportions, "
+         "warm cinematic lighting, rich colorful detail, depth of field, vertical 9:16 composition, "
+         "no text, no letters, no logos, no watermark")
 
 def _get(url, data=None, headers=None, tries=4):
     for k in range(tries):
@@ -15,7 +16,8 @@ def _get(url, data=None, headers=None, tries=4):
     raise RuntimeError("image generation failed")
 
 def generate(prompt, path, seed=42, character=""):
-    full = f"{prompt}. {character}. {STYLE}" if character else f"{prompt}. {STYLE}"
+    use_char = character and "industrialist" in prompt
+    full = f"{prompt}. {character}. {STYLE}" if use_char else f"{prompt}. {STYLE}"
     acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
     if acc and tok:
         url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
