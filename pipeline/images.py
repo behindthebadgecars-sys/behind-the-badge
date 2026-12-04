@@ -5,7 +5,7 @@ import base64, hashlib, json, os, subprocess, time, uuid, urllib.parse, urllib.r
 
 STYLE = ("Pixar-style 3D animated movie still, stylized cartoon characters with expressive faces, "
          "warm cinematic lighting, rich colorful detail, depth of field, vertical 9:16 composition, "
-         "no text, no letters, no logos, no watermark")
+         "realistic vehicles without faces or eyes, no signs, no billboards, no text, no letters, no logos, no watermark")
 IW, IH = 1088, 1920
 
 def _req(url, data=None, headers=None, timeout=240):
