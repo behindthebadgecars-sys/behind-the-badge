@@ -19,12 +19,16 @@ def generate(prompt, path, seed=42, character=""):
     use_char = character and "industrialist" in prompt
     full = f"{prompt}. {character}. {STYLE}" if use_char else f"{prompt}. {STYLE}"
     acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    img = None
     if acc and tok:
-        url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-        body = json.dumps({"prompt": full, "seed": seed, "steps": 8}).encode()
-        res = json.loads(_get(url, body, {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}))
-        img = base64.b64decode(res["result"]["image"])
-    else:
+        try:
+            url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+            body = json.dumps({"prompt": full, "seed": seed, "steps": 8}).encode()
+            res = json.loads(_get(url, body, {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, tries=2))
+            img = base64.b64decode(res["result"]["image"])
+        except Exception as e:
+            print("CLOUDFLARE FAILED, falling back to Pollinations:", e)
+    if img is None:
         q = urllib.parse.quote(full)
         img = _get(f"https://image.pollinations.ai/prompt/{q}?width=1080&height=1920&seed={seed}&nologo=true&model=flux")
         time.sleep(16)                                          # anonymous tier: 1 request / 15 s
@@ -36,7 +40,7 @@ def ensure_images(story, cache_dir):
     ch = story.get("character", "")
     for k, sc in enumerate(story["scenes"]):
         if not sc.get("prompt"): continue
-        prov = "cf" if os.environ.get("CF_API_TOKEN") else "pol"
+        prov = "img"
         key = hashlib.sha1(f"{sc['prompt']}|{ch}|{k}|{prov}|{STYLE}".encode()).hexdigest()[:8]
         p = os.path.join(cache_dir, f"{story['id']}_{k:02d}_{key}.jpg")
         if not os.path.exists(p):
