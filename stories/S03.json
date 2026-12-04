@@ -1,0 +1,83 @@
+{
+ "caption": "It was never a propeller. #behindthebadge #bmw #carstory #cartok #mythbusting",
+ "sources": [
+  "bmwgroup.com BMW logo propeller myth",
+  "africacheck.org BMW logo",
+  "thedrive.com BMW logo"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "You've been lied to about the BMW logo.",
+   "cam": "push",
+   "big": "THE BMW LOGO MYTH",
+   "sfx": "impact"
+  },
+  {
+   "visual": "propeller",
+   "text": "Everyone says it's a spinning propeller.",
+   "cam": "push"
+  },
+  {
+   "visual": "hills_year",
+   "text": "But the logo was created in 1917.",
+   "cam": "panr",
+   "year": "1917",
+   "place": "MUNICH",
+   "bg": "city"
+  },
+  {
+   "visual": "stamp",
+   "text": "It kept the black ring of Rapp, the engine company BMW grew out of.",
+   "cam": "push",
+   "stamp": "RAPP MOTORENWERKE"
+  },
+  {
+   "visual": "flag",
+   "text": "And it filled the ring with the blue and white of Bavaria.",
+   "cam": "push"
+  },
+  {
+   "visual": "letter",
+   "text": "But the law banned state symbols in company logos. So the colors were flipped.",
+   "cam": "push",
+   "title": "TRADEMARK LAW",
+   "lines": [
+    "No state symbols",
+    "in company logos"
+   ],
+   "stamp": "FLIPPED"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Then, in 1929, an ad showed the logo on a spinning propeller.",
+   "cam": "push",
+   "year": "1929",
+   "place": "ONE ADVERTISEMENT",
+   "bg": "night"
+  },
+  {
+   "visual": "propeller",
+   "text": "People loved it. The myth was born.",
+   "cam": "push",
+   "big": "MYTH",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "quote",
+   "text": "Even BMW's archive boss admits it: for a long time, BMW made little effort to correct the myth.",
+   "cam": "push",
+   "quote": "BMW made little effort to correct the myth.",
+   "who": "BMW Group Classic archive director",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "loop",
+   "text": "So next time someone says propeller, tell them:",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S03",
+ "series": "BEHIND THE BADGE"
+}

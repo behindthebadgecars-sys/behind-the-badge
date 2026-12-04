@@ -1,0 +1,89 @@
+{
+ "caption": "From looms to the biggest car brand on Earth. #behindthebadge #toyota #carstory #cartok #japan",
+ "sources": [
+  "mag.toyota.co.uk from loom to vroom",
+  "wikipedia History of Toyota",
+  "hagerty.com Toyota loom"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "Toyota didn't start with cars. It started with weaving looms.",
+   "cam": "push",
+   "big": "TOYOTA MADE... LOOMS?",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Japan, 1924.",
+   "cam": "panr",
+   "year": "1924",
+   "place": "JAPAN",
+   "bg": "sunset"
+  },
+  {
+   "visual": "loom",
+   "text": "Inventor Sakichi Toyoda perfects his automatic loom.",
+   "cam": "push"
+  },
+  {
+   "visual": "coins",
+   "text": "It's a huge hit. The company grows fast.",
+   "cam": "pull",
+   "big": "SUCCESS",
+   "sfx": "sparkle"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "In 1933, his son Kiichiro starts a car division inside the loom company.",
+   "cam": "push",
+   "value": 1933,
+   "start": 1924,
+   "label": "CAR DIVISION",
+   "sfx": "counter"
+  },
+  {
+   "visual": "name_reveal",
+   "text": "The first cars carry the family name: Toyoda.",
+   "cam": "push",
+   "name": "TOYODA"
+  },
+  {
+   "visual": "flip",
+   "text": "Then one letter changes. Toyoda becomes Toyota.",
+   "cam": "push",
+   "a": "TOYODA",
+   "b": "TOYOTA",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "Written in Japanese katakana, Toyota takes eight strokes. And eight is a lucky number.",
+   "cam": "pull",
+   "value": 8,
+   "start": 0,
+   "label": "BRUSH STROKES",
+   "sfx": "counter"
+  },
+  {
+   "visual": "hero",
+   "text": "Today it's one of the biggest car brands on Earth.",
+   "cam": "push",
+   "big": "TOYOTA",
+   "color": [
+    230,
+    232,
+    238
+   ],
+   "sfx": "impact"
+  },
+  {
+   "visual": "loop",
+   "text": "All because of a loom. Which is why",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S05",
+ "series": "BEHIND THE BADGE"
+}

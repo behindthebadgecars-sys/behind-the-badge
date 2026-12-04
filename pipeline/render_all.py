@@ -1,0 +1,72 @@
+"""Behind The Badge pipeline: voice-over (Kokoro TTS) + render + publish folder.
+
+For every story in stories/ that is not yet rendered with the current engine and text:
+  1. speak every scene (Kokoro, open-source, Apache-2.0)
+  2. render the video with engine.py
+Then write public/ (videos + manifest.json) for GitHub Pages.
+"""
+import hashlib, json, os, shutil, subprocess, sys, datetime
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORIES, OUT, VO, PUB = (os.path.join(ROOT, d) for d in ("stories", "out", "vo", "public"))
+VOICE = os.environ.get("BTB_VOICE", "am_michael")
+LANG = os.environ.get("BTB_LANG", "a")          # a = American English, b = British
+SPEED = float(os.environ.get("BTB_SPEED", "1.05"))
+START = datetime.date.fromisoformat(os.environ.get("BTB_START", "2026-12-04"))
+for d in (OUT, VO, PUB): os.makedirs(d, exist_ok=True)
+
+_pipe = None
+def speak(text, path):
+    global _pipe
+    import soundfile as sf
+    if _pipe is None:
+        from kokoro import KPipeline
+        _pipe = KPipeline(lang_code=LANG)
+    chunks = []
+    for res in _pipe(text, voice=VOICE, speed=SPEED):
+        audio = res[2] if isinstance(res, tuple) else getattr(res, "audio", None)
+        if audio is None: continue
+        if hasattr(audio, "cpu"): audio = audio.cpu().numpy()
+        chunks.append(np.asarray(audio, dtype=np.float32))
+    a = np.concatenate(chunks) if chunks else np.zeros(2400, np.float32)
+    nz = np.where(np.abs(a) > 0.01)[0]                      # trim silence
+    if len(nz): a = a[max(0, nz[0] - 600): nz[-1] + 1800]
+    sf.write(path, a, 24000, subtype="PCM_16")
+    return len(a) / 24000
+
+def story_hash(path):
+    h = hashlib.sha1()
+    for p in (path, os.path.join(ROOT, "engine.py")): h.update(open(p, "rb").read())
+    h.update(f"{VOICE}{LANG}{SPEED}".encode())
+    return h.hexdigest()[:10]
+
+manifest = []
+files = sorted(f for f in os.listdir(STORIES) if f.endswith(".json"))
+for i, fn in enumerate(files):
+    sp = os.path.join(STORIES, fn); story = json.load(open(sp)); sid = story["id"]
+    hsh = story_hash(sp); video = os.path.join(OUT, f"{sid}-{hsh}.mp4")
+    if not os.path.exists(video):
+        print("== rendering", sid, flush=True)
+        for k, sc in enumerate(story["scenes"]):
+            vp = os.path.join(VO, f"{sid}_{k:02d}_{VOICE}.wav")
+            sc["voice"] = vp; sc["voice_len"] = speak(sc["text"], vp)
+        tmp = os.path.join(OUT, f"_{sid}.json"); json.dump(story, open(tmp, "w"))
+        work = os.path.join(OUT, "_work"); os.makedirs(work, exist_ok=True)
+        subprocess.run([sys.executable, os.path.join(ROOT, "engine.py"), tmp, work], check=True)
+        shutil.move(os.path.join(work, f"btb_{sid}.mp4"), video)
+        for old in os.listdir(OUT):                          # drop stale renders of this story
+            if old.startswith(sid + "-") and old != os.path.basename(video): os.remove(os.path.join(OUT, old))
+    else:
+        print("== cached", sid)
+    os.makedirs(os.path.join(PUB, "videos"), exist_ok=True)
+    shutil.copy(video, os.path.join(PUB, "videos", f"{sid}.mp4"))
+    manifest.append({"id": sid, "video": f"videos/{sid}.mp4", "caption": story.get("caption", ""),
+                     "post_date": str(START + datetime.timedelta(days=i)), "sources": story.get("sources", [])})
+json.dump({"generated": datetime.datetime.utcnow().isoformat() + "Z", "voice": VOICE, "posts": manifest},
+          open(os.path.join(PUB, "manifest.json"), "w"), indent=1)
+open(os.path.join(PUB, "index.html"), "w").write(
+    "<!doctype html><meta charset=utf-8><title>Behind The Badge</title><body style='font-family:sans-serif;background:#111;color:#eee'>"
+    "<h1>Behind The Badge – video queue</h1>" + "".join(
+        f"<p>{p['post_date']} – {p['id']}<br><video src='{p['video']}' width=270 controls></video><br>{p['caption']}</p>" for p in manifest))
+print("manifest:", len(manifest), "videos")

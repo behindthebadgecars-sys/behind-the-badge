@@ -1,0 +1,94 @@
+{
+ "caption": "The first gas station was a pharmacy. #behindthebadge #berthabenz #carstory #cartok #carhistory",
+ "sources": [
+  "britannica.com Bertha Benz",
+  "dpma.de Bertha Benz",
+  "wikipedia Bertha Benz Memorial Route"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "The first road trip in history was made in secret. By a mom.",
+   "cam": "push",
+   "big": "THE SECRET ROAD TRIP",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Germany, August 1888.",
+   "cam": "panr",
+   "year": "1888",
+   "place": "MANNHEIM",
+   "bg": "sunset"
+  },
+  {
+   "visual": "car_drive",
+   "text": "Bertha Benz takes her husband's new car. Without telling him.",
+   "cam": "push",
+   "color": [
+    90,
+    60,
+    40
+   ],
+   "old": true
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "She brings her two teenage sons.",
+   "cam": "pull",
+   "value": 2,
+   "start": 0,
+   "label": "TEENAGE SONS"
+  },
+  {
+   "visual": "route",
+   "text": "Destination: her mother's home in Pforzheim, about 106 kilometers away.",
+   "cam": "push",
+   "a": "MANNHEIM",
+   "b": "PFORZHEIM",
+   "km": 106
+  },
+  {
+   "visual": "gear_break",
+   "text": "On the way, the fuel runs out.",
+   "cam": "push",
+   "big": "OUT OF FUEL",
+   "sfx": "crack"
+  },
+  {
+   "visual": "stamp",
+   "text": "So she stops at a pharmacy in Wiesloch and buys a cleaning fluid called ligroin.",
+   "cam": "push",
+   "stamp": "PHARMACY"
+  },
+  {
+   "visual": "name_reveal",
+   "text": "That pharmacy is now known as the world's first gas station.",
+   "cam": "push",
+   "name": "FIRST GAS STATION",
+   "small": true,
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "hero",
+   "text": "She arrives after dark and sends her husband a telegram. It works.",
+   "cam": "push",
+   "big": "IT WORKS",
+   "color": [
+    150,
+    100,
+    60
+   ],
+   "old": true,
+   "sfx": "impact"
+  },
+  {
+   "visual": "loop",
+   "text": "And that's how the car was proven. Because",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S08",
+ "series": "BEHIND THE BADGE"
+}

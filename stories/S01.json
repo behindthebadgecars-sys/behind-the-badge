@@ -1,0 +1,113 @@
+{
+ "id": "S01",
+ "series": "BEHIND THE BADGE",
+ "caption": "He should have listened to the tractor guy. #behindthebadge #lamborghini #ferrari #carstory #cartok",
+ "scenes": [
+  {
+   "visual": "faceoff",
+   "big": "FERRARI vs THE TRACTOR GUY",
+   "text": "Ferrari insulted a tractor maker.",
+   "cam": "push",
+   "sfx": "impact",
+   "right": "tractor"
+  },
+  {
+   "visual": "hills_year",
+   "year": "1948",
+   "text": "Italy, 1948.",
+   "cam": "panr"
+  },
+  {
+   "visual": "tractor_drive",
+   "text": "Ferruccio Lamborghini builds tractors.",
+   "cam": "push"
+  },
+  {
+   "visual": "coins",
+   "big": "$$$",
+   "text": "He gets rich. Really rich.",
+   "cam": "pull",
+   "sfx": "sparkle"
+  },
+  {
+   "visual": "garage_cars",
+   "text": "So he buys Ferraris.",
+   "cam": "panl",
+   "color": [
+    200,
+    24,
+    30
+   ]
+  },
+  {
+   "visual": "gear_break",
+   "big": "BROKEN. AGAIN.",
+   "text": "But the clutch keeps breaking.",
+   "cam": "push",
+   "sfx": "crack"
+  },
+  {
+   "visual": "gear_closeup",
+   "text": "So he opens it up...",
+   "cam": "push",
+   "sfx": "riser"
+  },
+  {
+   "visual": "compare",
+   "big": "THE SAME PART",
+   "text": "It's the same kind of clutch he puts in his tractors.",
+   "cam": "pull",
+   "sfx": "impact_late",
+   "left": "FERRARI",
+   "right": "TRACTOR",
+   "item": "gear"
+  },
+  {
+   "visual": "bubbles",
+   "text": "He complains to Enzo Ferrari.",
+   "cam": "push",
+   "left_text": "YOUR CLUTCH IS BAD!",
+   "right_text": "..."
+  },
+  {
+   "visual": "quote",
+   "quote": "Stick to tractors.",
+   "who": "Enzo Ferrari, as the story goes",
+   "text": "The story goes, Enzo tells him: stick to tractors.",
+   "cam": "push",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "counter_reveal",
+   "value": 1963,
+   "start": 1948,
+   "label": "HIS OWN CAR COMPANY",
+   "text": "So in 1963, he builds his own.",
+   "cam": "pull",
+   "sfx": "counter"
+  },
+  {
+   "visual": "hero",
+   "big": "SUPERCAR LEGEND",
+   "text": "Today the tractor guy's cars are famous worldwide.",
+   "cam": "push",
+   "sfx": "impact",
+   "color": [
+    255,
+    120,
+    20
+   ]
+  },
+  {
+   "visual": "loop",
+   "text": "And it all started because",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "sources": [
+  "autos.yahoo.com 10-lira tractor clutch (Car and Driver)",
+  "automotivehalloffame.org Lamborghini",
+  "uk.style.yahoo.com Lamborghini 1963"
+ ]
+}

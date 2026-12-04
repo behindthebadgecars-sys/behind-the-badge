@@ -1,0 +1,98 @@
+{
+ "caption": "Four rings. Four companies. #behindthebadge #audi #carstory #cartok #carhistory",
+ "sources": [
+  "audi.com history of the logo",
+  "audi-mediacenter.com Auto Union 90 years",
+  "audi.com 75th anniversary four rings"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "Audi's badge has four rings. Here's why.",
+   "cam": "push",
+   "big": "WHY FOUR RINGS?",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Germany, 1932.",
+   "cam": "panr",
+   "year": "1932",
+   "place": "SAXONY, GERMANY",
+   "bg": "city"
+  },
+  {
+   "visual": "merge",
+   "text": "Four car companies: Audi, DKW, Horch and Wanderer.",
+   "cam": "push",
+   "labels": [
+    "AUDI",
+    "DKW",
+    "HORCH",
+    "WANDERER"
+   ],
+   "stage": "apart"
+  },
+  {
+   "visual": "letter",
+   "text": "The State Bank of Saxony pushes them together.",
+   "cam": "push",
+   "title": "STATE BANK OF SAXONY",
+   "lines": [
+    "Merge.",
+    "Now."
+   ],
+   "stamp": "MERGE"
+  },
+  {
+   "visual": "merge",
+   "text": "On June 29, 1932, they become one company.",
+   "cam": "push",
+   "labels": [
+    "AUDI",
+    "DKW",
+    "HORCH",
+    "WANDERER"
+   ],
+   "stage": "join",
+   "into": "AUTO UNION",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "name_reveal",
+   "text": "Its name: Auto Union. Its logo: four linked rings, one for each company.",
+   "cam": "push",
+   "name": "AUTO UNION"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "It instantly becomes the second-largest car group in Germany.",
+   "cam": "pull",
+   "value": 2,
+   "start": 9,
+   "prefix": "#",
+   "label": "IN GERMANY",
+   "sfx": "counter"
+  },
+  {
+   "visual": "hero",
+   "text": "Decades later, the company took the name Audi. The four rings stayed.",
+   "cam": "push",
+   "big": "FOUR RINGS",
+   "color": [
+    200,
+    204,
+    216
+   ],
+   "sfx": "impact"
+  },
+  {
+   "visual": "loop",
+   "text": "So every Audi on the road carries four companies. And that's why",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S04",
+ "series": "BEHIND THE BADGE"
+}

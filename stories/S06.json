@@ -1,0 +1,82 @@
+{
+ "caption": "Check your kitchen. #behindthebadge #peugeot #carstory #cartok #didyouknow",
+ "sources": [
+  "jalopnik.com Peugeot in your kitchen",
+  "tastingtable.com Peugeot pepper mill",
+  "us.peugeot-saveurs.com history"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "Peugeot made pepper mills before it made cars.",
+   "cam": "push",
+   "big": "PEUGEOT: PEPPER FIRST",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "France, 1840.",
+   "cam": "panr",
+   "year": "1840",
+   "place": "FRANCE",
+   "bg": "sunset"
+  },
+  {
+   "visual": "mill",
+   "text": "The Peugeot family builds its first coffee mill.",
+   "cam": "push",
+   "kind": "coffee"
+  },
+  {
+   "visual": "hills_year",
+   "text": "In 1874, they shrink the mechanism down.",
+   "cam": "push",
+   "year": "1874",
+   "place": "THE Z MODEL",
+   "bg": "night"
+  },
+  {
+   "visual": "mill",
+   "text": "And create a pepper mill.",
+   "cam": "push",
+   "kind": "pepper",
+   "sfx": "sparkle"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "The first Peugeot car only arrives in 1889. A steam-powered three-wheeler.",
+   "cam": "push",
+   "value": 1889,
+   "start": 1874,
+   "label": "FIRST PEUGEOT CAR",
+   "sfx": "counter"
+  },
+  {
+   "visual": "compare",
+   "text": "The car and the pepper mill come from the same family name.",
+   "cam": "push",
+   "left": "CARS",
+   "right": "PEPPER MILLS",
+   "item": "text",
+   "big": "SAME NAME"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "And that first pepper mill? Peugeot still makes it, more than 150 years later.",
+   "cam": "pull",
+   "value": 150,
+   "start": 0,
+   "suffix": "+",
+   "label": "YEARS LATER. STILL MADE.",
+   "sfx": "counter"
+  },
+  {
+   "visual": "loop",
+   "text": "So go check your kitchen. Because",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S06",
+ "series": "BEHIND THE BADGE"
+}

@@ -1,0 +1,78 @@
+{
+ "caption": "Respect to Volvo for this one. #behindthebadge #volvo #carstory #cartok #seatbelt",
+ "sources": [
+  "volvocars.com three-point safety belt turns 50",
+  "volvogroup.com three points that saved one million lives"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "Volvo invented the modern seatbelt. Then gave it away for free.",
+   "cam": "push",
+   "big": "VOLVO GAVE IT AWAY",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Sweden, 1959.",
+   "cam": "panr",
+   "year": "1959",
+   "place": "SWEDEN",
+   "bg": "night"
+  },
+  {
+   "visual": "seatbelt",
+   "text": "Volvo engineer Nils Bohlin perfects the three-point belt.",
+   "cam": "push"
+  },
+  {
+   "visual": "seatbelt",
+   "text": "One hand. Click. Done.",
+   "cam": "push",
+   "click": true,
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "letter",
+   "text": "Volvo patents it. And then lets every carmaker use it for free.",
+   "cam": "push",
+   "title": "PATENT",
+   "lines": [
+    "Three-point belt",
+    "Nils Bohlin"
+   ],
+   "stamp": "FREE",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "Volvo estimates it has saved more than a million lives.",
+   "cam": "pull",
+   "value": 1000000,
+   "start": 0,
+   "label": "LIVES SAVED",
+   "suffix": "+",
+   "sfx": "counter"
+  },
+  {
+   "visual": "hero",
+   "text": "Every car you've ever sat in has one.",
+   "cam": "push",
+   "big": "EVERY CAR",
+   "color": [
+    60,
+    120,
+    200
+   ],
+   "sfx": "impact"
+  },
+  {
+   "visual": "loop",
+   "text": "So next time you click it in, remember:",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S09",
+ "series": "BEHIND THE BADGE"
+}

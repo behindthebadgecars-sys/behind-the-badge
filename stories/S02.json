@@ -1,0 +1,106 @@
+{
+ "caption": "Named after a 10-year-old. #behindthebadge #mercedes #carstory #cartok #carhistory",
+ "sources": [
+  "mercedes-benz-publicarchive.com Jellinek",
+  "group.mercedes-benz.com 120 years brand name",
+  "en.wikipedia.org/wiki/Emil_Jellinek"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "The world's most famous car brand is named after a little girl.",
+   "cam": "push",
+   "big": "THE GIRL BEHIND THE BADGE",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Nice, France. The year 1900.",
+   "cam": "panr",
+   "year": "1900",
+   "place": "NICE, FRANCE",
+   "bg": "city"
+  },
+  {
+   "visual": "car_drive",
+   "text": "A rich businessman, Emil Jellinek, races Daimler cars.",
+   "cam": "push",
+   "color": [
+    200,
+    204,
+    216
+   ]
+  },
+  {
+   "visual": "name_reveal",
+   "text": "But he races under a fake name. His daughter's name.",
+   "cam": "push",
+   "name": "MERCEDES",
+   "sfx": "riser"
+  },
+  {
+   "visual": "garage_cars",
+   "text": "He sells so many Daimlers that the company starts listening to him.",
+   "cam": "panl",
+   "color": [
+    200,
+    204,
+    216
+   ]
+  },
+  {
+   "visual": "letter",
+   "text": "In April 1900, they sign a deal.",
+   "cam": "push",
+   "title": "CONTRACT",
+   "lines": [
+    "Daimler + Jellinek",
+    "April 1900"
+   ],
+   "stamp": "SIGNED",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "name_reveal",
+   "text": "The new engine will carry her name.",
+   "cam": "push",
+   "name": "DAIMLER-MERCEDES"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "And Mercedes? She was only ten years old.",
+   "cam": "pull",
+   "value": 10,
+   "start": 0,
+   "label": "YEARS OLD",
+   "sfx": "counter"
+  },
+  {
+   "visual": "name_reveal",
+   "text": "In 1903, her dad even changed his own name to Jellinek-Mercedes.",
+   "cam": "push",
+   "name": "JELLINEK-MERCEDES",
+   "small": true
+  },
+  {
+   "visual": "hero",
+   "text": "Today, her name is on millions of cars.",
+   "cam": "push",
+   "big": "MERCEDES",
+   "color": [
+    205,
+    210,
+    222
+   ],
+   "sfx": "impact"
+  },
+  {
+   "visual": "loop",
+   "text": "So next time you see that star, remember:",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S02",
+ "series": "BEHIND THE BADGE"
+}

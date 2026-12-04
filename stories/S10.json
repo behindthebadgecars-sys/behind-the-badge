@@ -1,0 +1,74 @@
+{
+ "caption": "Look up tonight. #behindthebadge #subaru #carstory #cartok #space",
+ "sources": [
+  "media.subaru.com origin of Subaru",
+  "jalopnik.com Subaru badge meaning",
+  "slashgear.com Subaru logo"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "The Subaru logo is a real star cluster. You can see it at night.",
+   "cam": "push",
+   "big": "LOOK UP",
+   "sfx": "impact"
+  },
+  {
+   "visual": "stars",
+   "text": "It's called the Pleiades. In Japanese: Subaru.",
+   "cam": "push"
+  },
+  {
+   "visual": "hills_year",
+   "text": "Japan, 1953.",
+   "cam": "panr",
+   "year": "1953",
+   "place": "JAPAN",
+   "bg": "night"
+  },
+  {
+   "visual": "merge",
+   "text": "Five companies merge into one: Fuji Heavy Industries.",
+   "cam": "push",
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "stage": "join",
+   "into": "FUJI HEAVY",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "stars",
+   "text": "So the badge gets one big star, and five smaller ones.",
+   "cam": "push",
+   "highlight": true
+  },
+  {
+   "visual": "name_reveal",
+   "text": "And the name Subaru also means: unite.",
+   "cam": "push",
+   "name": "UNITE"
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "Six stars. Five companies. One brand.",
+   "cam": "pull",
+   "value": 6,
+   "start": 0,
+   "label": "STARS ON THE BADGE",
+   "sfx": "counter"
+  },
+  {
+   "visual": "loop",
+   "text": "So next time you see them in the sky, remember:",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S10",
+ "series": "BEHIND THE BADGE"
+}

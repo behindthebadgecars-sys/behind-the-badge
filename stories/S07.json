@@ -1,0 +1,91 @@
+{
+ "caption": "911 or 901? #behindthebadge #porsche #porsche911 #carstory #cartok",
+ "sources": [
+  "newsroom.porsche.com 901 911",
+  "porsche.com classic 901",
+  "wikipedia Porsche 901"
+ ],
+ "scenes": [
+  {
+   "visual": "slam",
+   "text": "The Porsche 911 was almost called the 901.",
+   "cam": "push",
+   "big": "THE 901",
+   "sfx": "impact"
+  },
+  {
+   "visual": "hills_year",
+   "text": "1963. Porsche shows its new sports car in Frankfurt.",
+   "cam": "panr",
+   "year": "1963",
+   "place": "FRANKFURT",
+   "bg": "city"
+  },
+  {
+   "visual": "hero",
+   "text": "Its name: the 901.",
+   "cam": "push",
+   "big": "901",
+   "color": [
+    205,
+    210,
+    222
+   ]
+  },
+  {
+   "visual": "counter_reveal",
+   "text": "Production starts in 1964. Eighty-two cars are built.",
+   "cam": "push",
+   "value": 82,
+   "start": 0,
+   "label": "BUILT AS 901",
+   "sfx": "counter"
+  },
+  {
+   "visual": "letter",
+   "text": "Then a letter arrives. From Peugeot.",
+   "cam": "push",
+   "title": "OBJECTION",
+   "lines": [
+    "From: Peugeot",
+    "Re: 901"
+   ],
+   "stamp": "DENIED",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "slam",
+   "text": "Peugeot owned three-digit car names with a zero in the middle. In France, at least.",
+   "cam": "push",
+   "big": "X 0 X"
+  },
+  {
+   "visual": "flip",
+   "text": "So Porsche simply swaps the zero for a one.",
+   "cam": "push",
+   "a": "901",
+   "b": "911",
+   "sfx": "impact_late"
+  },
+  {
+   "visual": "hero",
+   "text": "The 911 is born. And it's still being built today.",
+   "cam": "push",
+   "big": "911",
+   "color": [
+    255,
+    120,
+    20
+   ],
+   "sfx": "impact"
+  },
+  {
+   "visual": "loop",
+   "text": "All because of one zero. That's why",
+   "cam": "push",
+   "sfx": "riser"
+  }
+ ],
+ "id": "S07",
+ "series": "BEHIND THE BADGE"
+}
