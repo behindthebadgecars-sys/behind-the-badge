@@ -57,7 +57,7 @@ def speak_elevenlabs(text, path, prev_text="", next_text=""):
     """ElevenLabs TTS with character timestamps -> wav + word start times."""
     import base64, urllib.request
     body = {"text": text, "model_id": "eleven_multilingual_v2", "previous_text": prev_text, "next_text": next_text,
-            "voice_settings": {"stability": 0.38, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True}}
+            "voice_settings": {"stability": 0.30, "similarity_boost": 0.8, "style": 0.55, "use_speaker_boost": True}}
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{EL_VOICE}/with-timestamps?output_format=mp3_44100_128",
                                  data=json.dumps(body).encode(), headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=120) as r: res = json.loads(r.read())

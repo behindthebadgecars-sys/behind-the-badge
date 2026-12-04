@@ -44,6 +44,7 @@ jobs:
         run: |
           python pipeline/render_all.py
           python pipeline/logo.py || true
+          python pipeline/voices.py || true
       - name: Publish videos to dist branch (used by the upload task)
         run: |
           cd public

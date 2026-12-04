@@ -71,8 +71,10 @@ def gen_clip(img_path, motion, out_path):
     if not key: return False
     try:
         uri = "data:image/jpeg;base64," + base64.b64encode(open(img_path, "rb").read()).decode()
-        body = json.dumps({"prompt": motion + ", smooth cinematic motion, 3D animated movie", "image_url": uri}).encode()
-        res = json.loads(_req("https://fal.run/fal-ai/ltx-video/image-to-video", body,
+        body = json.dumps({"prompt": motion + ", smooth cinematic motion, 3D animated movie, vertical frame", "image_url": uri,
+                           "aspect_ratio": "9:16", "resolution": "720p", "num_frames": 121, "frame_rate": 24,
+                           "negative_prompt": "worst quality, blurry, jittery, distorted, text, letters, faces on cars, cartoon eyes on vehicles"}).encode()
+        res = json.loads(_req("https://fal.run/fal-ai/ltx-video-13b-distilled/image-to-video", body,
                               {"Authorization": f"Key {key}", "Content-Type": "application/json"}, timeout=600))
         url = (res.get("video") or {}).get("url")
         if not url: print("  clip: no url", str(res)[:200]); return False
@@ -100,7 +102,7 @@ def ensure_images(story, cache_dir):
             dp = p[:-4] + "_depth.png"
             if os.path.exists(dp) or gen_depth(p, dp): sh["depth"] = dp
             if sh.get("video"):
-                vp = p[:-4] + "_clip.mp4"
+                vp = p[:-4] + "_clip916.mp4"
                 if os.path.exists(vp) or gen_clip(p, sh["video"], vp): sh["clip"] = vp
         if shots:
             sc["shots"] = shots; sc["visual"] = "shots"
