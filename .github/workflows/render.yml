@@ -41,7 +41,9 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
-        run: python pipeline/render_all.py
+        run: |
+          python pipeline/render_all.py
+          python pipeline/logo.py || true
       - name: Publish videos to dist branch (used by the upload task)
         run: |
           cd public

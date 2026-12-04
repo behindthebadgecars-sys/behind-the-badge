@@ -32,6 +32,13 @@ def gen_image(full, path, seed):
                                   {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}))
             open(path, "wb").write(base64.b64decode(res["result"]["image"])); print("  cf flux-1 ok"); return
         except Exception as e: print("  flux-1 failed:", e)
+    fk = os.environ.get("FAL_KEY")
+    if fk:
+        try:
+            res = json.loads(_req("https://fal.run/fal-ai/flux/schnell", json.dumps({"prompt": full, "seed": seed, "num_images": 1,
+                                  "image_size": {"width": IW, "height": IH}}).encode(), {"Authorization": f"Key {fk}", "Content-Type": "application/json"}))
+            open(path, "wb").write(_req(res["images"][0]["url"])); print("  fal flux ok"); return
+        except Exception as e: print("  fal flux failed:", e)
     for k in range(4):
         try:
             img = _req(f"https://image.pollinations.ai/prompt/{urllib.parse.quote(full)}?width=1080&height=1920&seed={seed}&nologo=true&model=flux")
