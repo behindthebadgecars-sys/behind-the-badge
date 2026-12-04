@@ -755,7 +755,7 @@ def scene_film(img, sc, v, lt, dur, t):
         n = sum(1 for w, s in word_list(sc) if w.lower().startswith("again") and s <= lt)
         for k in range(n):
             b = bo(pr(lt, [s for w, s in word_list(sc) if w.lower().startswith("again")][k], [s for w, s in word_list(sc) if w.lower().startswith("again")][k] + 0.3))
-            ctext(img, cx - 260 + k * 260, 760, f"REPAIR #{k + 1}", F(BOLD, 50), WHITE, cl(b), scale=max(.05, b))
+            ctext(img, cx, 640 + k * 80, f"REPAIR #{k + 1}", F(BOLD, 56), WHITE, cl(b), scale=max(.05, b), stroke=3)
         if n: flash = 0.0
         ctext(img, cx, 470, sc.get("big", ""), F(BOLD, 110), RED, eo(pr(lt, 0.3, 0.7)), stroke=5)
     elif v == "workshop":
