@@ -718,13 +718,14 @@ def building(img, cx, base, w, h, label, modern=False, lit=1.0):
 _imgc = {}
 _shade = None
 def load_cover(path, scale=1.16):
-    if path not in _imgc:
+    path_key = (path, scale)
+    if path_key not in _imgc:
         im = Image.open(path).convert("RGB"); tw, th = int(W * scale), int(H * scale)
         r = max(tw / im.width, th / im.height); im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
         x0, y0 = (im.width - tw) // 2, (im.height - th) // 2
-        _imgc[path] = im.crop((x0, y0, x0 + tw, y0 + th)).convert("RGBA")
-        if len(_imgc) > 12: _imgc.pop(next(iter(_imgc)))
-    return _imgc[path]
+        _imgc[path_key] = im.crop((x0, y0, x0 + tw, y0 + th)).convert("RGBA")
+        if len(_imgc) > 30: _imgc.pop(next(iter(_imgc)))
+    return _imgc[path_key]
 
 def shade_layer():
     global _shade
@@ -735,16 +736,89 @@ def shade_layer():
         _shade = Image.fromarray(a, "RGBA")
     return _shade
 
+_depthc = {}
+def load_depth(path, size):
+    k = (path, size)
+    if k not in _depthc:
+        d = Image.open(path).convert("L").resize(size, Image.BILINEAR)
+        _depthc[k] = (np.asarray(d, np.float32) / 255.0 - 0.5)
+        if len(_depthc) > 12: _depthc.pop(next(iter(_depthc)))
+    return _depthc[k]
+
+_grid = {}
+def parallax_frame(sh, p):
+    """2.5D camera: zoom/pan with depth-dependent shift (near moves more)."""
+    import cv2
+    src = load_cover(sh["image"], 1.12); sw, sh_ = src.size
+    mv = sh.get("move", "push"); e = eio(p)
+    z = {"push": 1.0 + 0.09 * e, "pull": 1.09 - 0.09 * e}.get(mv, 1.04)
+    tx = {"left": 1 - 2 * e, "right": 2 * e - 1}.get(mv, 0.0) * 40
+    ty = 0.0
+    arr = np.asarray(src)
+    if sh.get("depth"):
+        dep = load_depth(sh["depth"], (sw, sh_))
+    else:
+        dep = np.zeros((sh_, sw), np.float32)
+    key = (sw, sh_)
+    if key not in _grid:
+        gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32)); _grid[key] = (gx, gy)
+    gx, gy = _grid[key]
+    cxs, cys = sw / 2, sh_ / 2
+    mx = (gx - W / 2) / z + cxs; my = (gy - H / 2) / z + cys
+    dz = (z - 1.0) * 1.6                                      # dolly: near layers grow faster
+    ix = np.clip(mx, 0, sw - 1).astype(np.int32); iy = np.clip(my, 0, sh_ - 1).astype(np.int32)
+    dd = dep[iy, ix]
+    mx = mx - dd * (tx * 1.0) - dd * dz * (mx - cxs) * 0.35
+    my = my - dd * dz * (my - cys) * 0.35
+    out = cv2.remap(arr, mx, my, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return Image.fromarray(out, "RGBA")
+
+class ClipReader:
+    def __init__(self, path, dur):
+        self.path, self.dur, self.proc, self.idx, self.last = path, dur, None, -1, None
+    def frame(self, n):
+        if self.proc is None:
+            src_dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", self.path], capture_output=True, text=True).stdout or 5)
+            speed = max(0.35, min(1.0, src_dur / max(0.5, self.dur)))
+            vf = f"setpts=PTS/{speed},fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+            self.proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", self.path, "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgba", "-"], stdout=subprocess.PIPE)
+        while self.idx < n:
+            buf = self.proc.stdout.read(W * H * 4)
+            if len(buf) < W * H * 4: break
+            self.last = Image.frombuffer("RGBA", (W, H), buf, "raw", "RGBA", 0, 1).copy(); self.idx += 1
+        return self.last
+
+_clips = {}
+def shot_frame(sh, ls, sd):
+    if sh.get("clip"):
+        r = _clips.get(sh["clip"])
+        if r is None: r = _clips[sh["clip"]] = ClipReader(sh["clip"], sd)
+        f = r.frame(int(max(0, ls) * FPS))
+        if f is not None: return f
+    return parallax_frame(sh, cl(ls / max(0.1, sd)))
+
+def shots_base(sc, lt, dur):
+    shots = sc["shots"]; n = len(shots); seg = dur / n; XF = 0.4
+    j = min(n - 1, int(max(0, lt) / seg)); ls = lt - j * seg
+    base = shot_frame(shots[j], ls, seg + XF)
+    if j + 1 < n and ls > seg - XF:
+        nxt = shot_frame(shots[j + 1], ls - seg, seg + XF)
+        base = Image.blend(base, nxt, eio(pr(ls, seg - XF, seg)))
+    return base
+
 def scene_film(img, sc, v, lt, dur, t):
     cx = W / 2; d = ImageDraw.Draw(img); flash = 0.0; floor = 1300
-    if v == "image":
-        src = load_cover(sc["image"]); mv = int(hashlib.md5(sc["prompt"].encode()).hexdigest(), 16) % 4
-        p = eio(pr(lt, 0, dur)); sw, sh = src.size; z = 1.0 + 0.10 * (p if mv % 2 == 0 else 1 - p)
-        cw, ch = sw / z, sh / z; ex, ey = sw - cw, sh - ch
-        fx = {0: 0.5, 1: 0.5, 2: p, 3: 1 - p}[mv]; fy = 0.5 + 0.15 * (p - 0.5) * (1 if mv < 2 else -1)
-        x0, y0 = ex * fx, ey * min(1, max(0, fy))
-        frame_ = src.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR)
-        img.paste(frame_, (0, 0)); img.alpha_composite(shade_layer())
+    if v in ("image", "shots"):
+        if v == "shots":
+            img.paste(shots_base(sc, lt, dur), (0, 0))
+        else:
+            src = load_cover(sc["image"]); mv = int(hashlib.md5(sc["prompt"].encode()).hexdigest(), 16) % 4
+            p = eio(pr(lt, 0, dur)); sw, sh = src.size; z = 1.0 + 0.10 * (p if mv % 2 == 0 else 1 - p)
+            cw, ch = sw / z, sh / z; ex, ey = sw - cw, sh - ch
+            fx = {0: 0.5, 1: 0.5, 2: p, 3: 1 - p}[mv]; fy = 0.5 + 0.15 * (p - 0.5) * (1 if mv < 2 else -1)
+            x0, y0 = ex * fx, ey * min(1, max(0, fy))
+            img.paste(src.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR), (0, 0))
+        img.alpha_composite(shade_layer())
         dust(img, t, 5, 26, (255, 230, 200))
         st = word_time(sc, sc["sync"], 0.35) if sc.get("sync") else 0.35
         if sc.get("year"):
@@ -856,7 +930,7 @@ def scene_film(img, sc, v, lt, dur, t):
 
 def film_reveal_time(sc, dur):
     v = sc["visual"]
-    if v == "image":
+    if v in ("image", "shots"):
         if sc.get("sync"): return word_time(sc, sc["sync"], 0.35)
         return 0.35 if sc.get("big") and sc is not None and sc.get("year") is None and False else None
     if v == "clutch_reveal": return word_time(sc, "same", dur * 0.5)
@@ -945,7 +1019,7 @@ def frame(story, tl, total, t, BG, FIN):
             nsc = story["scenes"][k + 1]; nlt = lt - dur
             nimg, _ = scene_draw(nsc, nlt, tl[k + 1][1], t, BG)
             nimg = camera(nimg, "push", 0)
-            if sc["visual"] == "image" and nsc["visual"] == "image":
+            if sc["visual"] in ("image", "shots") and nsc["visual"] in ("image", "shots"):
                 img = Image.blend(img, nimg, e)
             else:
                 comp = Image.new("RGBA", (W, H), (0, 0, 0, 255))
@@ -1069,7 +1143,7 @@ def backgrounds(story):
     for k, sc in enumerate(story["scenes"]):
         v = sc["visual"]
         bgk = sc.get("bg")
-        if v == "image": BG[id(sc)] = Image.new("RGBA", (W, H), (0, 0, 0, 255)); continue
+        if v in ("image", "shots"): BG[id(sc)] = Image.new("RGBA", (W, H), (0, 0, 0, 255)); continue
         if v == "factory": BG[id(sc)] = city_bg() if sc.get("new") else hills_bg(); continue
         if v in ("showroom", "office"): BG[id(sc)] = stage_bg(k, (16, 12, 14), (44, 26, 22), (255, 200, 150), 1300); continue
         if v in ("repairs",): BG[id(sc)] = stage_bg(k, (20, 8, 10), (40, 16, 18), RED, 1300); continue

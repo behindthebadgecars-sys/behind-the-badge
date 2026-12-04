@@ -28,7 +28,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg
       - name: Python packages
         run: |
-          pip install --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts faster-whisper "kokoro>=0.9" soundfile numpy pillow
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts faster-whisper "kokoro>=0.9" soundfile numpy pillow transformers opencv-python-headless
       - name: Restore rendered videos
         uses: actions/cache@v4
         with:
@@ -40,6 +40,7 @@ jobs:
           CF_ACCOUNT_ID: 38860007ba50092d0e8ffd3941f0b4ae
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: python pipeline/render_all.py
       - name: Publish videos to dist branch (used by the upload task)
         run: |

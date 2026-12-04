@@ -2,7 +2,8 @@
  "id": "S01",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "All because of a broken clutch. #behindthebadge #lamborghini #ferrari #carstory #cartok",
+ "caption": "All because of one broken clutch. #behindthebadge #lamborghini #ferrari #carstory #cartok",
+ "character": "the industrialist is a confident Italian man in his 40s with dark slicked-back hair and a thick black mustache, wearing a 1950s brown suit",
  "sources": [
   "autos.yahoo.com - Lamborghini Supercars Exist Because of a 10-Lira Tractor Clutch (Car and Driver, Valentino Balboni)",
   "automotivehalloffame.org - Ferruccio Lamborghini (1948 tractors, Ferrari 250GT, faulty clutch, same parts as tractors)",
@@ -11,67 +12,52 @@
   "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)"
  ],
  "scenes": [
-  {
-   "text": "This is the story of how one angry tractor maker created Ferrari's biggest rival.",
-   "visual": "image",
-   "prompt": "the industrialist standing between a green farm tractor and a shiny red 1950s Italian sports car, dramatic standoff, spotlights, smoke",
-   "big": "THE TRACTOR GUY vs FERRARI"
-  },
-  {
-   "text": "Italy, 1948. Ferruccio Lamborghini starts building tractors, out of old army trucks left over from the war.",
-   "visual": "image",
-   "prompt": "post-war Italian workshop in 1948, the industrialist building a green tractor out of old army truck parts, sparks flying, sunlight through dusty windows",
-   "year": "1948",
-   "place": "ITALY"
-  },
-  {
-   "text": "Farmers love them. His company grows fast, and Ferruccio becomes very, very rich.",
-   "visual": "image",
-   "prompt": "many green tractors rolling out of a busy Italian factory, happy farmers waving, golden sunset over the fields"
-  },
-  {
-   "text": "So he treats himself to one of the best sports cars money can buy. A Ferrari.",
-   "visual": "image",
-   "prompt": "the industrialist proudly admiring his shiny red 1950s Italian grand touring sports car in a luxurious showroom"
-  },
-  {
-   "text": "But there's a problem. The clutch keeps breaking. Again, and again, and again.",
-   "visual": "image",
-   "prompt": "a red 1950s sports car broken down at the side of a country road, smoke pouring from the engine, the industrialist frustrated with his arms raised",
-   "big": "BROKEN. AGAIN."
-  },
-  {
-   "text": "Fed up, he tells his own tractor mechanics to take the Ferrari apart.",
-   "visual": "image",
-   "prompt": "tractor mechanics in blue overalls taking apart a red 1950s sports car on a lift in a rustic tractor workshop, the industrialist watching, parts on the floor"
-  },
-  {
-   "text": "And what do they find? The clutch inside his expensive Ferrari is the same kind of part he puts in his own cheap tractors.",
-   "visual": "image",
-   "prompt": "two identical clutch discs side by side on an old wooden workbench, dramatic spotlight, close-up, mechanical detail",
-   "big": "THE SAME PART",
-   "sync": "same"
-  },
-  {
-   "text": "So Ferruccio goes to Enzo Ferrari himself to complain. And Enzo, as the story goes, tells him: stick to your tractors.",
-   "visual": "image",
-   "prompt": "the industrialist arguing with a stern older car company boss behind a large wooden desk in a 1960s Italian office, tense mood",
-   "quote": "Stick to your tractors.",
-   "sync": "stick"
-  },
-  {
-   "text": "Big mistake. In 1963, Ferruccio starts his own car company, just down the road from Ferrari.",
-   "visual": "image",
-   "prompt": "a brand new modern car factory in the Italian countryside in 1963, the industrialist proudly standing at the gates, morning light",
-   "year": "1963"
-  },
-  {
-   "text": "Its name? Lamborghini. And it all started with a broken clutch.",
-   "visual": "image",
-   "prompt": "a sleek orange 1960s Italian sports car speeding along a winding mountain road at sunset, motion blur, epic",
-   "big": "LAMBORGHINI",
-   "sync": "lamborghini"
-  }
- ],
- "character": "the main character is a confident Italian industrialist in his 40s with dark slicked-back hair and a thick mustache, wearing a 1950s brown suit"
+  {"text": "Ferrari's biggest rival was started by a tractor maker. And it all comes down to one tiny part.",
+   "big": "ONE TINY PART", "sync": "tiny",
+   "shots": [
+    {"prompt": "a green farm tractor and a shiny red 1950s Italian sports car facing each other on an empty road at dusk, dramatic standoff, low angle", "move": "push"},
+    {"prompt": "extreme close-up of a cracked metal car clutch disc glowing under a single spotlight in darkness, sparks", "move": "push", "video": "the clutch disc slowly rotates, sparks drift, light flickers"}]},
+  {"text": "Italy, 1948. After the war, Ferruccio Lamborghini builds tractors out of old army trucks.",
+   "year": "1948", "place": "ITALY",
+   "shots": [
+    {"prompt": "a yard full of rusty abandoned army trucks in the Italian countryside after the war, morning haze", "move": "left"},
+    {"prompt": "the industrialist welding a tractor together in a dusty workshop, bright welding sparks, sunbeams", "move": "push", "video": "welding sparks fly, the man works, dust drifts in sunbeams"},
+    {"prompt": "a freshly built green tractor rolling out of a rustic workshop door into sunlight", "move": "pull"}]},
+  {"text": "Farmers love them. His company grows fast, and Ferruccio gets rich. Very rich.",
+   "shots": [
+    {"prompt": "many green tractors plowing golden Italian fields at sunset, happy farmers", "move": "right"},
+    {"prompt": "the industrialist smiling behind a desk piled with stacks of money in a 1950s office", "move": "push"}]},
+  {"text": "So he buys the dream car of the time. A Ferrari.",
+   "shots": [
+    {"prompt": "a gleaming red 1950s Italian grand touring sports car revealed under spotlights in a luxury showroom", "move": "push", "video": "slow camera move around the red car, reflections glide over the paint"},
+    {"prompt": "the industrialist driving a red 1950s sports car along a sunny Italian coastal road, wind in his hair", "move": "left"}]},
+  {"text": "But something is wrong. The clutch keeps breaking. Again. And again.",
+   "big": "BROKEN. AGAIN.", "sync": "breaking",
+   "shots": [
+    {"prompt": "a red 1950s sports car stalled at the side of a country road with smoke pouring from under the hood", "move": "push", "video": "thick smoke pours out of the car, the frustrated man steps out"},
+    {"prompt": "the industrialist furious, arms raised, next to a broken-down red sports car, stormy sky", "move": "pull"}]},
+  {"text": "Fed up, he tells his own tractor mechanics to take the Ferrari apart. And inside, they find something unbelievable.",
+   "shots": [
+    {"prompt": "tractor mechanics in blue overalls taking apart a red 1950s sports car on a lift in a rustic tractor workshop, tools everywhere", "move": "right"},
+    {"prompt": "close-up of a surprised mechanic in blue overalls holding up a car part, eyes wide, warm workshop light", "move": "push"}]},
+  {"text": "The clutch in his luxury Ferrari is the same kind of part he puts in his own cheap tractors.",
+   "big": "THE SAME PART", "sync": "same",
+   "shots": [
+    {"prompt": "two identical metal clutch discs side by side on an old wooden workbench, dramatic spotlight, close-up", "move": "push"}]},
+  {"text": "So Ferruccio goes to Ferrari to complain. And Enzo Ferrari, as the story goes, tells him: stick to your tractors.",
+   "quote": "Stick to your tractors.", "sync": "stick",
+   "shots": [
+    {"prompt": "a red 1950s sports car arriving at the gates of an Italian car factory in the 1960s", "move": "left"},
+    {"prompt": "the industrialist arguing with a stern older car company boss behind a large wooden desk, tense 1960s office", "move": "push", "video": "the two men argue, the boss points at the door"}]},
+  {"text": "Big mistake. Ferruccio decides to build a better car himself. In 1963, his own car company is born, just down the road from Ferrari.",
+   "year": "1963",
+   "shots": [
+    {"prompt": "the industrialist at night drawing a sleek sports car design on a drafting table under a desk lamp", "move": "push"},
+    {"prompt": "a brand new modern car factory in the Italian countryside in 1963, morning light, flags", "move": "pull"},
+    {"prompt": "a sleek orange 1960s Italian sports car rolling out of a new factory into the sunlight", "move": "push"}]},
+  {"text": "Its name? Lamborghini. All because of one broken clutch.",
+   "big": "LAMBORGHINI", "sync": "lamborghini",
+   "shots": [
+    {"prompt": "a sleek orange 1960s Italian sports car speeding along a winding mountain road at sunset, epic", "move": "left", "video": "the orange car speeds through the curve, camera follows, dust and motion blur"}]}
+ ]
 }
