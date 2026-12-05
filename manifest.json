@@ -1,0 +1,43 @@
+{
+ "generated": "2026-12-05T16:33:54.829313Z",
+ "voice": "chatterbox",
+ "posts": [
+  {
+   "id": "S01",
+   "video": "videos/S01.mp4",
+   "caption": "Imagine buying a Ferrari\u2026 and finding a tractor part inside. #behindthebadge #lamborghini #ferrari #carstory #cartok",
+   "post_date": "2026-12-04",
+   "sources": [
+    "autos.yahoo.com - Lamborghini Supercars Exist Because of a 10-Lira Tractor Clutch (Car and Driver, Valentino Balboni)",
+    "automotivehalloffame.org - Ferruccio Lamborghini (1948 tractors, Ferrari 250GT, faulty clutch, same parts as tractors)",
+    "footmanjames.co.uk - Lamborghini Trattori 1948, built from discarded war trucks",
+    "uk.style.yahoo.com - Automobili Lamborghini founded May 1963 in Sant'Agata Bolognese, not far from Ferrari",
+    "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)",
+    "discoveryuk.com Ferrari vs Lamborghini (Balboni: 10 lire vs 1,000 lire clutch)",
+    "rmsothebys.com clutch price nearly 100 times",
+    "slashgear.com Ferrari 250GT 1958"
+   ],
+   "audio": [
+    "mean_volume: -19.5 dB",
+    "max_volume: -4.0 dB"
+   ],
+   "mb": 77.9
+  },
+  {
+   "id": "S02",
+   "video": "videos/S02.mp4",
+   "caption": "The world's most famous car name\u2026 belongs to a little girl. #behindthebadge #mercedes #carstory #cartok #carhistory",
+   "post_date": "2026-12-05",
+   "sources": [
+    "mercedes-benz-publicarchive.com Jellinek",
+    "group.mercedes-benz.com 120 years brand name",
+    "en.wikipedia.org/wiki/Emil_Jellinek"
+   ],
+   "audio": [
+    "mean_volume: -19.3 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 54.9
+  }
+ ]
+}
