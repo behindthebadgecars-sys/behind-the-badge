@@ -2,33 +2,51 @@
  "id": "S01",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "Told to go back to his tractors\u2026 so he built a car to beat Ferrari. #behindthebadge #lamborghini #ferrari #carstory #cartok",
+ "caption": "Imagine buying a Ferrari\u2026 and finding a tractor part inside. #behindthebadge #lamborghini #ferrari #carstory #cartok",
  "sources": [
   "autos.yahoo.com - Lamborghini Supercars Exist Because of a 10-Lira Tractor Clutch (Car and Driver, Valentino Balboni)",
   "automotivehalloffame.org - Ferruccio Lamborghini (1948 tractors, Ferrari 250GT, faulty clutch, same parts as tractors)",
   "footmanjames.co.uk - Lamborghini Trattori 1948, built from discarded war trucks",
   "uk.style.yahoo.com - Automobili Lamborghini founded May 1963 in Sant'Agata Bolognese, not far from Ferrari",
-  "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)"
+  "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)",
+  "discoveryuk.com Ferrari vs Lamborghini (Balboni: 10 lire vs 1,000 lire clutch)",
+  "rmsothebys.com clutch price nearly 100 times",
+  "slashgear.com Ferrari 250GT 1958"
  ],
  "scenes": [
   {
-   "text": "Legend says this man was told to go back to his tractors. So he built a car to beat Ferrari.",
-   "big": "BEAT FERRARI",
-   "sync": "beat",
+   "text": "Imagine you buy one of the most expensive cars in Italy. A Ferrari. And it keeps breaking. You open it up... and find a part from a tractor.",
+   "big": "A TRACTOR PART",
+   "sync": "tractor.",
    "shots": [
     {
-     "prompt": "{F} storming out of a dark wood-paneled 1960s office, slamming the door, furious face, dramatic light",
+     "prompt": "{F} furious with his arms raised next to his broken-down red 1950s grand touring coupe on a country road, white smoke from the hood, dark storm clouds",
      "move": "push",
-     "video": "the man storms toward the camera, his coat swinging, the door slams behind him"
+     "video": "white smoke pours from under the hood, the man throws his arms up"
     },
     {
-     "prompt": "silhouette of a low sleek orange 1960s sports car under a single spotlight in a dark garage, mysterious",
+     "prompt": "extreme close-up of a single worn car clutch disc lying on a dark workbench, one dramatic spotlight, dust floating in the light",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FERRARI 250 GT",
+     "at": "ferrari.",
+     "x": 540,
+     "y": 760,
+     "color": [
+      200,
+      24,
+      30
+     ]
     }
    ]
   },
   {
-   "text": "Italy, 1948. The war is over. The country is broken. But Ferruccio Lamborghini sees something nobody else does.",
+   "text": "This really happened. To a man named Ferruccio Lamborghini. Italy, 1948. The war is over, and he sees something nobody else does.",
+   "hud": 1948,
    "year": "1948",
    "place": "ITALY",
    "shots": [
@@ -45,8 +63,6 @@
   },
   {
    "text": "Thousands of abandoned army trucks. He turns them into tractors.",
-   "big": "TRUCKS TO TRACTORS",
-   "sync": "tractors",
    "shots": [
     {
      "prompt": "{F} in work clothes welding parts of an old army truck into a tractor inside a dusty brick workshop, bright sparks, sunbeams",
@@ -57,10 +73,41 @@
      "prompt": "a brand-new green 1940s farm tractor seen from the side, a realistic machine with headlights and a radiator grille, driving out of a rustic brick workshop into the sunlight",
      "move": "pull"
     }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ARMY TRUCK",
+     "at": "army",
+     "x": 330,
+     "y": 620,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "TRACTOR",
+     "at": "tractors.",
+     "x": 750,
+     "y": 760,
+     "to": [
+      700,
+      1000
+     ],
+     "color": [
+      40,
+      140,
+      60
+     ]
+    }
    ]
   },
   {
-   "text": "Farmers can't get enough of them. His company explodes. And Ferruccio gets rich. Very rich.",
+   "text": "Farmers can't get enough of them. And Ferruccio gets rich. Very rich.",
+   "hud": 1958,
    "shots": [
     {
      "prompt": "Italian farmers waving happily from green 1950s tractors plowing golden fields at sunset",
@@ -70,10 +117,25 @@
      "prompt": "{F} grinning in a 1950s office, counting tall stacks of Italian lira banknotes on his desk",
      "move": "push"
     }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "VERY RICH",
+     "at": "very",
+     "x": 540,
+     "y": 640,
+     "rot": -8,
+     "color": [
+      40,
+      140,
+      60
+     ]
+    }
    ]
   },
   {
-   "text": "So he buys the car every rich man wants. A Ferrari.",
+   "text": "So he buys the car every rich man wants. A Ferrari 250 GT.",
    "shots": [
     {
      "prompt": "a gleaming red 1958 Italian grand touring coupe under showroom spotlights, front three-quarter view",
@@ -84,12 +146,28 @@
      "prompt": "{F} driving a red 1950s grand touring coupe along a sunny Italian coastal road, smiling, wind in his hair",
      "move": "left"
     }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FERRARI 250 GT",
+     "at": "250",
+     "x": 540,
+     "y": 700,
+     "to": [
+      540,
+      960
+     ],
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
    ]
   },
   {
-   "text": "But there's a problem. The clutch keeps failing. He gets it fixed. It breaks again. And again.",
-   "big": "BROKEN. AGAIN.",
-   "sync": "again",
+   "text": "But the clutch keeps burning out. Back to Ferrari. Again. And again. And again.",
    "shots": [
     {
      "prompt": "a red 1950s grand touring coupe broken down on a country road, white smoke rising from under the hood",
@@ -97,42 +175,161 @@
      "video": "white smoke pours from under the hood of the stopped car"
     },
     {
-     "prompt": "{F} furious with his arms raised next to his broken-down red coupe, dark storm clouds",
-     "move": "pull"
+     "prompt": "a tow truck pulling a red 1950s coupe through the gate of an Italian sports car factory, workers watching, overcast",
+     "move": "left"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tally",
+     "label": "REPAIR #",
+     "words": [
+      "back",
+      "again"
+     ],
+     "x": 540,
+     "y": 640,
+     "color": [
+      232,
+      48,
+      52
+     ],
+     "rot": -4
     }
    ]
   },
   {
-   "text": "So he does something no Ferrari owner would dare. He has his own tractor mechanics tear the car apart.",
+   "text": "Fed up, he does something no Ferrari owner would dare. He has his own tractor mechanics take the car apart.",
    "shots": [
     {
-     "prompt": "mechanics in blue overalls taking apart a red 1950s coupe on a lift inside a tractor factory workshop, green tractors in the background, tools everywhere",
+     "prompt": "mechanics in blue overalls taking apart a red 1950s coupe on a lift inside a tractor factory workshop, green tractors in the background, tools everywhere, no other people",
      "move": "right",
-     "video": "the mechanics pull parts out of the car, tools clatter, sparks of light"
+     "video": "the mechanics pull parts out of the car, tools clatter"
     },
     {
-     "prompt": "close-up of a mechanic in blue overalls staring in shock at a car part in his hands, warm workshop light",
+     "prompt": "close-up of a mechanic in blue overalls staring in shock at a car part in his hands, warm workshop light, plain background",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "TRACTOR MECHANICS",
+     "at": "tractor",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      140,
+      60
+     ]
     }
    ]
   },
   {
-   "text": "And inside, they find the truth. The clutch in his expensive Ferrari is the same kind of part he puts in his own cheap tractors.",
+   "text": "And inside, they find the clutch. The exact same kind of clutch he puts in his own tractors.",
    "big": "THE SAME PART",
    "sync": "same",
    "shots": [
     {
-     "prompt": "extreme close-up of a single worn car clutch disc lying on a dark workbench, one dramatic spotlight, dust floating in the light",
-     "move": "push"
-    },
-    {
      "prompt": "two identical round metal clutch discs lying side by side on an old wooden workbench, dramatic spotlight",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FERRARI",
+     "at": "clutch.",
+     "x": 300,
+     "y": 760,
+     "to": [
+      330,
+      1000
+     ],
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "TRACTOR",
+     "at": "tractors.",
+     "x": 780,
+     "y": 760,
+     "to": [
+      750,
+      1000
+     ],
+     "color": [
+      40,
+      140,
+      60
+     ]
     }
    ]
   },
   {
-   "text": "Ferruccio storms into Ferrari to complain. And Enzo Ferrari, as the story goes, fires back: stick to your tractors.",
+   "text": "At his tractor company, that clutch costs about ten lire. Ferrari charges him a thousand. A hundred times more.",
+   "shots": [
+    {
+     "prompt": "a worn clutch disc on a workbench next to a small pile of old Italian lira coins and a large stack of lira banknotes, dramatic spotlight",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 10,
+     "at": "ten",
+     "x": 300,
+     "y": 700,
+     "suffix": " LIRE",
+     "label": "TRACTOR",
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "dur": 0.6
+    },
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 1000,
+     "at": "thousand.",
+     "x": 780,
+     "y": 700,
+     "suffix": " LIRE",
+     "label": "FERRARI",
+     "color": [
+      232,
+      48,
+      52
+     ],
+     "dur": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "\u00d7100",
+     "at": "hundred",
+     "x": 540,
+     "y": 980,
+     "size": 120,
+     "rot": -8,
+     "color": [
+      232,
+      48,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So Ferruccio storms into Ferrari to complain. And Enzo Ferrari, as the story goes, tells him: you're a tractor maker. Stick to your tractors.",
    "quote": "Stick to your tractors.",
    "sync": "stick",
    "shots": [
@@ -148,7 +345,8 @@
    ]
   },
   {
-   "text": "That was a mistake. Ferruccio decides to build a better car himself. 1963. Just down the road from Ferrari, a new rival is born.",
+   "text": "Big mistake. Ferruccio decides to build a better car himself. Just down the road from Ferrari.",
+   "hud": 1963,
    "year": "1963",
    "shots": [
     {
@@ -156,25 +354,36 @@
      "move": "push"
     },
     {
-     "prompt": "a brand-new modern car factory surrounded by Italian farmland in 1963, morning light",
-     "move": "pull"
-    },
-    {
-     "prompt": "a sleek orange 1960s grand touring sports car rolling out of a new factory doorway into the sunlight, workers watching",
+     "prompt": "a sleek bright orange 1960s grand touring sports car, orange paint not red, rolling out of a new factory doorway into the sunlight, workers watching",
      "move": "push",
      "video": "the orange car rolls slowly out into the sunlight, workers step aside"
     }
    ]
   },
   {
-   "text": "Its name? Lamborghini. And it all started with one broken clutch.",
+   "text": "Its name? Lamborghini. All because of one tractor clutch. Send this to someone who still thinks tractors are boring.",
    "big": "LAMBORGHINI",
    "sync": "lamborghini",
    "shots": [
     {
-     "prompt": "a sleek orange 1960s Italian grand touring car speeding along a winding mountain road at sunset",
+     "prompt": "a sleek bright orange 1960s Italian grand touring car, orange paint not red, speeding along a winding mountain road at sunset",
      "move": "left",
      "video": "the orange car speeds through the curve, the camera follows, dust and motion blur"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS \u279c",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
     }
    ]
   }

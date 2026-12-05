@@ -809,6 +809,88 @@ def shots_base(sc, lt, dur):
         base = Image.blend(base, nxt, eio(pr(ls, seg - XF, seg)))
     return base
 
+
+# ---------- on-screen graphics (stamps, tags with arrows, counters, tallies, year HUD) ----------
+def _fx_t(sc, fx, dur):
+    a = fx.get("at")
+    if a is None: return 0.3
+    if isinstance(a, (int, float)): return float(a)
+    return word_time(sc, a, 0.3)
+
+def _pill(img, cx, cy, text, font, bg, fg, alpha=1.0, scale=1.0, rot=0.0, border=None, pad=(34, 18)):
+    if alpha <= 0.01: return
+    tw = font.getlength(text); bb = font.getbbox(text); th = bb[3] - bb[1]
+    w, h = int(tw + pad[0] * 2 + 12), int(th + pad[1] * 2 + 12)
+    L = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle([24, 26, 20 + w, 24 + h], radius=min(h // 2, 30), fill=(0, 0, 0, 110))
+    d.rounded_rectangle([20, 20, 20 + w - 4, 20 + h - 4], radius=min(h // 2, 30), fill=bg + (255,),
+                        outline=(border + (255,)) if border else None, width=8 if border else 0)
+    d.text((20 + (w - 4) / 2, 20 + (h - 4) / 2), text, font=font, fill=fg + (255,), anchor="mm")
+    if abs(scale - 1) > 0.005: L = L.resize((max(1, int(L.width * scale)), max(1, int(L.height * scale))), Image.BICUBIC)
+    if rot: L = L.rotate(rot, resample=Image.BICUBIC, expand=True)
+    paste_c(img, L, cx, cy, alpha)
+
+def _arrow(img, x0, y0, x1, y1, p, col=WHITE):
+    if p <= 0: return
+    d = ImageDraw.Draw(img); xe, ye = x0 + (x1 - x0) * p, y0 + (y1 - y0) * p
+    d.line([(x0, y0), (xe, ye)], fill=(0, 0, 0, 120), width=16); d.line([(x0, y0), (xe, ye)], fill=col + (255,), width=10)
+    if p > 0.9:
+        ang = math.atan2(ye - y0, xe - x0); s = 34
+        pts = [(xe, ye), (xe - s * math.cos(ang - 0.5), ye - s * math.sin(ang - 0.5)), (xe - s * math.cos(ang + 0.5), ye - s * math.sin(ang + 0.5))]
+        d.polygon(pts, fill=col + (255,))
+
+def draw_fx(img, sc, lt, dur):
+    flash = 0.0
+    for fx in sc.get("fx", []):
+        ty = fx["type"]; t0 = _fx_t(sc, fx, dur); x, y = fx.get("x", W / 2), fx.get("y", 640)
+        col = tuple(fx.get("color", ORANGE)); out = 1 - pr(lt, dur - 0.9, dur - 0.5)
+        if ty == "stamp":
+            b = pr(lt, t0, t0 + 0.22)
+            if b <= 0: continue
+            sc_ = 1.0 + 1.2 * (1 - eo(b))
+            _pill(img, x, y, fx["text"], F(BOLD, fx.get("size", 84)), (250, 246, 238), col, cl(b * 2) * out, sc_, fx.get("rot", -6), border=col)
+            if b < 1: flash = max(flash, 0.0)
+            flash = max(flash, 0.35 * (1 - pr(lt, t0 + 0.2, t0 + 0.5)) * (b >= 1))
+        elif ty == "tag":
+            b = bo(pr(lt, t0, t0 + 0.35))
+            if b <= 0: continue
+            if fx.get("to"):
+                tx, tyy = fx["to"]; _arrow(img, x, y, tx, tyy, eo(pr(lt, t0 + 0.15, t0 + 0.55)), WHITE)
+            _pill(img, x, y, fx["text"], F(BOLD, fx.get("size", 66)), col, tuple(fx.get("fg", WHITE)), cl(b * 1.5) * out, max(.05, b))
+        elif ty == "counter":
+            p = eio(pr(lt, t0, t0 + fx.get("dur", 1.4)))
+            if lt < t0: continue
+            v = fx["from"] + (fx["to"] - fx["from"]) * p
+            s = fx.get("prefix", "") + f"{int(round(v)):,}" + fx.get("suffix", "")
+            _pill(img, x, y, s, F(BOLD, fx.get("size", 84)), (20, 22, 30), col, out * cl(pr(lt, t0, t0 + 0.2)), border=col)
+            if fx.get("label"): ctext(img, x, y + 105, fx["label"], F(BOLD, 52), WHITE, out * cl(pr(lt, t0, t0 + 0.3)), stroke=4)
+        elif ty == "tally":
+            keys = [k.lower() for k in fx["words"]]
+            hits = [s for w, s in word_list(sc) if any(w.lower().strip(".,!?").startswith(k) for k in keys)]
+            n = sum(1 for s in hits if s <= lt)
+            if n == 0: continue
+            last = max(s for s in hits if s <= lt); b = bo(pr(lt, last, last + 0.3))
+            _pill(img, x, y, f"{fx.get('label', '')}{n}{fx.get('suffix', '')}".strip(), F(BOLD, fx.get("size", 80)), col, WHITE, out, max(.4, b), rot=fx.get("rot", 0))
+            flash = max(flash, 0.2 * (1 - pr(lt, last, last + 0.25)))
+    return flash
+
+def draw_hud(img, sc, lt):
+    """Running year counter in the top-left; rolls from the previous scene's value."""
+    v1 = sc.get("_hud")
+    if v1 is None: return
+    v0 = sc.get("_hud_from", v1); p = eio(pr(lt, 0.15, 1.3)); v = int(round(v0 + (v1 - v0) * p))
+    a = cl(pr(lt, 0, 0.3)) if sc.get("_hud_new") else 1.0
+    _pill(img, 200, 250, str(v), F(BOLD, 62), (20, 22, 30), WHITE, a * 0.95, border=ORANGE if v0 != v1 and p < 1 else None, pad=(26, 10))
+
+def prep_hud(story):
+    cur = None
+    for sc in story["scenes"]:
+        h = sc.get("hud")
+        if h is not None:
+            sc["_hud_from"] = cur if cur is not None else h; sc["_hud_new"] = cur is None; cur = h
+        if cur is not None: sc["_hud"] = cur
+        if h is None and cur is not None: sc["_hud_from"] = cur
+
 def scene_film(img, sc, v, lt, dur, t):
     cx = W / 2; d = ImageDraw.Draw(img); flash = 0.0; floor = 1300
     if v in ("image", "shots"):
@@ -843,6 +925,10 @@ def scene_film(img, sc, v, lt, dur, t):
                 d.polygon([(cx + 60 * b, by - 2), (cx + 120 * b, by + 60 * b), (cx + 150 * b, by - 2)], fill=(250, 250, 252, 240))
                 if b > 0.85: ctext(img, cx, by - bh / 2, sc["quote"], f, (25, 25, 32), 1, shadow=False)
                 flash = 0.3 * (1 - pr(lt, st, st + 0.3))
+        try:
+            flash = max(flash, draw_fx(img, sc, lt, dur)); draw_hud(img, sc, lt)
+        except Exception as ex:
+            print("fx error:", ex)
     elif v == "factory":
         modern = sc.get("new", False); p = eo(pr(lt, 0, 0.8))
         ctext(img, cx, 430, sc["year"], F(BOLD, 200), WHITE if not modern else ORANGE, p, scale=1.15 - 0.15 * p, stroke=4)
@@ -1143,6 +1229,8 @@ def audio(story, tl, total, path):
 # ------------------------------------------------------------ main
 def timeline(story):
     t, out = 0.0, []
+    try: prep_hud(story)
+    except Exception as ex: print("hud error:", ex)
     for sc in story["scenes"]:
         if story.get("mode") == "film":
             v_ = sc.get("voice_len") or len(sc["text"].split()) * 0.40
