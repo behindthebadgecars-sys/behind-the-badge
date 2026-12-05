@@ -110,7 +110,15 @@ def voice_scene(story, k, sc, vp):
         try:
             prev_t = story["scenes"][k - 1]["text"] if k else ""
             next_t = story["scenes"][k + 1]["text"] if k + 1 < len(story["scenes"]) else ""
-            return speak_elevenlabs(sc["text"], vp, prev_t, next_t)
+            # cache: identical text + context + voice never costs credits twice
+            key = hashlib.sha1(f"{sc['text']}|{prev_t}|{next_t}|{EL_VOICE}|v2".encode()).hexdigest()[:12]
+            vc = os.path.join(OUT, "vocache"); os.makedirs(vc, exist_ok=True)
+            cw, cj = os.path.join(vc, f"el_{key}.wav"), os.path.join(vc, f"el_{key}.json")
+            if os.path.exists(cw) and os.path.exists(cj):
+                shutil.copy(cw, vp); print("  voice cached", key); return tuple(json.load(open(cj)))
+            dur, words = speak_elevenlabs(sc["text"], vp, prev_t, next_t)
+            shutil.copy(vp, cw); json.dump([dur, words], open(cj, "w"))
+            return dur, words
         except Exception as e: print("elevenlabs failed, fallback:", e)
     try:
         ln = speak(sc["text"], vp); return ln, word_times(vp, sc["text"])
