@@ -157,17 +157,24 @@ try:
         print("ElevenLabs usage:", EL_USAGE)
 except Exception as _e: EL_USAGE = {"error": str(_e)}
 files = sorted(f for f in os.listdir(STORIES) if f.endswith(".json"))
+# RENDER_ONLY (file in repo root): comma/space separated story ids; other stories keep their latest render
+_ro = os.path.join(ROOT, "RENDER_ONLY")
+ONLY = set(open(_ro).read().replace(",", " ").split()) if os.path.exists(_ro) else set()
+if ONLY: print("RENDER_ONLY:", sorted(ONLY))
 for i, fn in enumerate(files):
     sp = os.path.join(STORIES, fn); story = json.load(open(sp)); sid = story["id"]
     hsh = story_hash(sp); video = os.path.join(OUT, f"{sid}-{hsh}.mp4")
-    if not os.path.exists(video):
+    _prev = sorted((f for f in os.listdir(OUT) if f.startswith(sid + "-") and f.endswith(".mp4")),
+                   key=lambda f: os.path.getmtime(os.path.join(OUT, f)))
+    if ONLY and sid not in ONLY and _prev and not os.path.exists(video):
+        video = os.path.join(OUT, _prev[-1]); print("== kept (not in RENDER_ONLY)", sid)
+    elif not os.path.exists(video):
         try:
             build(story, sid, video)
         except Exception as e:
             import traceback; traceback.print_exc(); print("== FAILED", sid, e)
-            prev = sorted(f for f in os.listdir(OUT) if f.startswith(sid + "-") and f.endswith(".mp4"))
-            if not prev: continue
-            video = os.path.join(OUT, prev[-1]); print("   using previous render", video)
+            if not _prev: continue
+            video = os.path.join(OUT, _prev[-1]); print("   using previous render", video)
     else:
         print("== cached", sid)
     os.makedirs(os.path.join(PUB, "videos"), exist_ok=True)
