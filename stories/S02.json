@@ -36,7 +36,8 @@
       200
      ]
     }
-   ]
+   ],
+   "say": "[excited] Mercedes is named after a ten-year-old girl!"
   },
   {
    "text": "Nice, 1900. Her father, Emil Jellinek, races Daimler cars under a secret name. Hers.",
@@ -66,7 +67,8 @@
       30
      ]
     }
-   ]
+   ],
+   "say": "[curious] Nice, 1900. Her father, Emil Jellinek, races Daimler cars under a secret name... [whispers] Hers."
   },
   {
    "text": "He sells so many Daimlers, the factory starts listening. So he orders a whole series of new cars. On one condition.",
@@ -94,7 +96,8 @@
       30
      ]
     }
-   ]
+   ],
+   "say": "[excited] He sells so many Daimlers, the factory starts listening. So he orders a whole series of new cars. On one condition..."
   },
   {
    "text": "They carry her name.",
@@ -107,7 +110,8 @@
      "move": "push",
      "video": "workers gather around the new car as light pours in"
     }
-   ]
+   ],
+   "say": "[shouts] They carry her name!"
   },
   {
    "text": "He loved it so much, he even changed his own name. Emil Jellinek-Mercedes.",
@@ -132,7 +136,8 @@
      ],
      "size": 56
     }
-   ]
+   ],
+   "say": "[laughs] He loved it so much, he even changed his own name. Emil Jellinek-Mercedes."
   },
   {
    "text": "Send this to someone named after something cool. And follow for more.",
@@ -170,7 +175,12 @@
      ],
      "size": 58
     }
-   ]
+   ],
+   "say": "[excited] Send this to someone named after something cool. And follow for more."
   }
- ]
+ ],
+ "setting": "the French Riviera and Germany around the year 1900",
+ "pronounce": {
+  "Nice": "Neess"
+ }
 }

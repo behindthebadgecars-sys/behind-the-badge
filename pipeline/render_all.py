@@ -1,3 +1,4 @@
+import re
 """Behind The Badge pipeline: voice-over (Kokoro TTS) + render + publish folder.
 
 For every story in stories/ that is not yet rendered with the current engine and text:
@@ -52,15 +53,30 @@ def word_times(path, text):
     for w, x in zip(words, wts): out.append([w, round(t0 + (t1 - t0) * acc / tot, 3)]); acc += x
     return out
 
+EL_MODEL = os.environ.get("EL_MODEL", "eleven_v4")
 EL_VOICE = os.environ.get("BTB_EL_VOICE", "nPczCjzI2devNBz1zQrb")   # premade storyteller voice "Brian"
 def speak_elevenlabs(text, path, prev_text="", next_text=""):
-    """ElevenLabs TTS with character timestamps -> wav + word start times."""
+    """Try the expressive model first, then fall back (v4 -> v3 -> v2 without audio tags)."""
+    last = None
+    for m in dict.fromkeys([EL_MODEL, "eleven_v3", "eleven_multilingual_v2"]):
+        t = text if m != "eleven_multilingual_v2" else re.sub(r"\[[^\]]*\]\s*", "", text)
+        try:
+            r = _speak_el(t, path, prev_text, next_text, m); print("  voice model", m); return r
+        except Exception as e:
+            last = e; print("  voice model", m, "failed:", str(e)[:200])
+    raise last
+
+def _speak_el(text, path, prev_text, next_text, EL_MODEL):
     import base64, urllib.request
-    body = {"text": text, "model_id": "eleven_multilingual_v2", "previous_text": prev_text, "next_text": next_text,
-            "voice_settings": {"stability": 0.30, "similarity_boost": 0.8, "style": 0.55, "use_speaker_boost": True}}
+    if EL_MODEL in ("eleven_v3", "eleven_v4"):
+        body = {"text": text, "model_id": EL_MODEL,
+                "voice_settings": {"stability": 0.0, "similarity_boost": 0.8, "style": 0.6, "speed": 1.1}}
+    else:
+        body = {"text": text, "model_id": EL_MODEL, "previous_text": prev_text, "next_text": next_text,
+                "voice_settings": {"stability": 0.30, "similarity_boost": 0.8, "style": 0.55, "use_speaker_boost": True}}
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{EL_VOICE}/with-timestamps?output_format=mp3_44100_128",
                                  data=json.dumps(body).encode(), headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r: res = json.loads(r.read())
+    with urllib.request.urlopen(req, timeout=180) as r: res = json.loads(r.read())
     mp3 = path[:-4] + ".mp3"; open(mp3, "wb").write(base64.b64decode(res["audio_base64"]))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", "44100", path], check=True)
     al = res.get("alignment") or {}; chars = al.get("characters", []); st = al.get("character_start_times_seconds", [])
@@ -72,6 +88,12 @@ def speak_elevenlabs(text, path, prev_text="", next_text=""):
             if not cur: start = t0
             cur += c
     if cur: words.append([cur, round(start, 3)])
+    clean, inside = [], False
+    for w, t in words:
+        if w.startswith("["): inside = True
+        if not inside: clean.append([w, t])
+        if w.endswith("]") or "]" in w: inside = False
+    words = clean
     import wave as _w
     with _w.open(path) as wf: dur = wf.getnframes() / wf.getframerate()
     return dur, words
@@ -110,14 +132,21 @@ def voice_scene(story, k, sc, vp):
         try:
             prev_t = story["scenes"][k - 1]["text"] if k else ""
             next_t = story["scenes"][k + 1]["text"] if k + 1 < len(story["scenes"]) else ""
-            # cache: identical text + context + voice never costs credits twice
-            key = hashlib.sha1(f"{sc['text']}|{prev_t}|{next_t}|{EL_VOICE}|v2".encode()).hexdigest()[:12]
+            say = sc.get("say", sc["text"]); pron = story.get("pronounce", {})
+            for disp, spoken in pron.items(): say = re.sub(r"\b%s\b" % re.escape(disp), spoken, say)
+            # cache: identical text + context + voice + model never costs credits twice
+            key = hashlib.sha1(f"{say}|{prev_t}|{next_t}|{EL_VOICE}|{EL_MODEL}".encode()).hexdigest()[:12]
             vc = os.path.join(OUT, "vocache"); os.makedirs(vc, exist_ok=True)
             cw, cj = os.path.join(vc, f"el_{key}.wav"), os.path.join(vc, f"el_{key}.json")
             if os.path.exists(cw) and os.path.exists(cj):
-                shutil.copy(cw, vp); print("  voice cached", key); return tuple(json.load(open(cj)))
-            dur, words = speak_elevenlabs(sc["text"], vp, prev_t, next_t)
-            shutil.copy(vp, cw); json.dump([dur, words], open(cj, "w"))
+                shutil.copy(cw, vp); print("  voice cached", key); dur, words = json.load(open(cj))
+            else:
+                dur, words = speak_elevenlabs(say, vp, prev_t, next_t)
+                shutil.copy(vp, cw); json.dump([dur, words], open(cj, "w"))
+            back = {v.lower(): k2 for k2, v in pron.items()}
+            for w in words:
+                core = w[0].strip(".,!?:;'\"…"); 
+                if core.lower() in back: w[0] = w[0].replace(core, back[core.lower()])
             return dur, words
         except Exception as e:
             # never publish a video with the robotic fallback voice: skip this story, keep the previous render

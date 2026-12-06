@@ -67,21 +67,36 @@ def gen_depth(img_path, out_path):
     except Exception as e:
         print("  depth failed:", e); return False
 
+VIDEO_MODEL = os.environ.get("BTB_VIDEO_MODEL", "kling")
+DEFAULT_MOTION = {"push": "slow dramatic camera push-in, subtle natural movement of people and objects",
+                  "pull": "slow camera pull-back revealing the scene, subtle natural movement",
+                  "left": "smooth camera tracking to the left, natural movement in the scene",
+                  "right": "smooth camera tracking to the right, natural movement in the scene"}
+
 def gen_clip(img_path, motion, out_path):
     key = os.environ.get("FAL_KEY")
     if not key: return False
-    try:
-        uri = "data:image/jpeg;base64," + base64.b64encode(open(img_path, "rb").read()).decode()
-        body = json.dumps({"prompt": motion + ", smooth cinematic motion, 3D animated movie, vertical frame", "image_url": uri,
-                           "aspect_ratio": "9:16", "resolution": "720p", "num_frames": 121, "frame_rate": 24,
-                           "negative_prompt": "worst quality, blurry, jittery, distorted, text, letters, faces on cars, cartoon eyes on vehicles"}).encode()
-        res = json.loads(_req("https://fal.run/fal-ai/ltx-video-13b-distilled/image-to-video", body,
-                              {"Authorization": f"Key {key}", "Content-Type": "application/json"}, timeout=600))
-        url = (res.get("video") or {}).get("url")
-        if not url: print("  clip: no url", str(res)[:200]); return False
-        open(out_path, "wb").write(_req(url)); print("  fal clip ok"); return True
-    except Exception as e:
-        print("  clip failed:", e); return False
+    uri = "data:image/jpeg;base64," + base64.b64encode(open(img_path, "rb").read()).decode()
+    hdr = {"Authorization": f"Key {key}", "Content-Type": "application/json"}
+    jobs = []
+    if VIDEO_MODEL == "kling":
+        jobs.append(("https://fal.run/fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+                     {"prompt": motion + ", cinematic 3D animated film, dynamic camera, expressive motion", "image_url": uri,
+                      "duration": "5", "negative_prompt": "blur, distort, low quality, text, letters, logos, emblems, faces on cars, eyes on objects",
+                      "cfg_scale": 0.5}))
+    jobs.append(("https://fal.run/fal-ai/ltx-video-13b-distilled/image-to-video",
+                 {"prompt": motion + ", smooth cinematic motion, 3D animated movie, vertical frame", "image_url": uri,
+                  "aspect_ratio": "9:16", "resolution": "720p", "num_frames": 121, "frame_rate": 24,
+                  "negative_prompt": "worst quality, blurry, jittery, distorted, text, letters, faces on cars, cartoon eyes on vehicles"}))
+    for url_, body in jobs:
+        try:
+            res = json.loads(_req(url_, json.dumps(body).encode(), hdr, timeout=900))
+            url = (res.get("video") or {}).get("url")
+            if not url: print("  clip: no url", str(res)[:200]); continue
+            open(out_path, "wb").write(_req(url)); print("  clip ok", url_.split("/fal-ai/")[1].split("/")[0]); return True
+        except Exception as e:
+            print("  clip failed:", url_.split("/fal-ai/")[1][:30], e)
+    return False
 
 def ensure_images(story, cache_dir):
     os.makedirs(cache_dir, exist_ok=True)
@@ -92,7 +107,8 @@ def ensure_images(story, cache_dir):
             pr_ = sh["prompt"]
             for tag, desc in cast.items(): pr_ = pr_.replace(tag, desc)
             use_char = ch and "industrialist" in pr_
-            full = f"{pr_}, Italy in the 1950s and 1960s. {ch + '. ' if use_char else ''}{STYLE}"
+            setting = story.get("setting", "")
+            full = f"{pr_}{', ' + setting if setting else ''}. {ch + '. ' if use_char else ''}{STYLE}"
             key = hashlib.sha1(f"{full}|{k}|{j}".encode()).hexdigest()[:10]
             p = os.path.join(cache_dir, f"{story['id']}_{k:02d}_{j}_{key}.jpg")
             if not os.path.exists(p):
@@ -102,9 +118,10 @@ def ensure_images(story, cache_dir):
             sh["image"] = p
             dp = p[:-4] + "_depth.png"
             if os.path.exists(dp) or gen_depth(p, dp): sh["depth"] = dp
-            if sh.get("video"):
-                vp = p[:-4] + "_clip916.mp4"
-                if os.path.exists(vp) or gen_clip(p, sh["video"], vp): sh["clip"] = vp
+            motion = sh.get("video") or (DEFAULT_MOTION.get(sh.get("move", "push")) if story.get("all_clips", True) else None)
+            if motion:
+                vp = p[:-4] + ("_kling.mp4" if VIDEO_MODEL == "kling" else "_clip916.mp4")
+                if os.path.exists(vp) or gen_clip(p, motion, vp): sh["clip"] = vp
         if shots:
             sc["shots"] = shots; sc["visual"] = "shots"
     print("new images:", n)

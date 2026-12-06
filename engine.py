@@ -800,13 +800,38 @@ def shot_frame(sh, ls, sd):
             print("clip error, using still:", e); sh.pop("clip", None)
     return parallax_frame(sh, cl(ls / max(0.1, sd)))
 
+def _impacts(sc, dur):
+    """Moments that get a punch-in + shake: the big reveal word and stamp graphics."""
+    ts = []
+    if sc.get("big") or sc.get("quote"):
+        try: ts.append(film_reveal_time(sc, dur))
+        except Exception:
+            try: ts.append(word_time(sc, sc.get("sync", ""), 0.3))
+            except Exception: pass
+    for fx in sc.get("fx", []):
+        if fx.get("type") == "stamp":
+            try: ts.append(_fx_t(sc, fx, dur))
+            except Exception: pass
+    return [t for t in ts if t is not None]
+
 def shots_base(sc, lt, dur):
-    shots = sc["shots"]; n = len(shots); seg = dur / n; XF = 0.4
+    shots = sc["shots"]; n = len(shots); seg = dur / n; XF = 0.14
     j = min(n - 1, int(max(0, lt) / seg)); ls = lt - j * seg
     base = shot_frame(shots[j], ls, seg + XF)
     if j + 1 < n and ls > seg - XF:
         nxt = shot_frame(shots[j + 1], ls - seg, seg + XF)
         base = Image.blend(base, nxt, eio(pr(ls, seg - XF, seg)))
+    # punch-in + small shake on impact moments (picture only; text overlays stay steady)
+    z, dx, dy = 1.0, 0.0, 0.0
+    for t0 in _impacts(sc, dur):
+        if lt >= t0:
+            k = math.exp(-(lt - t0) / 0.22)
+            z = max(z, 1 + 0.09 * k)
+            dx += 14 * k * math.sin((lt - t0) * 70); dy += 10 * k * math.cos((lt - t0) * 55)
+    if z > 1.002 or abs(dx) > 0.5:
+        w2, h2 = base.size; cw, chh = w2 / z, h2 / z
+        x0 = (w2 - cw) / 2 + dx; y0 = (h2 - chh) / 2 + dy
+        base = base.crop((int(x0), int(y0), int(x0 + cw), int(y0 + chh))).resize((w2, h2), Image.BILINEAR)
     return base
 
 
@@ -1290,7 +1315,7 @@ if __name__ == "__main__":
     wav = os.path.join(out, story["id"] + ".wav"); audio(story, tl, total, wav)
     final = os.path.join(out, f"btb_{story['id']}.mp4"); tmp = final[:-4] + ".tmp.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-i", wav, "-c:v", "libx264", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+           "-i", "-", "-i", wav, "-vf", "eq=contrast=1.07:saturation=1.14", "-c:v", "libx264", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-preset", "veryfast", "-pix_fmt", "yuv420p",
            "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ac", "2", "-ar", "44100", "-shortest", "-movflags", "+faststart", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(int(total * FPS)): p.stdin.write(frame(story, tl, total, i / FPS, BG, FIN).tobytes())
