@@ -874,6 +874,21 @@ def draw_fx(img, sc, lt, dur):
             flash = max(flash, 0.2 * (1 - pr(lt, last, last + 0.25)))
     return flash
 
+def draw_hook(img, sc, lt):
+    """Big hook title visible from the very first frame (scene 0), so scrollers see the twist immediately."""
+    h = sc.get("hook")
+    if not h: return
+    a = 1 - pr(lt, 2.6, 3.1)
+    if a <= 0.01: return
+    f = F(BOLD, 96); lines = wrap(h.upper(), f, W - 140)
+    y0 = 470 - (len(lines) - 1) * 56
+    for i, ln in enumerate(lines):
+        tw = f.getlength(ln); y = y0 + i * 112
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([W / 2 - tw / 2 - 28, y - 62, W / 2 + tw / 2 + 28, y + 50], radius=18,
+                            fill=(ORANGE if i == len(lines) - 1 else (20, 22, 30)) + (int(235 * a),))
+        ctext(img, W / 2, y - 6, ln, f, WHITE, a, stroke=0, shadow=False)
+
 def draw_hud(img, sc, lt):
     """Running year counter in the top-left; rolls from the previous scene's value."""
     v1 = sc.get("_hud")
@@ -926,7 +941,7 @@ def scene_film(img, sc, v, lt, dur, t):
                 if b > 0.85: ctext(img, cx, by - bh / 2, sc["quote"], f, (25, 25, 32), 1, shadow=False)
                 flash = 0.3 * (1 - pr(lt, st, st + 0.3))
         try:
-            flash = max(flash, draw_fx(img, sc, lt, dur)); draw_hud(img, sc, lt)
+            flash = max(flash, draw_fx(img, sc, lt, dur)); draw_hud(img, sc, lt); draw_hook(img, sc, lt)
         except Exception as ex:
             print("fx error:", ex)
     elif v == "factory":
