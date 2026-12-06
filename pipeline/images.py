@@ -3,9 +3,10 @@
 shots marked "video". Everything is cached in out/img/ keyed by prompt."""
 import base64, hashlib, json, os, subprocess, time, uuid, urllib.parse, urllib.request
 
-STYLE = ("Pixar-style 3D animated movie still, stylized cartoon characters with expressive faces, "
+STYLE = ("high-end 3D animated feature film still, stylized human characters with expressive faces, "
          "warm cinematic lighting, rich colorful detail, depth of field, vertical 9:16 composition, "
-         "realistic vehicles without faces or eyes, no signs, no billboards, no text, no letters, no logos, no watermark")
+         "all vehicles are realistic unbranded machines with plain grilles, no emblems, no badges, no hood ornaments, "
+         "objects and vehicles have no faces and no eyes, no signs, no billboards, no text, no letters, no logos, no watermark")
 IW, IH = 1088, 1920
 
 def _req(url, data=None, headers=None, timeout=240):
