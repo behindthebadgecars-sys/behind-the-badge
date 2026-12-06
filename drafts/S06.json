@@ -2,7 +2,7 @@
  "id": "S06",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "Check your kitchen. #behindthebadge #peugeot #carstory #cartok #didyouknow",
+ "caption": "Check your kitchen. Seriously. #behindthebadge #peugeot #carstory #cartok #didyouknow",
  "sources": [
   "jalopnik.com Peugeot in your kitchen",
   "tastingtable.com Peugeot pepper mill",
@@ -11,7 +11,7 @@
  "cast": {},
  "scenes": [
   {
-   "text": "There's a good chance a car company is in your kitchen right now. And you've never noticed.",
+   "text": "Go to your kitchen. There's a good chance a car company is in there right now. And you've never noticed.",
    "shots": [
     {
      "prompt": "a cosy modern kitchen at night, a single wooden pepper mill standing on the counter under a spotlight",
@@ -19,8 +19,21 @@
      "video": "the camera slowly moves toward the pepper mill on the counter"
     }
    ],
-   "big": "IN YOUR KITCHEN",
-   "sync": "kitchen"
+   "sync": "kitchen",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "IN YOUR KITCHEN",
+     "at": "kitchen",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ]
+    }
+   ]
   },
   {
    "text": "France, 1840. The Peugeot family runs a steel works. And they start making coffee grinders.",
@@ -31,8 +44,22 @@
      "video": "sparks fly as the workers hammer glowing steel"
     }
    ],
-   "year": "1840",
-   "place": "FRANCE"
+   "place": "FRANCE",
+   "hud": 1840,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "COFFEE GRINDERS",
+     "at": "coffee",
+     "x": 540,
+     "y": 660,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    }
+   ]
   },
   {
    "text": "Their steel is tough. Their grinders last forever.",
@@ -40,6 +67,21 @@
     {
      "prompt": "an old wooden coffee grinder on a rustic farmhouse table, warm morning light",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "BUILT TO LAST",
+     "at": "forever",
+     "x": 540,
+     "y": 700,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7
     }
    ]
   },
@@ -51,7 +93,7 @@
      "move": "push"
     }
    ],
-   "year": "1874"
+   "hud": 1874
   },
   {
    "text": "And the pepper mill is born.",
@@ -62,8 +104,22 @@
      "video": "pepper falls from the mill in slow motion"
     }
    ],
-   "big": "PEPPER MILL",
-   "sync": "pepper"
+   "sync": "pepper",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "PEPPER MILL",
+     "at": "pepper",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "The first Peugeot car only comes fifteen years later. A steam-powered three-wheeler.",
@@ -74,8 +130,38 @@
      "video": "steam puffs from the vehicle as it rolls down the street"
     }
    ],
-   "year": "1889",
-   "sync": "steam"
+   "sync": "steam",
+   "hud": 1889,
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 15,
+     "at": "fifteen",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "suffix": " YEARS",
+     "label": "LATER",
+     "dur": 0.8
+    },
+    {
+     "type": "tag",
+     "text": "STEAM POWERED",
+     "at": "steam",
+     "x": 540,
+     "y": 860,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    }
+   ]
   },
   {
    "text": "Same family. Same name. From the kitchen to the road.",
@@ -87,15 +173,29 @@
    ]
   },
   {
-   "text": "And that pepper mill? It's still made today. More than 150 years later. So go check your kitchen.",
+   "text": "And that pepper mill? Peugeot still makes them today. Send this to whoever does the cooking.",
    "shots": [
     {
      "prompt": "a wooden pepper mill on a modern kitchen counter next to a car key, morning light",
      "move": "push"
     }
    ],
-   "big": "150 YEARS",
-   "sync": "150"
+   "sync": "150",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    }
+   ]
   }
  ]
 }

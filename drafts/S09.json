@@ -13,7 +13,7 @@
  },
  "scenes": [
   {
-   "text": "This invention has saved more than a million lives. And the company that owned it gave it away. For free.",
+   "text": "The thing you click every time you get in a car has saved more than a million lives. And the company that owned it gave it away. For free.",
    "shots": [
     {
      "prompt": "close-up of a hand clicking a car seatbelt buckle, dramatic slow motion, warm light",
@@ -22,7 +22,7 @@
     }
    ],
    "big": "FOR FREE",
-   "sync": "free."
+   "sync": "free"
   },
   {
    "text": "Sweden, 1959. Car crashes are brutal. Belts exist, but they are bad. And hardly anyone wears them.",
@@ -32,8 +32,8 @@
      "move": "left"
     }
    ],
-   "year": "1959",
-   "place": "SWEDEN"
+   "place": "SWEDEN",
+   "hud": 1959
   },
   {
    "text": "Then Volvo hires an engineer who used to design ejection seats for fighter jets. Nils Bohlin.",
@@ -41,6 +41,33 @@
     {
      "prompt": "{N} standing next to a 1950s fighter jet ejection seat in a hangar",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NILS BOHLIN",
+     "at": "nils",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "EX FIGHTER JET ENGINEER",
+     "at": "fighter",
+     "x": 540,
+     "y": 800,
+     "color": [
+      90,
+      100,
+      70
+     ],
+     "size": 50
     }
    ]
   },
@@ -52,8 +79,24 @@
      "move": "push"
     }
    ],
-   "big": "3 POINTS",
-   "sync": "three"
+   "sync": "three",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 3,
+     "at": "three",
+     "x": 540,
+     "y": 660,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "suffix": " POINTS",
+     "dur": 0.6
+    }
+   ]
   },
   {
    "text": "One hand. Click. Done.",
@@ -64,7 +107,22 @@
      "video": "the man pulls the belt across his chest and clicks it in"
     }
    ],
-   "sync": "click."
+   "sync": "click.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "CLICK",
+     "at": "click",
+     "x": 540,
+     "y": 700,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "Volvo patents it. And then does something almost no company would do. It lets every car maker use it. For free.",
@@ -75,8 +133,34 @@
      "video": "workers fit belts into the cars on the line"
     }
    ],
-   "big": "FREE FOR ALL",
-   "sync": "free."
+   "sync": "free.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PATENT",
+     "at": "patents",
+     "x": 540,
+     "y": 620,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "FREE FOR ALL",
+     "at": "free",
+     "x": 540,
+     "y": 820,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "Volvo estimates it has saved more than a million lives.",
@@ -87,15 +171,47 @@
      "video": "the car drives calmly through the falling snow"
     }
    ],
-   "big": "1,000,000+",
-   "sync": "million"
+   "sync": "million",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 1000000,
+     "at": "saved",
+     "x": 540,
+     "y": 680,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "suffix": "+",
+     "label": "LIVES SAVED (VOLVO ESTIMATE)",
+     "dur": 2.0
+    }
+   ]
   },
   {
-   "text": "So every time you click it in, you have one engineer to thank.",
+   "text": "So every time you click it in, you have one engineer to thank. Send this to someone who forgets their seatbelt.",
    "shots": [
     {
      "prompt": "close-up of a modern seatbelt buckle clicking into place, soft light",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
     }
    ]
   }

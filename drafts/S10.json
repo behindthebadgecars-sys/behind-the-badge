@@ -2,7 +2,7 @@
  "id": "S10",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "Look up tonight. #behindthebadge #subaru #carstory #cartok #space",
+ "caption": "There's a car logo in the night sky. #behindthebadge #subaru #carstory #cartok #space",
  "sources": [
   "media.subaru.com origin of Subaru",
   "jalopnik.com Subaru badge meaning",
@@ -11,7 +11,7 @@
  "cast": {},
  "scenes": [
   {
-   "text": "This car logo is a real star cluster. And tonight, you can see it yourself.",
+   "text": "Look up at the night sky tonight. You can see a car logo up there. For real.",
    "shots": [
     {
      "prompt": "a small bright cluster of blue stars in a clear winter night sky above a snowy mountain, stunning",
@@ -20,7 +20,7 @@
     }
    ],
    "big": "LOOK UP",
-   "sync": "see"
+   "sync": "look"
   },
   {
    "text": "It's called the Pleiades. Seven sisters in Greek myths. In Japanese: Subaru.",
@@ -30,8 +30,34 @@
      "move": "push"
     }
    ],
-   "big": "SUBARU",
-   "sync": "subaru."
+   "sync": "subaru.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PLEIADES",
+     "at": "pleiades",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "SUBARU",
+     "at": "subaru",
+     "x": 540,
+     "y": 840,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "Japan, 1953. After the war, five companies join together.",
@@ -41,8 +67,8 @@
      "move": "left"
     }
    ],
-   "year": "1953",
-   "place": "JAPAN"
+   "place": "JAPAN",
+   "hud": 1953
   },
   {
    "text": "And they form one big company. Fuji Heavy Industries.",
@@ -51,6 +77,21 @@
      "prompt": "five men in suits shaking hands around a table in a 1953 Japanese boardroom, warm window light",
      "move": "push",
      "video": "the men shake hands and bow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FUJI HEAVY INDUSTRIES",
+     "at": "fuji",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 54
     }
    ]
   },
@@ -63,8 +104,39 @@
      "video": "the six stars light up one by one"
     }
    ],
-   "big": "1 + 5",
-   "sync": "five"
+   "sync": "five",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 1,
+     "at": "one",
+     "x": 300,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "label": "BIG STAR",
+     "dur": 0.4
+    },
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 5,
+     "at": "five",
+     "x": 780,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "label": "SMALL STARS",
+     "dur": 0.6
+    }
+   ]
   },
   {
    "text": "And the name fits perfectly. Because in Japanese, Subaru also means: to unite.",
@@ -74,8 +146,22 @@
      "move": "pull"
     }
    ],
-   "big": "TO UNITE",
-   "sync": "unite."
+   "sync": "unite.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "TO UNITE",
+     "at": "unite",
+     "x": 540,
+     "y": 700,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "Six stars. Five companies. One brand.",
@@ -88,11 +174,26 @@
    ]
   },
   {
-   "text": "So next time you see them in the night sky, you'll know exactly what you're looking at.",
+   "text": "So next time you see them in the night sky, you'll know. Send this to someone who loves stars. Or Subarus.",
    "shots": [
     {
      "prompt": "a blue car parked on a mountain at night under a bright star cluster, wide shot",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
     }
    ]
   }

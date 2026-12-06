@@ -354,7 +354,7 @@
      "move": "push"
     },
     {
-     "prompt": "a sleek bright orange 1960s grand touring sports car, orange paint not red, rolling out of a new factory doorway into the sunlight, workers watching",
+     "prompt": "a sleek tangerine-orange 1960s grand touring sports car, orange paint not red, rolling out of a new factory doorway into the sunlight, workers watching, vivid orange body color, no red paint anywhere",
      "move": "push",
      "video": "the orange car rolls slowly out into the sunlight, workers step aside"
     }
@@ -366,7 +366,7 @@
    "sync": "lamborghini",
    "shots": [
     {
-     "prompt": "a sleek bright orange 1960s Italian grand touring car, orange paint not red, speeding along a winding mountain road at sunset",
+     "prompt": "a sleek tangerine-orange 1960s Italian grand touring car, orange paint not red, speeding along a winding mountain road at sunset, vivid orange body color, no red paint anywhere",
      "move": "left",
      "video": "the orange car speeds through the curve, the camera follows, dust and motion blur"
     }

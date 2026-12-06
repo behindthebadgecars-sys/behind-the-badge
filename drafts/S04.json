@@ -2,7 +2,7 @@
  "id": "S04",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "He lost the right to his own name\u2026 so he translated it. #behindthebadge #audi #carstory #cartok #carhistory",
+ "caption": "He lost his own name\u2026 so he translated it. #behindthebadge #audi #carstory #cartok #carhistory",
  "sources": [
   "audi.com history of the logo",
   "audi-mediacenter.com Auto Union 90 years",
@@ -14,7 +14,7 @@
  },
  "scenes": [
   {
-   "text": "This man lost the right to use his own name. So he translated it into Latin. And built a car brand with it.",
+   "text": "Imagine you lose the right to use your own name. This man did. So he translated it into Latin. And built a car brand with it.",
    "shots": [
     {
      "prompt": "{H} standing alone in front of a closed factory gate at dusk, looking back sadly, rain on the cobblestones",
@@ -22,8 +22,8 @@
      "video": "rain falls on the cobblestones, the man turns away from the gate"
     }
    ],
-   "big": "HIS OWN NAME",
-   "sync": "name."
+   "big": "YOUR OWN NAME",
+   "sync": "name"
   },
   {
    "text": "Germany, 1909. August Horch builds cars under his own name. Horch. But he falls out with his partners and leaves.",
@@ -34,7 +34,22 @@
     }
    ],
    "year": "1909",
-   "place": "GERMANY"
+   "place": "GERMANY",
+   "hud": 1909,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "HORCH",
+     "at": "horch",
+     "x": 540,
+     "y": 640,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    }
+   ]
   },
   {
    "text": "He starts again. But he's no longer allowed to use the name Horch.",
@@ -42,6 +57,21 @@
     {
      "prompt": "{H} staring at a blank sign above a new empty workshop, holding a paintbrush",
      "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "NOT ALLOWED",
+     "at": "allowed",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
     }
    ]
   },
@@ -54,8 +84,34 @@
      "video": "the boy points at the book, the man leans in and smiles"
     }
    ],
-   "big": "AUDI",
-   "sync": "audi."
+   "sync": "audi.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "HORCH = LISTEN",
+     "at": "listen",
+     "x": 540,
+     "y": 620,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "AUDI",
+     "at": "audi",
+     "x": 540,
+     "y": 820,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "Fast forward to 1932. The economy has crashed. Four car companies are fighting to survive.",
@@ -65,7 +121,23 @@
      "move": "left"
     }
    ],
-   "year": "1932"
+   "hud": 1932,
+   "fx": [
+    {
+     "type": "tally",
+     "label": "COMPANIES: ",
+     "words": [
+      "four"
+     ],
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ]
+    }
+   ]
   },
   {
    "text": "Audi, DKW, Horch, and Wanderer. So they join forces.",
@@ -74,6 +146,56 @@
      "prompt": "four men in suits shaking hands in a circle in a grand 1932 bank hall, dramatic light",
      "move": "push",
      "video": "the men join hands, light falls on them from a high window"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "AUDI",
+     "at": "audi",
+     "x": 300,
+     "y": 600,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "DKW",
+     "at": "dkw",
+     "x": 780,
+     "y": 600,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "HORCH",
+     "at": "horch",
+     "x": 300,
+     "y": 760,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "WANDERER",
+     "at": "wanderer",
+     "x": 780,
+     "y": 760,
+     "color": [
+      255,
+      106,
+      36
+     ]
     }
    ]
   },
@@ -97,10 +219,11 @@
      "move": "left",
      "video": "the car sweeps through the curve, leaves blow behind it"
     }
-   ]
+   ],
+   "hud": 1985
   },
   {
-   "text": "So every Audi carries four companies. And a name that means: listen.",
+   "text": "Four companies. One name that means listen. Send this to someone who drives one.",
    "shots": [
     {
      "prompt": "a modern grey sports car parked in a dark studio, single spotlight, front view",
@@ -108,7 +231,22 @@
     }
    ],
    "big": "LISTEN",
-   "sync": "listen."
+   "sync": "listen.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    }
+   ]
   }
  ]
 }

@@ -119,7 +119,9 @@ def voice_scene(story, k, sc, vp):
             dur, words = speak_elevenlabs(sc["text"], vp, prev_t, next_t)
             shutil.copy(vp, cw); json.dump([dur, words], open(cj, "w"))
             return dur, words
-        except Exception as e: print("elevenlabs failed, fallback:", e)
+        except Exception as e:
+            # never publish a video with the robotic fallback voice: skip this story, keep the previous render
+            raise RuntimeError(f"ElevenLabs failed, story skipped: {e}")
     try:
         ln = speak(sc["text"], vp); return ln, word_times(vp, sc["text"])
     except Exception as e:
@@ -145,6 +147,15 @@ def build(story, sid, video):
         if old.startswith(sid + "-") and old != os.path.basename(video): os.remove(os.path.join(OUT, old))
 
 manifest = []
+EL_USAGE = {}
+try:
+    import urllib.request
+    if os.environ.get("ELEVENLABS_API_KEY"):
+        _r = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
+        _j = json.load(urllib.request.urlopen(_r, timeout=30))
+        EL_USAGE = {k: _j.get(k) for k in ("tier", "character_count", "character_limit", "next_character_count_reset_unix")}
+        print("ElevenLabs usage:", EL_USAGE)
+except Exception as _e: EL_USAGE = {"error": str(_e)}
 files = sorted(f for f in os.listdir(STORIES) if f.endswith(".json"))
 for i, fn in enumerate(files):
     sp = os.path.join(STORIES, fn); story = json.load(open(sp)); sid = story["id"]
@@ -168,7 +179,7 @@ for i, fn in enumerate(files):
     manifest.append({"id": sid, "video": f"videos/{sid}.mp4", "caption": story.get("caption", ""),
                      "post_date": str(START + datetime.timedelta(days=i)), "sources": story.get("sources", []),
                      "audio": vol, "mb": round(os.path.getsize(video) / 1e6, 1)})
-json.dump({"generated": datetime.datetime.utcnow().isoformat() + "Z", "voice": TTS, "posts": manifest},
+json.dump({"generated": datetime.datetime.utcnow().isoformat() + "Z", "voice": TTS, "elevenlabs": EL_USAGE, "posts": manifest},
           open(os.path.join(PUB, "manifest.json"), "w"), indent=1)
 open(os.path.join(PUB, "index.html"), "w").write(
     "<!doctype html><meta charset=utf-8><title>Behind The Badge</title><body style='font-family:sans-serif;background:#111;color:#eee'>"

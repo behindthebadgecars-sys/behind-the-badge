@@ -16,7 +16,7 @@
  },
  "scenes": [
   {
-   "text": "The first long road trip in history was a secret. And it was driven by a mom.",
+   "text": "Imagine taking your husband's invention without telling him. And driving it more than a hundred kilometers. With your kids. In 1888.",
    "shots": [
     {
      "prompt": "{B} at dawn quietly pushing an early three-wheeled motor car out of a barn with {E1} and {R}",
@@ -24,19 +24,19 @@
      "video": "the three push the car out of the barn in the morning mist"
     }
    ],
-   "big": "A SECRET",
-   "sync": "secret."
+   "big": "WITHOUT TELLING HIM",
+   "sync": "without"
   },
   {
-   "text": "Germany, August 1888. Her husband Carl has built a motor car. But nobody wants to buy it.",
+   "text": "Germany, August 1888. Her husband Carl has built a motor car. But hardly anyone wants to buy it.",
    "shots": [
     {
      "prompt": "a lonely early three-wheeled motor car in an empty workshop, dusty window light, 1888",
      "move": "push"
     }
    ],
-   "year": "1888",
-   "place": "GERMANY"
+   "place": "GERMANY",
+   "hud": 1888
   },
   {
    "text": "So early one morning, Bertha Benz takes the car. Without telling him.",
@@ -44,6 +44,21 @@
     {
      "prompt": "a husband asleep in bed at dawn, a note on the kitchen table in the foreground, soft light",
      "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "SECRET",
+     "at": "without",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
     }
    ]
   },
@@ -56,8 +71,25 @@
      "video": "the little car rattles along the dirt road, dust rising"
     }
    ],
-   "big": "106 KM",
-   "sync": "hundred"
+   "sync": "hundred",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 106,
+     "at": "hundred",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "suffix": " KM",
+     "label": "MANNHEIM TO PFORZHEIM",
+     "dur": 1.6
+    }
+   ]
   },
   {
    "text": "Then the fuel runs out. No gas stations. They don't exist yet.",
@@ -65,6 +97,33 @@
     {
      "prompt": "the early three-wheeled motor car stopped on an empty country road, the woman checking the engine, worried",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FUEL: EMPTY",
+     "at": "fuel",
+     "x": 540,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "NO GAS STATIONS",
+     "at": "exist",
+     "x": 540,
+     "y": 840,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
     }
    ]
   },
@@ -76,8 +135,21 @@
      "move": "push"
     }
    ],
-   "big": "A PHARMACY",
-   "sync": "pharmacy"
+   "sync": "pharmacy",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PHARMACY",
+     "at": "pharmacy",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      140,
+      60
+     ]
+    }
+   ]
   },
   {
    "text": "That pharmacy is now known as the world's first gas station.",
@@ -85,6 +157,21 @@
     {
      "prompt": "a charming old pharmacy building on a German small town square, golden afternoon",
      "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "1ST GAS STATION",
+     "at": "first",
+     "x": 540,
+     "y": 700,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7
     }
    ]
   },
@@ -106,10 +193,24 @@
      "video": "villagers walk toward the little car carrying lanterns"
     }
    ],
-   "sync": "telegram."
+   "sync": "telegram.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "106 KM DONE",
+     "at": "telegram",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      140,
+      60
+     ]
+    }
+   ]
   },
   {
-   "text": "The whole country hears about it. And the car is no longer a toy. It's the future.",
+   "text": "And the car was no longer a toy. It was the future. Send this to the best driver you know.",
    "shots": [
     {
      "prompt": "a modern highway at sunset full of cars, wide aerial view",
@@ -117,8 +218,22 @@
      "video": "traffic flows along the highway into the sunset"
     }
    ],
-   "big": "THE FUTURE",
-   "sync": "future."
+   "sync": "future.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    }
+   ]
   }
  ]
 }

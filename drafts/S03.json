@@ -2,7 +2,7 @@
  "id": "S03",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "It was never a propeller. #behindthebadge #bmw #carstory #cartok #mythbusting",
+ "caption": "It was never a propeller. Send this to the one who always says it is. #behindthebadge #bmw #carstory #cartok",
  "sources": [
   "bmwgroup.com BMW logo propeller myth",
   "africacheck.org BMW logo",
@@ -11,15 +11,29 @@
  "cast": {},
  "scenes": [
   {
-   "text": "Everyone thinks they know what the BMW logo means. And almost everyone is wrong.",
+   "text": "Quick: what does the BMW logo mean? If you said propeller... you're wrong. And so is almost everyone.",
    "shots": [
     {
      "prompt": "a crowd of people pointing up at a giant round blue and white checkered emblem glowing on a dark building, dramatic",
      "move": "push"
     }
    ],
-   "big": "EVERYONE IS WRONG",
-   "sync": "wrong"
+   "big": "YOU'RE WRONG",
+   "sync": "wrong",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PROPELLER?",
+     "at": "propeller",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ]
   },
   {
    "text": "The story goes: it's a spinning propeller. White blades. Blue sky. Makes sense, right?",
@@ -30,7 +44,22 @@
      "video": "the propeller spins, the plane flies through the clouds"
     }
    ],
-   "sync": "propeller"
+   "sync": "propeller",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "at": "sense",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "But rewind to 1917. Munich. A company that builds aircraft engines needs a new logo.",
@@ -42,7 +71,8 @@
     }
    ],
    "year": "1917",
-   "place": "MUNICH"
+   "place": "MUNICH",
+   "hud": 1917
   },
   {
    "text": "It keeps the black ring of Rapp, the engine company it grew out of.",
@@ -50,6 +80,21 @@
     {
      "prompt": "close-up of a hand painting a thick black circle on a white board in an old design studio, brushes and ink",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RAPP MOTORENWERKE",
+     "at": "rapp",
+     "x": 540,
+     "y": 660,
+     "color": [
+      90,
+      100,
+      70
+     ],
+     "size": 52
     }
    ]
   },
@@ -63,7 +108,22 @@
     }
    ],
    "big": "BAVARIA",
-   "sync": "bavaria."
+   "sync": "bavaria.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "BAVARIA",
+     "at": "bavaria",
+     "x": 540,
+     "y": 700,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "rot": -7
+    }
+   ]
   },
   {
    "text": "There's a twist. Using state symbols in company logos was not allowed. So the colors were flipped.",
@@ -71,6 +131,33 @@
     {
      "prompt": "two round checkered emblems side by side on an old drafting table, one blue and white, one with the colors reversed, spotlight",
      "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NOT ALLOWED",
+     "at": "allowed",
+     "x": 540,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "FLIPPED",
+     "at": "flipped",
+     "x": 540,
+     "y": 820,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "rot": -7
     }
    ]
   },
@@ -82,7 +169,21 @@
      "move": "push"
     }
    ],
-   "year": "1929"
+   "hud": 1929,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "1929 ADVERT",
+     "at": "advert",
+     "x": 540,
+     "y": 660,
+     "color": [
+      255,
+      106,
+      36
+     ]
+    }
+   ]
   },
   {
    "text": "And the myth takes off. For decades, nobody really bothered to correct it.",
@@ -95,11 +196,26 @@
    ]
   },
   {
-   "text": "So next time someone says propeller, you know the truth. It's Bavaria.",
+   "text": "So next time someone says propeller, send them this.",
    "shots": [
     {
      "prompt": "a modern blue sports sedan parked in front of a mountain lake in Bavaria at sunrise",
      "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1100,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
     }
    ]
   }

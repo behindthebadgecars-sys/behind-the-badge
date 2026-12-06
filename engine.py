@@ -668,7 +668,7 @@ def word_list(sc):
     return [(w, LEAD + i * SPW) for i, w in enumerate(words)]
 
 def word_time(sc, key, default):
-    key = key.lower()
+    key = key.lower().strip(".,!?:;'\"")
     for w, s in word_list(sc):
         if w.lower().strip(".,!?:;'\"").startswith(key): return s
     return default
