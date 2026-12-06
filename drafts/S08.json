@@ -210,7 +210,7 @@
    ]
   },
   {
-   "text": "And the car was no longer a toy. It was the future. Send this to the best driver you know.",
+   "text": "And the car was no longer a toy. It was the future. Send this to the best driver you know. And follow for more.",
    "shots": [
     {
      "prompt": "a modern highway at sunset full of cars, wide aerial view",
@@ -225,11 +225,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

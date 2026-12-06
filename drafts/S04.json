@@ -223,7 +223,7 @@
    "hud": 1985
   },
   {
-   "text": "Four companies. One name that means listen. Send this to someone who drives one.",
+   "text": "Four companies. One name that means listen. Send this to someone who drives one. And follow for more.",
    "shots": [
     {
      "prompt": "a modern grey sports car parked in a dark studio, single spotlight, front view",
@@ -238,11 +238,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

@@ -123,12 +123,27 @@
    "sync": "changed"
   },
   {
-   "text": "Today, her name is on millions of cars around the world. Not bad, for a girl who never asked for it.",
+   "text": "Today, her name is on millions of cars around the world. Not bad, for a girl who never asked for it. And follow for more.",
    "shots": [
     {
      "prompt": "a long line of modern silver luxury cars driving through a city at night, light trails",
      "move": "left",
      "video": "the cars glide past, city lights reflect on their paint"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
     }
    ]
   }

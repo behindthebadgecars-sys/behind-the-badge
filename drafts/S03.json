@@ -196,7 +196,7 @@
    ]
   },
   {
-   "text": "So next time someone says propeller, send them this.",
+   "text": "So next time someone says propeller, send them this. And follow for more.",
    "shots": [
     {
      "prompt": "a modern blue sports sedan parked in front of a mountain lake in Bavaria at sunrise",
@@ -209,11 +209,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

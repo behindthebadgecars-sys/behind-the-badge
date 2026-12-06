@@ -173,7 +173,7 @@
    ]
   },
   {
-   "text": "And that pepper mill? Peugeot still makes them today. Send this to whoever does the cooking.",
+   "text": "And that pepper mill? Peugeot still makes them today. Send this to whoever does the cooking. And follow for more.",
    "shots": [
     {
      "prompt": "a wooden pepper mill on a modern kitchen counter next to a car key, morning light",
@@ -187,11 +187,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

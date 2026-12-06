@@ -221,7 +221,7 @@
    ]
   },
   {
-   "text": "Today, it's one of the biggest car makers in the world. All because of a loom. Send this to a Toyota driver.",
+   "text": "Today, it's one of the biggest car makers in the world. All because of a loom. Send this to a Toyota driver. And follow for more.",
    "shots": [
     {
      "prompt": "a modern Japanese city street at night full of cars, neon reflections on wet asphalt",
@@ -235,11 +235,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

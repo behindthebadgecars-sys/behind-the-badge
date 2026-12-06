@@ -174,7 +174,7 @@
    ]
   },
   {
-   "text": "So next time you see them in the night sky, you'll know. Send this to someone who loves stars. Or Subarus.",
+   "text": "So next time you see them in the night sky, you'll know. Send this to someone who loves stars. Or Subarus. And follow for more.",
    "shots": [
     {
      "prompt": "a blue car parked on a mountain at night under a bright star cluster, wide shot",
@@ -187,11 +187,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

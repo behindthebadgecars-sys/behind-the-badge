@@ -192,7 +192,7 @@
    ]
   },
   {
-   "text": "So every time you click it in, you have one engineer to thank. Send this to someone who forgets their seatbelt.",
+   "text": "So every time you click it in, you have one engineer to thank. Send this to someone who forgets their seatbelt. And follow for more.",
    "shots": [
     {
      "prompt": "close-up of a modern seatbelt buckle clicking into place, soft light",
@@ -205,11 +205,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

@@ -361,7 +361,7 @@
    ]
   },
   {
-   "text": "Its name? Lamborghini. All because of one tractor clutch. Send this to someone who still thinks tractors are boring.",
+   "text": "Its name? Lamborghini. All because of one tractor clutch. Send this to someone who still thinks tractors are boring. And follow for more.",
    "big": "LAMBORGHINI",
    "sync": "lamborghini",
    "shots": [
@@ -377,11 +377,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

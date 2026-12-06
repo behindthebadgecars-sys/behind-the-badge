@@ -226,7 +226,7 @@
    ]
   },
   {
-   "text": "Today, her name is on millions of cars. Send this to someone named after something cool.",
+   "text": "Today, her name is on millions of cars. Send this to someone named after something cool. And follow for more.",
    "shots": [
     {
      "prompt": "a long line of modern silver luxury cars driving through a city at night, light trails",
@@ -240,11 +240,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }

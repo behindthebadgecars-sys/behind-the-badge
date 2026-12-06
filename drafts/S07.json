@@ -190,7 +190,7 @@
    ]
   },
   {
-   "text": "The 911 is born. And more than sixty years later, it's still being built. Send this to a Porsche fan.",
+   "text": "The 911 is born. And more than sixty years later, it's still being built. Send this to a Porsche fan. And follow for more.",
    "shots": [
     {
      "prompt": "a modern silver sports coupe racing along a mountain road at sunset",
@@ -204,11 +204,24 @@
      "text": "SEND THIS TO A FRIEND",
      "at": "send",
      "x": 540,
-     "y": 1100,
+     "y": 1020,
      "color": [
       255,
       106,
       36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
      ],
      "size": 58
     }
