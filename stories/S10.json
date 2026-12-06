@@ -1,0 +1,214 @@
+{
+ "id": "S10",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "There's a car logo in the night sky. #behindthebadge #subaru #carstory #cartok #space",
+ "sources": [
+  "media.subaru.com origin of Subaru",
+  "jalopnik.com Subaru badge meaning",
+  "slashgear.com Subaru logo"
+ ],
+ "cast": {},
+ "scenes": [
+  {
+   "text": "Look up at the night sky tonight. You can see a car logo up there. For real.",
+   "shots": [
+    {
+     "prompt": "a small bright cluster of blue stars in a clear winter night sky above a snowy mountain, stunning",
+     "move": "push",
+     "video": "the stars twinkle, the camera slowly moves up to the sky"
+    }
+   ],
+   "big": "LOOK UP",
+   "sync": "look"
+  },
+  {
+   "text": "It's called the Pleiades. Seven sisters in Greek myths. In Japanese: Subaru.",
+   "shots": [
+    {
+     "prompt": "a person standing on a hill at night looking up at the starry sky, silhouette, a bright star cluster above",
+     "move": "push"
+    }
+   ],
+   "sync": "subaru.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PLEIADES",
+     "at": "pleiades",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "SUBARU",
+     "at": "subaru",
+     "x": 540,
+     "y": 840,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "Japan, 1953. After the war, five companies join together.",
+   "shots": [
+    {
+     "prompt": "a 1953 Japanese industrial town with factories and an aircraft hangar, morning light",
+     "move": "left"
+    }
+   ],
+   "place": "JAPAN",
+   "hud": 1953
+  },
+  {
+   "text": "And they form one big company. Fuji Heavy Industries.",
+   "shots": [
+    {
+     "prompt": "five men in suits shaking hands around a table in a 1953 Japanese boardroom, warm window light",
+     "move": "push",
+     "video": "the men shake hands and bow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FUJI HEAVY INDUSTRIES",
+     "at": "fuji",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 54
+    }
+   ]
+  },
+  {
+   "text": "So the badge gets one big star for the new company. And five small stars for the companies that formed it.",
+   "shots": [
+    {
+     "prompt": "six glowing silver stars slowly appearing in a dark blue night sky, one large and five small, magical",
+     "move": "push",
+     "video": "the six stars light up one by one"
+    }
+   ],
+   "sync": "five",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 1,
+     "at": "one",
+     "x": 300,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "label": "BIG STAR",
+     "dur": 0.4
+    },
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 5,
+     "at": "five",
+     "x": 780,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "label": "SMALL STARS",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "text": "And the name fits perfectly. Because in Japanese, Subaru also means: to unite.",
+   "shots": [
+    {
+     "prompt": "hands joining together in a circle under a starry night sky",
+     "move": "pull"
+    }
+   ],
+   "sync": "unite.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "TO UNITE",
+     "at": "unite",
+     "x": 540,
+     "y": 700,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "Six stars. Five companies. One brand.",
+   "shots": [
+    {
+     "prompt": "a modern blue rally car speeding along a gravel forest road, dust flying",
+     "move": "left",
+     "video": "the rally car slides through the corner, gravel and dust fly"
+    }
+   ]
+  },
+  {
+   "text": "So next time you see them in the night sky, you'll know. Send this to someone who loves stars. Or Subarus. And follow for more.",
+   "shots": [
+    {
+     "prompt": "a blue car parked on a mountain at night under a bright star cluster, wide shot",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}

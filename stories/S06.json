@@ -1,0 +1,214 @@
+{
+ "id": "S06",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "Check your kitchen. Seriously. #behindthebadge #peugeot #carstory #cartok #didyouknow",
+ "sources": [
+  "jalopnik.com Peugeot in your kitchen",
+  "tastingtable.com Peugeot pepper mill",
+  "us.peugeot-saveurs.com history"
+ ],
+ "cast": {},
+ "scenes": [
+  {
+   "text": "Go to your kitchen. There's a good chance a car company is in there right now. And you've never noticed.",
+   "shots": [
+    {
+     "prompt": "a cosy modern kitchen at night, a single wooden pepper mill standing on the counter under a spotlight",
+     "move": "push",
+     "video": "the camera slowly moves toward the pepper mill on the counter"
+    }
+   ],
+   "sync": "kitchen",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "IN YOUR KITCHEN",
+     "at": "kitchen",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "text": "France, 1840. The Peugeot family runs a steel works. And they start making coffee grinders.",
+   "shots": [
+    {
+     "prompt": "a 19th century French village steel workshop with glowing furnaces, workers hammering metal",
+     "move": "push",
+     "video": "sparks fly as the workers hammer glowing steel"
+    }
+   ],
+   "place": "FRANCE",
+   "hud": 1840,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "COFFEE GRINDERS",
+     "at": "coffee",
+     "x": 540,
+     "y": 660,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Their steel is tough. Their grinders last forever.",
+   "shots": [
+    {
+     "prompt": "an old wooden coffee grinder on a rustic farmhouse table, warm morning light",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "BUILT TO LAST",
+     "at": "forever",
+     "x": 540,
+     "y": 700,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "In 1874, they shrink the grinder down. Small enough to hold in one hand.",
+   "shots": [
+    {
+     "prompt": "close-up of hands in a workshop fitting tiny steel gears into a small wooden mill, warm light",
+     "move": "push"
+    }
+   ],
+   "hud": 1874
+  },
+  {
+   "text": "And the pepper mill is born.",
+   "shots": [
+    {
+     "prompt": "a classic wooden pepper mill grinding black pepper onto a plate, slow motion, dramatic light",
+     "move": "push",
+     "video": "pepper falls from the mill in slow motion"
+    }
+   ],
+   "sync": "pepper",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "PEPPER MILL",
+     "at": "pepper",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "The first Peugeot car only comes fifteen years later. A steam-powered three-wheeler.",
+   "shots": [
+    {
+     "prompt": "a strange 1889 steam-powered three-wheeled vehicle puffing steam on a cobblestone street, people staring",
+     "move": "left",
+     "video": "steam puffs from the vehicle as it rolls down the street"
+    }
+   ],
+   "sync": "steam",
+   "hud": 1889,
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 15,
+     "at": "fifteen",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "suffix": " YEARS",
+     "label": "LATER",
+     "dur": 0.8
+    },
+    {
+     "type": "tag",
+     "text": "STEAM POWERED",
+     "at": "steam",
+     "x": 540,
+     "y": 860,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Same family. Same name. From the kitchen to the road.",
+   "shots": [
+    {
+     "prompt": "a modern compact French hatchback driving through a sunny French village street",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "text": "And that pepper mill? Peugeot still makes them today. Send this to whoever does the cooking. And follow for more.",
+   "shots": [
+    {
+     "prompt": "a wooden pepper mill on a modern kitchen counter next to a car key, morning light",
+     "move": "push"
+    }
+   ],
+   "sync": "150",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}

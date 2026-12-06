@@ -1,0 +1,236 @@
+{
+ "id": "S03",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "It was never a propeller. Send this to the one who always says it is. #behindthebadge #bmw #carstory #cartok",
+ "sources": [
+  "bmwgroup.com BMW logo propeller myth",
+  "africacheck.org BMW logo",
+  "thedrive.com BMW logo"
+ ],
+ "cast": {},
+ "scenes": [
+  {
+   "text": "Quick: what does the BMW logo mean? If you said propeller... you're wrong. And so is almost everyone.",
+   "shots": [
+    {
+     "prompt": "a crowd of people pointing up at a giant round blue and white checkered emblem glowing on a dark building, dramatic",
+     "move": "push"
+    }
+   ],
+   "big": "YOU'RE WRONG",
+   "sync": "wrong",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PROPELLER?",
+     "at": "propeller",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The story goes: it's a spinning propeller. White blades. Blue sky. Makes sense, right?",
+   "shots": [
+    {
+     "prompt": "a vintage 1920s propeller airplane flying through a bright blue sky with white clouds, the spinning propeller catching the sun",
+     "move": "left",
+     "video": "the propeller spins, the plane flies through the clouds"
+    }
+   ],
+   "sync": "propeller",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "at": "sense",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "But rewind to 1917. Munich. A company that builds aircraft engines needs a new logo.",
+   "shots": [
+    {
+     "prompt": "a 1917 German aircraft engine workshop in Munich, engineers in waistcoats around a big engine, gas lamps",
+     "move": "push",
+     "video": "engineers lean over the engine, steam and dust in the lamp light"
+    }
+   ],
+   "year": "1917",
+   "place": "MUNICH",
+   "hud": 1917
+  },
+  {
+   "text": "It keeps the black ring of Rapp, the engine company it grew out of.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand painting a thick black circle on a white board in an old design studio, brushes and ink",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RAPP MOTORENWERKE",
+     "at": "rapp",
+     "x": 540,
+     "y": 660,
+     "color": [
+      90,
+      100,
+      70
+     ],
+     "size": 52
+    }
+   ]
+  },
+  {
+   "text": "And inside the ring? Not a propeller. The blue and white of its home state, Bavaria.",
+   "shots": [
+    {
+     "prompt": "a blue and white checkered flag waving over the Bavarian Alps on a sunny day",
+     "move": "right",
+     "video": "the flag waves in the wind over the mountains"
+    }
+   ],
+   "big": "BAVARIA",
+   "sync": "bavaria.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "BAVARIA",
+     "at": "bavaria",
+     "x": 540,
+     "y": 700,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "There's a twist. Using state symbols in company logos was not allowed. So the colors were flipped.",
+   "shots": [
+    {
+     "prompt": "two round checkered emblems side by side on an old drafting table, one blue and white, one with the colors reversed, spotlight",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NOT ALLOWED",
+     "at": "allowed",
+     "x": 540,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "FLIPPED",
+     "at": "flipped",
+     "x": 540,
+     "y": 820,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "Then 1929. An advert shows the logo on a spinning propeller. People love it.",
+   "shots": [
+    {
+     "prompt": "a vintage 1929 poster artwork of a propeller airplane, round checkered emblem glowing in the spinning propeller, warm paper texture",
+     "move": "push"
+    }
+   ],
+   "hud": 1929,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "1929 ADVERT",
+     "at": "advert",
+     "x": 540,
+     "y": 660,
+     "color": [
+      255,
+      106,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And the myth takes off. For decades, nobody really bothered to correct it.",
+   "shots": [
+    {
+     "prompt": "a vintage propeller plane taking off from a grass airfield at sunset",
+     "move": "left",
+     "video": "the plane lifts off the grass into the sunset sky"
+    }
+   ]
+  },
+  {
+   "text": "So next time someone says propeller, send them this. And follow for more.",
+   "shots": [
+    {
+     "prompt": "a modern blue sports sedan parked in front of a mountain lake in Bavaria at sunrise",
+     "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}

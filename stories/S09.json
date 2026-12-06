@@ -1,0 +1,232 @@
+{
+ "id": "S09",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "Respect to Volvo for this one. #behindthebadge #volvo #carstory #cartok #seatbelt",
+ "sources": [
+  "volvocars.com three-point safety belt turns 50",
+  "volvogroup.com three points that saved one million lives",
+  "wikipedia Nils Bohlin"
+ ],
+ "cast": {
+  "{N}": "Nils, a Swedish engineer in his late 30s with short blond hair, a long face and a white shirt with a thin dark tie"
+ },
+ "scenes": [
+  {
+   "text": "The thing you click every time you get in a car has saved more than a million lives. And the company that owned it gave it away. For free.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand clicking a car seatbelt buckle, dramatic slow motion, warm light",
+     "move": "push",
+     "video": "the buckle clicks shut in slow motion"
+    }
+   ],
+   "big": "FOR FREE",
+   "sync": "free"
+  },
+  {
+   "text": "Sweden, 1959. Car crashes are brutal. Belts exist, but they are bad. And hardly anyone wears them.",
+   "shots": [
+    {
+     "prompt": "a 1950s car on a snowy Swedish road at dusk, headlights glowing, lonely",
+     "move": "left"
+    }
+   ],
+   "place": "SWEDEN",
+   "hud": 1959
+  },
+  {
+   "text": "Then Volvo hires an engineer who used to design ejection seats for fighter jets. Nils Bohlin.",
+   "shots": [
+    {
+     "prompt": "{N} standing next to a 1950s fighter jet ejection seat in a hangar",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NILS BOHLIN",
+     "at": "nils",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "EX FIGHTER JET ENGINEER",
+     "at": "fighter",
+     "x": 540,
+     "y": 800,
+     "color": [
+      90,
+      100,
+      70
+     ],
+     "size": 50
+    }
+   ]
+  },
+  {
+   "text": "His idea is simple. One strap across the chest. One across the lap. Three points.",
+   "shots": [
+    {
+     "prompt": "{N} drawing a seatbelt diagram with three points on a big drafting board, late at night",
+     "move": "push"
+    }
+   ],
+   "sync": "three",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 3,
+     "at": "three",
+     "x": 540,
+     "y": 660,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "suffix": " POINTS",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "text": "One hand. Click. Done.",
+   "shots": [
+    {
+     "prompt": "{N} sitting in a 1959 car demonstrating a seatbelt, pulling it across and clicking it in",
+     "move": "push",
+     "video": "the man pulls the belt across his chest and clicks it in"
+    }
+   ],
+   "sync": "click.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "CLICK",
+     "at": "click",
+     "x": 540,
+     "y": 700,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "Volvo patents it. And then does something almost no company would do. It lets every car maker use it. For free.",
+   "shots": [
+    {
+     "prompt": "a Swedish car factory in 1959 with dozens of cars, workers fitting seatbelts",
+     "move": "right",
+     "video": "workers fit belts into the cars on the line"
+    }
+   ],
+   "sync": "free.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PATENT",
+     "at": "patents",
+     "x": 540,
+     "y": 620,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "FREE FOR ALL",
+     "at": "free",
+     "x": 540,
+     "y": 820,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "Volvo estimates it has saved more than a million lives.",
+   "shots": [
+    {
+     "prompt": "a modern family car driving safely along a snowy forest road at dusk, headlights on",
+     "move": "left",
+     "video": "the car drives calmly through the falling snow"
+    }
+   ],
+   "sync": "million",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 1000000,
+     "at": "saved",
+     "x": 540,
+     "y": 680,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "suffix": "+",
+     "label": "LIVES SAVED (VOLVO ESTIMATE)",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "text": "So every time you click it in, you have one engineer to thank. Send this to someone who forgets their seatbelt. And follow for more.",
+   "shots": [
+    {
+     "prompt": "close-up of a modern seatbelt buckle clicking into place, soft light",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}

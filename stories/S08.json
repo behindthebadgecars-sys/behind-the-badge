@@ -1,0 +1,252 @@
+{
+ "id": "S08",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "The first road trip in history was a secret. #behindthebadge #berthabenz #carstory #cartok #carhistory",
+ "sources": [
+  "britannica.com Bertha Benz",
+  "dpma.de Bertha Benz",
+  "wikipedia Bertha Benz Memorial Route",
+  "mercedes-benz-publicarchive.com Bertha Benz 1888"
+ ],
+ "cast": {
+  "{B}": "Bertha, a determined German woman in her late 30s with dark hair in a bun and a long dark green 1880s travel dress",
+  "{E1}": "Eugen, a 15-year-old boy with short brown hair, a cap and a brown jacket",
+  "{R}": "Richard, a 14-year-old boy with blond hair and a grey jacket"
+ },
+ "scenes": [
+  {
+   "text": "Imagine taking your husband's invention without telling him. And driving it more than a hundred kilometers. With your kids. In 1888.",
+   "shots": [
+    {
+     "prompt": "{B} at dawn quietly pushing an early three-wheeled motor car out of a barn with {E1} and {R}",
+     "move": "push",
+     "video": "the three push the car out of the barn in the morning mist"
+    }
+   ],
+   "big": "WITHOUT TELLING HIM",
+   "sync": "without"
+  },
+  {
+   "text": "Germany, August 1888. Her husband Carl has built a motor car. But hardly anyone wants to buy it.",
+   "shots": [
+    {
+     "prompt": "a lonely early three-wheeled motor car in an empty workshop, dusty window light, 1888",
+     "move": "push"
+    }
+   ],
+   "place": "GERMANY",
+   "hud": 1888
+  },
+  {
+   "text": "So early one morning, Bertha Benz takes the car. Without telling him.",
+   "shots": [
+    {
+     "prompt": "a husband asleep in bed at dawn, a note on the kitchen table in the foreground, soft light",
+     "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "SECRET",
+     "at": "without",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "She takes her two sons. Destination: her mother's house. More than a hundred kilometers away.",
+   "shots": [
+    {
+     "prompt": "{B} driving an early three-wheeled motor car on a dirt road with {E1} and {R}, rolling hills",
+     "move": "left",
+     "video": "the little car rattles along the dirt road, dust rising"
+    }
+   ],
+   "sync": "hundred",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 106,
+     "at": "hundred",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "suffix": " KM",
+     "label": "MANNHEIM TO PFORZHEIM",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "text": "Then the fuel runs out. No gas stations. They don't exist yet.",
+   "shots": [
+    {
+     "prompt": "the early three-wheeled motor car stopped on an empty country road, the woman checking the engine, worried",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FUEL: EMPTY",
+     "at": "fuel",
+     "x": 540,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "NO GAS STATIONS",
+     "at": "exist",
+     "x": 540,
+     "y": 840,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "So she walks into a pharmacy in Wiesloch and buys a cleaning fluid. It burns.",
+   "shots": [
+    {
+     "prompt": "{B} in a 19th century pharmacy buying bottles of fluid from a pharmacist, glass bottles on wooden shelves",
+     "move": "push"
+    }
+   ],
+   "sync": "pharmacy",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PHARMACY",
+     "at": "pharmacy",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      140,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That pharmacy is now known as the world's first gas station.",
+   "shots": [
+    {
+     "prompt": "a charming old pharmacy building on a German small town square, golden afternoon",
+     "move": "pull"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "1ST GAS STATION",
+     "at": "first",
+     "x": 540,
+     "y": 700,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7
+    }
+   ]
+  },
+  {
+   "text": "As the story goes, she fixed a blocked fuel line with her hat pin. And kept driving.",
+   "shots": [
+    {
+     "prompt": "close-up of a woman's hand using a long hat pin on a small engine part, dramatic light",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "After dark, they arrive. She sends Carl a telegram. They made it.",
+   "shots": [
+    {
+     "prompt": "the early motor car arriving in a small town at night, lantern light, people coming out of their houses",
+     "move": "push",
+     "video": "villagers walk toward the little car carrying lanterns"
+    }
+   ],
+   "sync": "telegram.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "106 KM DONE",
+     "at": "telegram",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      140,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And the car was no longer a toy. It was the future. Send this to the best driver you know. And follow for more.",
+   "shots": [
+    {
+     "prompt": "a modern highway at sunset full of cars, wide aerial view",
+     "move": "left",
+     "video": "traffic flows along the highway into the sunset"
+    }
+   ],
+   "sync": "future.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "S07",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "caption": "The 911 was almost the 901. #behindthebadge #porsche #porsche911 #carstory #cartok",
+ "sources": [
+  "newsroom.porsche.com 901 911",
+  "porsche.com classic 901",
+  "wikipedia Porsche 901"
+ ],
+ "cast": {
+  "{B}": "Ferry, a German car boss in his 50s with slicked-back grey hair, round glasses and a grey suit"
+ },
+ "scenes": [
+  {
+   "text": "You know the Porsche 911. But it was almost called something else. And one letter from another car company changed it.",
+   "shots": [
+    {
+     "prompt": "a low silver 1960s sports coupe with round headlights under a single spotlight in a dark room, mysterious",
+     "move": "push",
+     "video": "the camera glides slowly around the silver coupe"
+    }
+   ],
+   "big": "ONE LETTER",
+   "sync": "letter"
+  },
+  {
+   "text": "Frankfurt, 1963. Porsche shows off its brand-new sports car. And the crowd goes crazy.",
+   "shots": [
+    {
+     "prompt": "a crowded 1963 motor show hall with people gathering around a silver sports coupe on a turntable, camera flashes",
+     "move": "push",
+     "video": "camera flashes pop, the car turns slowly on the turntable"
+    }
+   ],
+   "year": "1963",
+   "place": "FRANKFURT",
+   "hud": 1963
+  },
+  {
+   "text": "Its name? The 901.",
+   "shots": [
+    {
+     "prompt": "close-up of shiny chrome numbers on the back of a silver 1960s sports car, dramatic light",
+     "move": "push"
+    }
+   ],
+   "sync": "901.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "901",
+     "at": "901",
+     "x": 540,
+     "y": 700,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "rot": -7,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "text": "In 1964, production starts. The first 901s roll out of the factory.",
+   "shots": [
+    {
+     "prompt": "a row of silver and red 1960s sports coupes on a factory floor, workers in white coats",
+     "move": "right",
+     "video": "workers push a car down the line"
+    }
+   ],
+   "hud": 1964,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PRODUCTION STARTS",
+     "at": "production",
+     "x": 540,
+     "y": 640,
+     "color": [
+      255,
+      106,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then a letter arrives. From France. From Peugeot.",
+   "shots": [
+    {
+     "prompt": "{B} opening a letter at his desk, frowning, 1964 office, dramatic window light",
+     "move": "push"
+    }
+   ],
+   "sync": "letter.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FROM: PEUGEOT",
+     "at": "peugeot",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Peugeot says: car names with three numbers and a zero in the middle? In France, those are ours.",
+   "shots": [
+    {
+     "prompt": "a row of 1960s French sedans parked in a French street, a zero glowing in the middle of a big chrome number sign above them",
+     "move": "left"
+    }
+   ],
+   "sync": "zero",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "X0X = PEUGEOT",
+     "at": "zero",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "201  301  401  901?",
+     "at": "ours",
+     "x": 540,
+     "y": 820,
+     "color": [
+      90,
+      100,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So Porsche makes the simplest fix in history. The zero becomes a one.",
+   "shots": [
+    {
+     "prompt": "close-up of a hand replacing a metal number on a silver car's rear, workshop light",
+     "move": "push",
+     "video": "the hand slides the new number into place"
+    }
+   ],
+   "sync": "one.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "901",
+     "at": "simplest",
+     "x": 540,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "rot": -7,
+     "size": 110
+    },
+    {
+     "type": "stamp",
+     "text": "911",
+     "at": "one",
+     "x": 540,
+     "y": 860,
+     "color": [
+      40,
+      140,
+      60
+     ],
+     "rot": -7,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "text": "The 911 is born. And more than sixty years later, it's still being built. Send this to a Porsche fan. And follow for more.",
+   "shots": [
+    {
+     "prompt": "a modern silver sports coupe racing along a mountain road at sunset",
+     "move": "left",
+     "video": "the car speeds through the curve, the camera follows"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}
