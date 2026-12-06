@@ -1,0 +1,236 @@
+{
+ "id": "S11",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D explainer animation in the style of a premium educational short, soft studio lighting, simple readable shapes, warm muted palette with deep reds and golden yellow accents, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Why is there a horse on every Ferrari? It's not about horses. #behindthebadge #ferrari #carfacts #cartok #didyouknow",
+ "sources": [
+  "ferrari.com magazine: Prancing Horse first appearance (Enzo's account, Savio 17 June 1923)",
+  "en.wikipedia.org/wiki/Prancing_Horse (Baracca 1917, yellow = Modena, Scuderia 1932)",
+  "motor1.com why Ferrari logo has a horse (Museo Francesco Baracca)",
+  "goodwood.com GRR Ferrari's Prancing Horse history",
+  "slashgear.com story behind Ferrari's prancing horse (34 victories)"
+ ],
+ "cast": {
+  "{B}": "a heroic young Italian World War One fighter pilot with a thin dark moustache, leather flying cap, goggles on his forehead and a brown leather flight jacket",
+  "{E}": "a young Italian racing driver in his twenties with slicked-back dark hair, a strong nose, white racing overalls and leather gloves",
+  "{P}": "an elegant elderly Italian countess with grey hair in a bun, a black dress with pearls and a kind, proud face"
+ },
+ "scenes": [
+  {
+   "text": "Why is there a horse on every Ferrari? It has nothing to do with horses.",
+   "say": "[curious] Why is there a horse on every Ferrari? [mischievously] It has nothing to do with horses.",
+   "hook": "Why is there a horse on every Ferrari?",
+   "shots": [
+    {
+     "prompt": "a glossy unbranded red Italian sports car seen from the front in a dark studio, a single spotlight on its plain hood",
+     "move": "push",
+     "video": "slow dramatic push-in toward the hood of the red car, light glides over the paint"
+    }
+   ]
+  },
+  {
+   "text": "It starts in the sky. World War One. Italy's best fighter pilot, Francesco Baracca, paints a black prancing horse on his plane.",
+   "say": "[dramatic] It starts in the sky. World War One. Italy's best fighter pilot, Francesco Baracca... paints a black prancing horse on his plane.",
+   "hud": 1917,
+   "shots": [
+    {
+     "prompt": "a World War One biplane flying above the clouds at sunrise, wide shot",
+     "move": "left",
+     "video": "the biplane banks through golden clouds, camera follows"
+    },
+    {
+     "prompt": "{B} standing next to his biplane, a black prancing horse painted on the side of the fuselage, close-up on the painted horse",
+     "move": "push",
+     "video": "camera moves from the pilot to the painted black horse on the plane"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FRANCESCO BARACCA",
+     "at": "baracca",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "BLACK PRANCING HORSE",
+     "at": "horse",
+     "x": 540,
+     "y": 820,
+     "color": [
+      30,
+      30,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He shoots down thirty-four enemy planes. In 1918, he dies in battle. A national hero.",
+   "say": "He shoots down thirty-four enemy planes. [softly] In 1918, he dies in battle. A national hero.",
+   "hud": 1918,
+   "shots": [
+    {
+     "prompt": "two World War One biplanes in a dogfight among clouds, one trailing smoke",
+     "move": "right",
+     "video": "the biplanes twist through the clouds, smoke trails behind one"
+    },
+    {
+     "prompt": "a lone biplane silhouette against a red sunset sky, sad and heroic mood",
+     "move": "pull",
+     "video": "the plane slowly disappears into the sunset"
+    }
+   ],
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 34,
+     "at": "thirty-four",
+     "x": 540,
+     "y": 660,
+     "label": "VICTORIES",
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "text": "1923. A young driver wins a race near Ravenna. His name? Enzo Ferrari.",
+   "say": "[excited] 1923. A young driver wins a race near Ravenna. His name? [dramatic pause] Enzo Ferrari.",
+   "hud": 1923,
+   "shots": [
+    {
+     "prompt": "{E} crossing the finish line in a 1920s open racing car on a dusty Italian country road, crowd cheering",
+     "move": "left",
+     "video": "the racing car speeds past the cheering crowd, dust flying"
+    },
+    {
+     "prompt": "{E} holding up a trophy, smiling, crowd behind him",
+     "move": "push",
+     "video": "the driver lifts the trophy, confetti falls"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ENZO FERRARI",
+     "at": "ferrari",
+     "x": 540,
+     "y": 660,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "text": "After the race, Baracca's mother walks up to him. Put my son's horse on your cars, she says. It will bring you luck.",
+   "say": "After the race, Baracca's mother walks up to him. [whispers] Put my son's horse on your cars, she says. It will bring you luck.",
+   "quote": "It will bring you luck.",
+   "sync": "luck",
+   "shots": [
+    {
+     "prompt": "{P} speaking warmly to {E} at a 1920s racetrack, holding a small framed photo of a pilot",
+     "move": "push",
+     "video": "the countess hands the framed photo to the driver, he looks at it"
+    }
+   ]
+  },
+  {
+   "text": "Enzo keeps the horse black. And adds yellow. The color of his hometown, Modena.",
+   "shots": [
+    {
+     "prompt": "a black prancing horse silhouette painted on a canvas next to a can of bright canary yellow paint, artist's studio, warm light",
+     "move": "push",
+     "video": "a brush sweeps canary yellow paint across the canvas behind the black horse"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "BLACK = BARACCA",
+     "at": "black",
+     "x": 540,
+     "y": 640,
+     "color": [
+      30,
+      30,
+      30
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "YELLOW = MODENA",
+     "at": "yellow",
+     "x": 540,
+     "y": 800,
+     "color": [
+      230,
+      170,
+      20
+     ],
+     "fg": [
+      20,
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So every Ferrari carries a fighter pilot's lucky charm. Send this to a Ferrari fan. And follow for more.",
+   "say": "[warmly] So every Ferrari carries a fighter pilot's lucky charm. [excited] Send this to a Ferrari fan. And follow for more.",
+   "shots": [
+    {
+     "prompt": "a modern unbranded red sports car racing on an Italian mountain road at golden hour, a vintage biplane flying overhead in the sky",
+     "move": "left",
+     "video": "the red car speeds along the road while the biplane flies above it"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  }
+ ]
+}

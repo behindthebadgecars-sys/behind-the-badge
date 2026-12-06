@@ -108,7 +108,7 @@ def ensure_images(story, cache_dir):
             for tag, desc in cast.items(): pr_ = pr_.replace(tag, desc)
             use_char = ch and "industrialist" in pr_
             setting = story.get("setting", "")
-            full = f"{pr_}{', ' + setting if setting else ''}. {ch + '. ' if use_char else ''}{STYLE}"
+            full = f"{pr_}{', ' + setting if setting else ''}. {ch + '. ' if use_char else ''}{story.get('style', STYLE)}"
             key = hashlib.sha1(f"{full}|{k}|{j}".encode()).hexdigest()[:10]
             p = os.path.join(cache_dir, f"{story['id']}_{k:02d}_{j}_{key}.jpg")
             if not os.path.exists(p):
