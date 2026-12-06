@@ -42,6 +42,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: |
+          python pipeline/voices.py || true
           python pipeline/render_all.py
       - name: Publish videos to dist branch (used by the upload task)
         run: |
