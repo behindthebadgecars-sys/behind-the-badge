@@ -2,7 +2,7 @@
  "id": "S02",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "caption": "Imagine a car brand getting YOUR name at 10. #behindthebadge #mercedes #carstory #cartok #carhistory",
+ "caption": "Mercedes is named after a 10-year-old girl. #behindthebadge #mercedes #carstory #cartok #carhistory",
  "sources": [
   "mercedes-benz-publicarchive.com Jellinek",
   "group.mercedes-benz.com 120 years brand name",
@@ -14,23 +14,22 @@
  },
  "scenes": [
   {
-   "text": "Imagine you're ten years old. And one of the most famous car brands on Earth gets your name. This really happened.",
+   "text": "Mercedes is named after a ten-year-old girl.",
+   "hook": "Mercedes is named after a 10-year-old girl",
    "shots": [
     {
-     "prompt": "{M} looking up in wonder at a huge gleaming silver 1900s racing car towering over her, dramatic low angle, no logos, no emblems, plain grille",
+     "prompt": "{M} looking up in wonder at a huge gleaming silver 1900s racing car with a plain grille towering over her, dramatic low angle, no logos, no emblems, plain grille",
      "move": "push",
      "video": "the girl steps closer, sunlight glints off the chrome"
     }
    ],
-   "big": "YOUR NAME",
-   "sync": "name",
    "fx": [
     {
      "type": "tag",
      "text": "AGE 10",
      "at": "ten",
      "x": 300,
-     "y": 640,
+     "y": 900,
      "color": [
       40,
       90,
@@ -40,37 +39,27 @@
    ]
   },
   {
-   "text": "Nice, France. The year 1900. The rich go there to show off. And one man shows off with cars.",
-   "shots": [
-    {
-     "prompt": "the sunny seaside promenade of Nice in 1900 with palm trees, horse carriages and elegant people, wide shot",
-     "move": "left"
-    },
-    {
-     "prompt": "{J} leaning proudly on an early 1900s open racing car on the seaside promenade, crowd admiring",
-     "move": "push"
-    }
-   ],
-   "year": "1900",
+   "text": "Nice, 1900. Her father, Emil Jellinek, races Daimler cars under a secret name. Hers.",
+   "hud": 1900,
    "place": "NICE, FRANCE",
-   "hud": 1900
-  },
-  {
-   "text": "His name is Emil Jellinek. He races German Daimler cars. But never under his own name.",
    "shots": [
     {
      "prompt": "{J} in goggles racing an early 1900s open racing car along a dusty coastal road, dust cloud behind",
      "move": "left",
      "video": "the racing car roars past, dust swirls behind it"
+    },
+    {
+     "prompt": "close-up of a fountain pen writing on an old paper race entry list, a single name being written, warm lamp light",
+     "move": "push"
     }
    ],
    "fx": [
     {
      "type": "tag",
      "text": "SECRET NAME",
-     "at": "never",
+     "at": "secret",
      "x": 540,
-     "y": 640,
+     "y": 660,
      "color": [
       200,
       24,
@@ -80,72 +69,18 @@
    ]
   },
   {
-   "text": "On the entry list, he writes a secret name. His daughter's name. Mercedes.",
+   "text": "He sells so many Daimlers, the factory starts listening. So he orders a whole series of new cars. On one condition.",
    "shots": [
-    {
-     "prompt": "close-up of a fountain pen writing on an old paper race entry list, a single name being written, warm lamp light",
-     "move": "push"
-    },
-    {
-     "prompt": "{M} smiling and waving from a balcony in Nice, 1900",
-     "move": "pull"
-    }
-   ],
-   "big": "MERCEDES",
-   "sync": "mercedes.",
-   "fx": [
-    {
-     "type": "stamp",
-     "text": "MERCEDES",
-     "at": "mercedes",
-     "x": 540,
-     "y": 700,
-     "color": [
-      200,
-      24,
-      30
-     ],
-     "rot": -7
-    }
-   ]
-  },
-  {
-   "text": "He keeps winning. And he sells so many Daimlers to his rich friends, that the factory starts listening to him.",
-   "shots": [
-    {
-     "prompt": "{J} shaking hands with wealthy gentlemen in top hats next to a row of early 1900s cars",
-     "move": "right"
-    },
     {
      "prompt": "a busy early 1900s German car factory, workers building cars, sunlight through tall windows",
      "move": "push",
      "video": "workers push a car chassis through the bright factory"
-    }
-   ],
-   "fx": [
-    {
-     "type": "tag",
-     "text": "DAIMLER FACTORY",
-     "at": "factory",
-     "x": 540,
-     "y": 700,
-     "color": [
-      90,
-      100,
-      70
-     ]
-    }
-   ]
-  },
-  {
-   "text": "So in April 1900, he makes a deal. He orders a whole series of new cars. On one condition.",
-   "shots": [
+    },
     {
      "prompt": "{J} signing a contract at a large desk across from serious German engineers in dark suits, 1900 office, dramatic window light",
      "move": "push"
     }
    ],
-   "hud": 1900,
    "fx": [
     {
      "type": "tag",
@@ -162,58 +97,32 @@
    ]
   },
   {
-   "text": "The new cars will carry her name.",
+   "text": "They carry her name.",
+   "big": "MERCEDES",
+   "sync": "name",
+   "hud": 1901,
    "shots": [
     {
      "prompt": "a sleek white 1901 racing car with a long low body standing in a factory doorway in bright light, workers admiring it, no logos, no emblems",
      "move": "push",
      "video": "workers gather around the new car as light pours in"
     }
-   ],
-   "big": "HER NAME",
-   "sync": "her",
-   "hud": 1901
-  },
-  {
-   "text": "And Mercedes? She was only ten years old.",
-   "shots": [
-    {
-     "prompt": "{M} sitting on a garden wall in Nice swinging her legs, looking curious, golden hour",
-     "move": "push"
-    }
-   ],
-   "sync": "ten",
-   "fx": [
-    {
-     "type": "stamp",
-     "text": "10 YEARS OLD",
-     "at": "ten",
-     "x": 540,
-     "y": 720,
-     "color": [
-      40,
-      90,
-      200
-     ],
-     "rot": -7
-    }
    ]
   },
   {
-   "text": "Her father loved the name so much, he even changed his own. Emil Jellinek-Mercedes.",
+   "text": "He loved it so much, he even changed his own name. Emil Jellinek-Mercedes.",
+   "hud": 1903,
    "shots": [
     {
      "prompt": "{J} proudly looking at a framed family name certificate on the wall of his study, warm light",
      "move": "push"
     }
    ],
-   "sync": "changed",
-   "hud": 1903,
    "fx": [
     {
      "type": "tag",
-     "text": "EMIL JELLINEK-MERCEDES",
-     "at": "jellinek",
+     "text": "JELLINEK-MERCEDES",
+     "at": "jellinek-mercedes",
      "x": 540,
      "y": 700,
      "color": [
@@ -221,12 +130,12 @@
       24,
       30
      ],
-     "size": 52
+     "size": 56
     }
    ]
   },
   {
-   "text": "Today, her name is on millions of cars. Send this to someone named after something cool. And follow for more.",
+   "text": "Send this to someone named after something cool. And follow for more.",
    "shots": [
     {
      "prompt": "a long line of modern silver luxury cars driving through a city at night, light trails",
