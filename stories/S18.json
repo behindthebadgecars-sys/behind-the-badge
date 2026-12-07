@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "The Mitsubishi logo is two family crests in one. #behindthebadge #mitsubishi #carfacts #cartok #japan",
+ "caption": "Which car logo should we explain next? The Mitsubishi logo is two family crests in one. #behindthebadge #mitsubishi #carfacts #cartok #japan",
  "sources": [
   "mitsubishielectric.com - More about the logo (mitsu = three, hishi = water chestnut/rhombus; Tosa clan three-leaf crest; Iwasaki family three stacked rhombuses; Yataro Iwasaki)",
   "en.wikipedia.org/wiki/Mitsubishi (founded 1870 by Iwasaki Yataro as shipping firm Tsukumo Shokai; three oak leaves of the Yamauchi/Tosa crest)"
@@ -42,6 +42,19 @@
       24,
       30
      ]
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A CAR LOVER",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [
@@ -54,7 +67,7 @@
   },
   {
    "text": "His old employer, the Tosa clan, has a crest of three leaves. His own family crest? Three stacked diamonds.",
-   "say": "His old employer, the Tosa clan, has a crest of three leaves. [dramatic pause] His own family crest? Three stacked diamonds.",
+   "say": "His old employer, the Tosa clan, has a crest of three leaves. His own family crest? Three stacked diamonds.",
    "fx": [
     {
      "type": "tag",

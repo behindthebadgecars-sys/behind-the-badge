@@ -58,7 +58,7 @@ Top 3 voor nu: **1** (verjaardag deze week), **2** (Oudjaar) en **3** (Dakar-sta
 - **Hedgen:** nee. Noem het verkoopcijfer met "more than 57 million" (stand maart 2026).
 - **Let op:** S05 ging ook over Toyota; dit is een ander onderwerp, maar zet er wat ruimte tussen.
 
-### 7. De vrouw achter het Rolls-Royce-beeldje 💡
+### 7. De vrouw achter het Rolls-Royce-beeldje ✅ S13 (liefst plaatsen rond 30 dec)
 - **Hook:** "That Rolls-Royce statue has a secret love story."
 - **Waarom nu:** Eleanor Thornton kwam om op 30 december 1915, toen het SS Persia tot zinken werd gebracht (111 jaar). Plaatsen rond 30 december.
 - **Kernfeiten:** beeldhouwer Charles Sykes maakte "The Whisper", een beeldje van een vrouw met een vinger op haar lippen. Model was Eleanor Thornton, de secretaresse van John Montagu, met wie ze een geheime relatie had. Montagu zette het beeldje op elke Rolls-Royce die hij had. Daarna ontwierp Sykes de Spirit of Ecstasy. Thornton verdronk toen het SS Persia in de Middellandse Zee zonk; Montagu overleefde het.
@@ -74,7 +74,7 @@ Top 3 voor nu: **1** (verjaardag deze week), **2** (Oudjaar) en **3** (Dakar-sta
 - **Hedgen:** licht. Over de reis naar Polen bestaan meerdere versies; zeg "on a trip to family in Poland".
 - **Beeld:** close-up van een visgraattandwiel, molen, staalfabriek. Geen logo.
 
-### 9. Er zit een slang die een mens eet op elke Alfa 💡
+### 9. Er zit een slang die een mens eet op elke Alfa ✅ S12
 - **Hook:** "There's a snake eating a human on this car."
 - **Waarom nu:** sterk "wacht, wat?"-effect, past bij de trend van shock-hooks; evergreen.
 - **Kernfeiten:** Alfa Romeo is in 1910 in Milaan opgericht. Het embleem combineert het kruis van Milaan met de "biscione", het wapen van de Visconti's, die vanaf 1277 over Milaan heersten: een slang met een mens in zijn bek. Over de betekenis bestaan meerdere uitleggen. Alfa zelf zegt dat het mens niet wordt opgegeten maar eruit komt, als symbool voor vernieuwing.

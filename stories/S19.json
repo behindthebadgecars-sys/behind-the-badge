@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "Saab built fighter planes before it built cars. #behindthebadge #saab #carfacts #cartok #aviation",
+ "caption": "Would you drive a car built by plane engineers? Saab built fighter planes before it built cars. #behindthebadge #saab #carfacts #cartok #aviation",
  "sources": [
   "encyclopedia.com - Saab Automobile AB (Svenska Aeroplan Aktiebolaget founded April 1937 for military aircraft; car project as WWII ended; Gunnar Ljungstrom aircraft engineer; 92 production 1949)",
   "en.wikipedia.org/wiki/Saab_92 (production from 12 Dec 1949, Sixten Sason design, drag coefficient 0.30, green paint from surplus according to some sources)"
@@ -43,6 +43,19 @@
       200
      ],
      "size": 54
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A SAAB FAN",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [

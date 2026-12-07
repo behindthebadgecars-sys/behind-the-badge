@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "Datsun was renamed because 'son' sounded like 'loss'. #behindthebadge #datsun #nissan #carfacts #cartok",
+ "caption": "Datson or Datsun: which name would you have kept? Datsun was renamed because 'son' sounded like 'loss'. #behindthebadge #datsun #nissan #carfacts #cartok",
  "sources": [
   "nissan-global.com - Heritage short story (DAT 1914 from initials of Den, Aoyama, Takeuchi; DATSON son of DAT 1931; renamed SUN because son means loss)",
   "en.wikipedia.org/wiki/Datsun (Kenjiro Den, Rokuro Aoyama, Meitaro Takeuchi; Datson; son also means loss; sun of the national flag)"
@@ -67,6 +67,19 @@
       30
      ],
      "size": 90
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A CAR LOVER",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [
@@ -79,7 +92,7 @@
   },
   {
    "text": "In 1931 a smaller car arrives. The son of DAT. So, Datson.",
-   "say": "[playfully] In 1931 a smaller car arrives. The son of DAT. So... Datson.",
+   "say": "[playfully] In 1931 a smaller car arrives. The son of DAT. So, Datson.",
    "hud": 1931,
    "big": "DATSON",
    "sync": "datson.",

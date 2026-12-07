@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "Nobody knows where the Chevy bowtie really comes from. #behindthebadge #chevrolet #chevy #carfacts #cartok",
+ "caption": "Wallpaper, napkin or newspaper: which story do you believe? Nobody knows where the Chevy bowtie really comes from. #behindthebadge #chevrolet #chevy #carfacts #cartok",
  "sources": [
   "autoblog.com - How Chevrolet decided on its iconic bowtie logo (wallpaper 1908, daughter Margery's napkin, widow Catherine's 1912 newspaper, first ad Washington Post 2 Oct 1913)",
   "yahoo.com/autos - After 100 years, no one knows how Chevy came up with the bowtie logo (same three stories, Coalettes ad)",
@@ -44,6 +44,19 @@
       90,
       200
      ]
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A CHEVY FAN",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [
@@ -82,7 +95,7 @@
   },
   {
    "text": "His daughter says no, he drew it on a napkin at dinner. His wife says he saw it in a newspaper.",
-   "say": "[skeptical] His daughter says no, he drew it on a napkin at dinner. His wife says he saw it... in a newspaper.",
+   "say": "[skeptical] His daughter says no, he drew it on a napkin at dinner. His wife says he saw it in a newspaper.",
    "fx": [
     {
      "type": "tag",

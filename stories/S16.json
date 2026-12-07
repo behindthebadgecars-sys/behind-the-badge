@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "Aston Martin is named after a hill. Really. #behindthebadge #astonmartin #carfacts #cartok #didyouknow",
+ "caption": "Which car brand name surprised you most? Aston Martin is named after a hill. Really. #behindthebadge #astonmartin #carfacts #cartok #didyouknow",
  "sources": [
   "amht.org.uk (Aston Martin Heritage Trust) - What's in a name (Bamford & Martin 1913, Aston Clinton hill climb, Kate Martin and alphabetical lists)",
   "en.wikipedia.org/wiki/Aston_Clinton_Hillclimb (Aston Hill, Buckinghamshire; Martin's success 16 May 1914; Aston-Martin registered March 1915)",
@@ -44,6 +44,19 @@
       140,
       70
      ]
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A CAR LOVER",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [
@@ -82,7 +95,7 @@
   },
   {
    "text": "So the car gets its name. Aston, for the hill. Martin, for himself.",
-   "say": "So the car gets its name. [dramatic pause] Aston, for the hill. Martin, for himself.",
+   "say": "So the car gets its name. Aston, for the hill. Martin, for himself.",
    "hud": 1915,
    "big": "ASTON + MARTIN",
    "sync": "aston,",

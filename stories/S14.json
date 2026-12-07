@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "The Ford Model T wasn't always black. #behindthebadge #ford #modelt #carfacts #cartok",
+ "caption": "Which Model T color would you have picked? The Ford Model T wasn't always black. #behindthebadge #ford #modelt #carfacts #cartok",
  "sources": [
   "at.ford.com - TBT: black-era Model T gives way to variety of colors (colors 1908-1914, black only until 1925, fast-drying theory not supported by archive)",
   "slashgear.com - Why the Ford Model T was only offered in black (red, green, blue, gray before 1914; My Life and Work 1922 quote)",
@@ -29,7 +29,7 @@
   },
   {
    "text": "From 1908 you could get one in red, green, blue or grey. Different colors for different body styles.",
-   "say": "From 1908 you could get one in red, green, blue... or grey. Different colors for different body styles.",
+   "say": "From 1908 you could get one in red, green, blue or grey. Different colors for different body styles.",
    "hud": 1908,
    "fx": [
     {
@@ -79,6 +79,19 @@
       110,
       120
      ]
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FORD FAN",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [

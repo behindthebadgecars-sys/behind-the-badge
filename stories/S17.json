@@ -5,7 +5,7 @@
  "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
  "setting": "",
  "pronounce": {},
- "caption": "Mazda is named after a god. And the founder. #behindthebadge #mazda #carfacts #cartok #didyouknow",
+ "caption": "Did you know Mazda was named after a god? Mazda is named after a god. And the founder. #behindthebadge #mazda #carfacts #cartok #didyouknow",
  "sources": [
   "mazda.com - A story behind the name of Mazda (Ahura Mazda, god of harmony, intelligence and wisdom; Toyo Cork Kogyo 1920; Mazda-Go 1931; Matsuda)",
   "jalopnik.com - Why Mazda is literally a god-tier name (Toyo Cork Kogyo, Jujiro Matsuda, 1931 Mazda-Go, trademark 1934)"
@@ -42,6 +42,19 @@
       170,
       20
      ]
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A MAZDA DRIVER",
+     "at": 0.2,
+     "x": 540,
+     "y": 1160,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 50
     }
    ],
    "shots": [
