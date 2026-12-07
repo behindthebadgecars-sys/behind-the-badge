@@ -1,0 +1,136 @@
+{
+ "id": "S20",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Jaguar had to drop its first name after the war. #behindthebadge #jaguar #carfacts #cartok #carhistory",
+ "sources": [
+  "en.wikipedia.org/wiki/Swallow_Sidecar_Company (founded 1922 in Blackpool by William Lyons, 20, and William Walmsley; S.S. Cars; Jaguar Cars March 1945)",
+  "en.wikipedia.org/wiki/Jaguar_Cars (Jaguar model name from Sept 1935, SS Jaguar marque 1935-1945, shareholders approved Jaguar Cars 23 March 1945)",
+  "gracesguide.co.uk/Jaguar (1945 name changed because the SS initials had unfavourable connotations during the war)"
+ ],
+ "cast": {
+  "{W}": "William, a confident 20-year-old Englishman in 1922 with slicked-back hair, a flat cap and oil on his overalls"
+ },
+ "scenes": [
+  {
+   "text": "Jaguar had to change its name.",
+   "say": "[dramatic] Jaguar had to change its name.",
+   "hook": "Jaguar wasn't always called Jaguar",
+   "shots": [
+    {
+     "prompt": "a sleek unbranded dark green British sports saloon from the 1930s in a dark garage, a single beam of light",
+     "move": "push",
+     "video": "slow push-in, the beam of light glides over the long bonnet"
+    }
+   ]
+  },
+  {
+   "text": "Blackpool, 1922. Twenty-year-old William Lyons builds motorcycle sidecars. The Swallow Sidecar Company.",
+   "say": "Blackpool, 1922. Twenty-year-old William Lyons builds motorcycle sidecars. The Swallow Sidecar Company.",
+   "hud": 1922,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SWALLOW SIDECAR",
+     "at": "swallow",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{W} polishing a shiny torpedo-shaped motorcycle sidecar in a small seaside workshop, sea visible through the door",
+     "move": "left",
+     "video": "he polishes the sidecar, sunlight sparkles on it"
+    }
+   ]
+  },
+  {
+   "text": "Soon he builds cars, with the initials SS. In 1935, one model gets a wild name. Jaguar.",
+   "say": "Soon he builds cars, with the initials S.S. [excited] In 1935, one model gets a wild name. Jaguar.",
+   "hud": 1935,
+   "big": "JAGUAR",
+   "sync": "jaguar.",
+   "shots": [
+    {
+     "prompt": "a big spotted wild cat prowling next to a long low unbranded 1935 sports car on a misty country road",
+     "move": "right",
+     "video": "the wild cat walks alongside the car, mist drifting"
+    }
+   ]
+  },
+  {
+   "text": "Then comes World War Two. And during the war, those two letters start to sound terrible. In 1945 the company drops them.",
+   "say": "Then comes World War Two. [darkly] And during the war, those two letters start to sound terrible. In 1945 the company drops them.",
+   "hud": 1945,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "NEW NAME",
+     "at": "drops",
+     "x": 540,
+     "y": 760,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a quiet English factory at dawn in 1945, smoke from chimneys, workers walking back in",
+     "move": "pull",
+     "video": "camera pulls back as the sun rises over the factory"
+    }
+   ]
+  },
+  {
+   "text": "The whole company becomes Jaguar. Send this to a Jaguar fan. And follow for more.",
+   "say": "The whole company becomes Jaguar. [excited] Send this to a Jaguar fan. And follow for more.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an unbranded sleek dark green British sports car speeding along an English coastal road at golden hour",
+     "move": "left",
+     "video": "the car races along the cliffs, sunlight on the sea"
+    }
+   ]
+  }
+ ]
+}

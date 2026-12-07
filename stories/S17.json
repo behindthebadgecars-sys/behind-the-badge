@@ -1,0 +1,153 @@
+{
+ "id": "S17",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Mazda is named after a god. And the founder. #behindthebadge #mazda #carfacts #cartok #didyouknow",
+ "sources": [
+  "mazda.com - A story behind the name of Mazda (Ahura Mazda, god of harmony, intelligence and wisdom; Toyo Cork Kogyo 1920; Mazda-Go 1931; Matsuda)",
+  "jalopnik.com - Why Mazda is literally a god-tier name (Toyo Cork Kogyo, Jujiro Matsuda, 1931 Mazda-Go, trademark 1934)"
+ ],
+ "cast": {
+  "{M}": "a determined Japanese businessman in 1931 with short grey hair, round glasses and a dark suit"
+ },
+ "scenes": [
+  {
+   "text": "Mazda is named after a god.",
+   "say": "[mysteriously] Mazda is named after a god.",
+   "hook": "This car brand is named after a god",
+   "shots": [
+    {
+     "prompt": "an unbranded red Japanese sports car parked in front of an ancient stone temple at sunrise, rays of light",
+     "move": "push",
+     "video": "slow push-in, rays of sunlight sweep across the car"
+    }
+   ]
+  },
+  {
+   "text": "Hiroshima, 1920. The company doesn't make cars. It doesn't even make machines. It makes cork.",
+   "say": "Hiroshima, 1920. The company doesn't make cars. It doesn't even make machines. [surprised] It makes cork.",
+   "hud": 1920,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "CORK",
+     "at": "cork.",
+     "x": 540,
+     "y": 760,
+     "color": [
+      230,
+      170,
+      20
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 1920s Japanese factory floor full of stacked cork sheets and bottle corks, warm light through high windows",
+     "move": "pull",
+     "video": "camera pulls back over the mountains of cork, dust floats in the light"
+    }
+   ]
+  },
+  {
+   "text": "Then Jujiro Matsuda takes charge. Machines. And in 1931, a three-wheeled truck. It needs a name.",
+   "say": "Then Jujiro Matsuda takes charge. Machines. And in 1931, a three-wheeled truck. [curious] It needs a name.",
+   "hud": 1931,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "JUJIRO MATSUDA",
+     "at": "matsuda",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{M} standing proudly next to a small unbranded 1931 three-wheeled delivery truck in a factory yard",
+     "move": "left",
+     "video": "the little three-wheeler drives off, the man watches proudly"
+    }
+   ]
+  },
+  {
+   "text": "They choose Ahura Mazda. An ancient god of wisdom, intelligence and harmony.",
+   "say": "[dramatic] They choose Ahura Mazda. An ancient god of wisdom, intelligence and harmony.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "AHURA MAZDA",
+     "at": "ahura",
+     "x": 540,
+     "y": 660,
+     "color": [
+      230,
+      170,
+      20
+     ],
+     "fg": [
+      20,
+      20,
+      20
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a glowing golden sunrise over ancient Persian stone ruins and columns, majestic and calm",
+     "move": "push",
+     "video": "light bursts over the columns, clouds roll slowly"
+    }
+   ]
+  },
+  {
+   "text": "And a bonus: Mazda sounds almost like the founder's name, Matsuda. Send this to a Mazda driver. And follow for more.",
+   "say": "[playfully] And a bonus: Mazda sounds almost like the founder's name, Matsuda. [excited] Send this to a Mazda driver. And follow for more.",
+   "big": "MAZDA = MATSUDA",
+   "sync": "matsuda.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an unbranded red Japanese roadster driving along a coastal road near Hiroshima at golden hour",
+     "move": "left",
+     "video": "the roadster speeds along the coast, waves sparkle"
+    }
+   ]
+  }
+ ]
+}

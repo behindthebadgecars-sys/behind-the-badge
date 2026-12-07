@@ -1,0 +1,149 @@
+{
+ "id": "S16",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Aston Martin is named after a hill. Really. #behindthebadge #astonmartin #carfacts #cartok #didyouknow",
+ "sources": [
+  "amht.org.uk (Aston Martin Heritage Trust) - What's in a name (Bamford & Martin 1913, Aston Clinton hill climb, Kate Martin and alphabetical lists)",
+  "en.wikipedia.org/wiki/Aston_Clinton_Hillclimb (Aston Hill, Buckinghamshire; Martin's success 16 May 1914; Aston-Martin registered March 1915)",
+  "en.wikipedia.org/wiki/Lionel_Martin (partner Robert Bamford, named after their races at Aston Hill)"
+ ],
+ "cast": {
+  "{L}": "Lionel, an English gentleman racer in 1914 with a neat moustache, leather driving cap, goggles and a tweed jacket",
+  "{K}": "Kate, an English woman in 1914 with a wide-brimmed hat and a long cream coat"
+ },
+ "scenes": [
+  {
+   "text": "Aston Martin is named after a hill.",
+   "say": "[excited] Aston Martin is named after a hill.",
+   "hook": "This car brand is named after a hill",
+   "shots": [
+    {
+     "prompt": "an unbranded sleek silver British sports car on top of a green English hill at sunrise, mist in the valley",
+     "move": "push",
+     "video": "slow push-in toward the car as golden light spills over the hill"
+    }
+   ]
+  },
+  {
+   "text": "London, 1913. Lionel Martin and Robert Bamford start their own car company.",
+   "say": "London, 1913. Lionel Martin and Robert Bamford start their own car company.",
+   "hud": 1913,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LIONEL MARTIN",
+     "at": "martin",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      140,
+      70
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "two English gentlemen in 1913 shaking hands inside a small brick workshop with a vintage car chassis, warm light",
+     "move": "push",
+     "video": "the men shake hands, sparks fly from a workbench behind them"
+    }
+   ]
+  },
+  {
+   "text": "Martin loves racing up a steep hill near the village of Aston Clinton. And in 1914, he does really well there.",
+   "say": "Martin loves racing up a steep hill near the village of Aston Clinton. [excited] And in 1914, he does really well there.",
+   "hud": 1914,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ASTON HILL",
+     "at": "aston",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{L} racing a small open 1914 sports car up a steep winding country lane, crowd watching from the hedges",
+     "move": "right",
+     "video": "the little car roars up the hill, gravel flying"
+    }
+   ]
+  },
+  {
+   "text": "So the car gets its name. Aston, for the hill. Martin, for himself.",
+   "say": "So the car gets its name. [dramatic pause] Aston, for the hill. Martin, for himself.",
+   "hud": 1915,
+   "big": "ASTON + MARTIN",
+   "sync": "aston,",
+   "shots": [
+    {
+     "prompt": "a small green 1915 open sports car standing alone on a hilltop road, sunset light",
+     "move": "push",
+     "video": "camera slowly circles in on the car as the sun sets"
+    }
+   ]
+  },
+  {
+   "text": "As the story goes, his wife Kate loved one more thing. Aston is first in every list. Send this to a car lover. And follow for more.",
+   "say": "[playfully] As the story goes, his wife Kate loved one more thing. Aston is first in every list. [excited] Send this to a car lover. And follow for more.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "FIRST IN EVERY LIST",
+     "at": "first",
+     "x": 540,
+     "y": 760,
+     "color": [
+      40,
+      140,
+      70
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{K} smiling next to {L} beside a small open sports car on a country road, golden hour",
+     "move": "left",
+     "video": "the couple laughs as the car is admired, camera glides past"
+    }
+   ]
+  }
+ ]
+}

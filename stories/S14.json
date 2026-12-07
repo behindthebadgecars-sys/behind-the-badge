@@ -1,0 +1,172 @@
+{
+ "id": "S14",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "The Ford Model T wasn't always black. #behindthebadge #ford #modelt #carfacts #cartok",
+ "sources": [
+  "at.ford.com - TBT: black-era Model T gives way to variety of colors (colors 1908-1914, black only until 1925, fast-drying theory not supported by archive)",
+  "slashgear.com - Why the Ford Model T was only offered in black (red, green, blue, gray before 1914; My Life and Work 1922 quote)",
+  "Henry Ford, My Life and Work (1922): 'Any customer can have a car painted any colour that he wants so long as it is black'"
+ ],
+ "cast": {
+  "{F}": "a slim American industrialist in 1914 with grey hair, a high collar, a grey three-piece suit and a sly smile"
+ },
+ "scenes": [
+  {
+   "text": "The first Model Ts weren't black.",
+   "say": "[surprised] The first Model Ts weren't black.",
+   "hook": "The Model T wasn't always black",
+   "shots": [
+    {
+     "prompt": "a row of unbranded 1910 open touring cars in bright red, green and blue parked on a sunny American main street",
+     "move": "push",
+     "video": "slow push-in along the colorful row of vintage cars, people stroll past"
+    }
+   ]
+  },
+  {
+   "text": "From 1908 you could get one in red, green, blue or grey. Different colors for different body styles.",
+   "say": "From 1908 you could get one in red, green, blue... or grey. Different colors for different body styles.",
+   "hud": 1908,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RED",
+     "at": "red,",
+     "x": 300,
+     "y": 600,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "GREEN",
+     "at": "green,",
+     "x": 780,
+     "y": 600,
+     "color": [
+      40,
+      140,
+      70
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "BLUE",
+     "at": "blue",
+     "x": 300,
+     "y": 760,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "GREY",
+     "at": "grey.",
+     "x": 780,
+     "y": 760,
+     "color": [
+      110,
+      110,
+      120
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a bright red unbranded 1908 open touring car driving down a dusty country road, farmers waving",
+     "move": "left",
+     "video": "the red car bounces down the dirt road, dust swirls behind"
+    }
+   ]
+  },
+  {
+   "text": "Then, in 1914, every single one turns black. Henry Ford later writes: any color you want, as long as it's black.",
+   "say": "[dramatic] Then, in 1914, every single one turns black. [mischievously] Henry Ford later writes: any color you want, as long as it's black.",
+   "hud": 1914,
+   "quote": "As long as it's black.",
+   "sync": "black.",
+   "shots": [
+    {
+     "prompt": "a huge 1914 factory assembly line full of identical glossy black unbranded vintage cars, workers in caps",
+     "move": "pull",
+     "video": "the assembly line rolls forward, endless black cars appear"
+    }
+   ]
+  },
+  {
+   "text": "Why? The famous story: black paint dried fastest. Historians aren't so sure. It was also cheap and tough.",
+   "say": "[curious] Why? The famous story: black paint dried fastest. [skeptical] Historians aren't so sure. It was also cheap and tough.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "CHEAP + TOUGH",
+     "at": "cheap",
+     "x": 540,
+     "y": 760,
+     "color": [
+      30,
+      30,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{F} inspecting a freshly painted glossy black car body in a 1914 paint shop, hanging lamps",
+     "move": "push",
+     "video": "the industrialist runs a finger over the black paint, lamps swing gently"
+    }
+   ]
+  },
+  {
+   "text": "By 1926 the colors are back. Send this to a Ford fan. And follow for more.",
+   "say": "By 1926 the colors are back. [excited] Send this to a Ford fan. And follow for more.",
+   "hud": 1926,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "unbranded 1926 vintage cars in maroon, green and dark blue driving through a busy 1920s city street",
+     "move": "left",
+     "video": "the colorful cars roll past, people cross the street"
+    }
+   ]
+  }
+ ]
+}

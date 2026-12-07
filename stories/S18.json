@@ -1,0 +1,145 @@
+{
+ "id": "S18",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "The Mitsubishi logo is two family crests in one. #behindthebadge #mitsubishi #carfacts #cartok #japan",
+ "sources": [
+  "mitsubishielectric.com - More about the logo (mitsu = three, hishi = water chestnut/rhombus; Tosa clan three-leaf crest; Iwasaki family three stacked rhombuses; Yataro Iwasaki)",
+  "en.wikipedia.org/wiki/Mitsubishi (founded 1870 by Iwasaki Yataro as shipping firm Tsukumo Shokai; three oak leaves of the Yamauchi/Tosa crest)"
+ ],
+ "cast": {
+  "{Y}": "a strong-willed Japanese merchant in 1870 with a topknot, a dark kimono and a determined look"
+ },
+ "scenes": [
+  {
+   "text": "Mitsubishi's logo is two family crests combined.",
+   "say": "[curious] Mitsubishi's logo is two family crests combined.",
+   "hook": "This logo is two family crests in one",
+   "shots": [
+    {
+     "prompt": "an unbranded white Japanese SUV parked in front of a traditional Japanese castle with cherry blossoms",
+     "move": "push",
+     "video": "slow push-in, cherry blossom petals drift across the frame"
+    }
+   ]
+  },
+  {
+   "text": "Japan, 1870. A young man named Yataro Iwasaki starts a small shipping company.",
+   "say": "Japan, 1870. A young man named Yataro Iwasaki starts a small shipping company.",
+   "hud": 1870,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "YATARO IWASAKI",
+     "at": "iwasaki",
+     "x": 540,
+     "y": 660,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{Y} standing on a wooden pier watching a 1870s steamship arrive in a Japanese harbor, morning mist",
+     "move": "left",
+     "video": "the steamship glides into the harbor, gulls circle"
+    }
+   ]
+  },
+  {
+   "text": "His old employer, the Tosa clan, has a crest of three leaves. His own family crest? Three stacked diamonds.",
+   "say": "His old employer, the Tosa clan, has a crest of three leaves. [dramatic pause] His own family crest? Three stacked diamonds.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "3 LEAVES",
+     "at": "leaves.",
+     "x": 540,
+     "y": 620,
+     "color": [
+      40,
+      140,
+      70
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "3 DIAMONDS",
+     "at": "diamonds.",
+     "x": 540,
+     "y": 780,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a samurai-era hall with silk banners and lacquered boxes, three green oak leaves resting on a lacquer tray, candle light",
+     "move": "push",
+     "video": "candle light flickers over the leaves and banners"
+    }
+   ]
+  },
+  {
+   "text": "He merges them. Mitsu means three. Hishi means diamond. Say it together: Mitsubishi.",
+   "say": "He merges them. Mitsu means three. Hishi means diamond. [excited] Say it together: Mitsubishi!",
+   "big": "MITSU + HISHI",
+   "sync": "mitsubishi.",
+   "shots": [
+    {
+     "prompt": "three red gemstones glowing on a black velvet cloth, dramatic spotlight",
+     "move": "push",
+     "video": "the gemstones sparkle as the light sweeps over them"
+    }
+   ]
+  },
+  {
+   "text": "Three diamonds that started on ships and ended up on cars. Send this to a Mitsubishi driver. And follow for more.",
+   "say": "Three diamonds that started on ships and ended up on cars. [excited] Send this to a Mitsubishi driver. And follow for more.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an unbranded red rally car sliding through a muddy forest stage, mud spraying",
+     "move": "left",
+     "video": "the rally car drifts through the corner, mud flies"
+    }
+   ]
+  }
+ ]
+}

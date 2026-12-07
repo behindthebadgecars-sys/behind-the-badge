@@ -1,0 +1,161 @@
+{
+ "id": "S21",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Datsun was renamed because 'son' sounded like 'loss'. #behindthebadge #datsun #nissan #carfacts #cartok",
+ "sources": [
+  "nissan-global.com - Heritage short story (DAT 1914 from initials of Den, Aoyama, Takeuchi; DATSON son of DAT 1931; renamed SUN because son means loss)",
+  "en.wikipedia.org/wiki/Datsun (Kenjiro Den, Rokuro Aoyama, Meitaro Takeuchi; Datson; son also means loss; sun of the national flag)"
+ ],
+ "cast": {},
+ "scenes": [
+  {
+   "text": "This car name once meant loss.",
+   "say": "[mysteriously] This car name once meant loss.",
+   "hook": "A car name that meant LOSS",
+   "shots": [
+    {
+     "prompt": "a tiny unbranded 1930s Japanese roadster on a quiet Tokyo street at dawn, soft mist",
+     "move": "push",
+     "video": "slow push-in toward the little car as the mist lifts"
+    }
+   ]
+  },
+  {
+   "text": "Tokyo, 1914. The first DAT car. Named after its three backers: Den, Aoyama and Takeuchi.",
+   "say": "Tokyo, 1914. The first DAT car. Named after its three backers: Den, Aoyama and Takeuchi.",
+   "hud": 1914,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "D",
+     "at": "den,",
+     "x": 300,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "size": 90
+    },
+    {
+     "type": "tag",
+     "text": "A",
+     "at": "aoyama",
+     "x": 540,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "size": 90
+    },
+    {
+     "type": "tag",
+     "text": "T",
+     "at": "takeuchi.",
+     "x": 780,
+     "y": 640,
+     "color": [
+      200,
+      24,
+      30
+     ],
+     "size": 90
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "three Japanese businessmen in 1914 suits standing proudly next to a small unbranded vintage car in a workshop",
+     "move": "left",
+     "video": "camera glides past the three men and the little car"
+    }
+   ]
+  },
+  {
+   "text": "In 1931 a smaller car arrives. The son of DAT. So, Datson.",
+   "say": "[playfully] In 1931 a smaller car arrives. The son of DAT. So... Datson.",
+   "hud": 1931,
+   "big": "DATSON",
+   "sync": "datson.",
+   "shots": [
+    {
+     "prompt": "a tiny unbranded 1931 roadster parked next to a bigger vintage car like a child next to a parent, sunny workshop yard",
+     "move": "push",
+     "video": "the small car rolls up beside the big one"
+    }
+   ]
+  },
+  {
+   "text": "One problem. In Japanese, son sounds like the word for loss. Not exactly what you want people to think about when buying a car.",
+   "say": "[worried] One problem. In Japanese, son sounds like the word for loss. Not exactly what you want people to think about when buying a car.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "LOSS",
+     "at": "loss.",
+     "x": 540,
+     "y": 760,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a worried 1930s Japanese salesman in a suit in an empty car showroom, rain on the windows",
+     "move": "push",
+     "video": "rain streaks down the window, the salesman sighs"
+    }
+   ]
+  },
+  {
+   "text": "So they swap it for sun, like the rising sun on the flag. Datsun. Send this to a car lover. And follow for more.",
+   "say": "[excited] So they swap it for sun, like the rising sun on the flag. Datsun! Send this to a car lover. And follow for more.",
+   "big": "DATSUN",
+   "sync": "datsun.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a small unbranded 1930s roadster driving toward a huge rising red sun over Mount Fuji",
+     "move": "left",
+     "video": "the little car drives into the glowing sunrise"
+    }
+   ]
+  }
+ ]
+}

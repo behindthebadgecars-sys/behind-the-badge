@@ -1,0 +1,134 @@
+{
+ "id": "S13",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "The Rolls-Royce mascot hides a secret love story. #behindthebadge #rollsroyce #carfacts #cartok #history",
+ "sources": [
+  "press.rolls-roycemotorcars.com - Spirit of Ecstasy: the human drama behind the legend (Thornton probable model, The Whisper, 1911, SS Persia 30 Dec 1915, Montagu survived)",
+  "en.wikipedia.org/wiki/Spirit_of_Ecstasy (1911, Charles Sykes, The Whisper, owners fitting inappropriate mascots)",
+  "en.wikipedia.org/wiki/Eleanor_Thornton (secretary and mistress of Montagu, drowned when SS Persia was torpedoed)"
+ ],
+ "cast": {
+  "{T}": "Eleanor, an elegant English woman in her thirties in 1910 with dark hair pinned up and a flowing pale blue Edwardian dress",
+  "{S}": "a thoughtful English sculptor in 1910 with a waistcoat, rolled-up sleeves and clay on his hands"
+ },
+ "scenes": [
+  {
+   "text": "This hood ornament hides a secret love affair.",
+   "say": "[whispers] This hood ornament hides a secret love affair.",
+   "hook": "The secret behind the silver lady",
+   "shots": [
+    {
+     "prompt": "{T} standing on the bow of a speeding vintage motorboat, arms stretched back, dress and scarf flowing in the wind, golden light",
+     "move": "push",
+     "video": "her dress and scarf ripple wildly in the wind as the camera pushes in"
+    }
+   ]
+  },
+  {
+   "text": "England, 1911. Rich owners stick silly mascots on their cars. So Rolls-Royce wants one elegant figure for all of them.",
+   "say": "[curious] England, 1911. Rich owners stick silly mascots on their cars. So Rolls-Royce wants one elegant figure... for all of them.",
+   "hud": 1911,
+   "shots": [
+    {
+     "prompt": "a row of unbranded 1911 luxury touring cars with long plain bonnets parked outside an English country house",
+     "move": "left",
+     "video": "camera tracks along the gleaming row of vintage cars"
+    }
+   ]
+  },
+  {
+   "text": "Sculptor Charles Sykes most likely uses Eleanor Thornton as his model. She's the secret love of his patron, Lord Montagu.",
+   "say": "Sculptor Charles Sykes most likely uses Eleanor Thornton as his model. [whispers] She's the secret love of his patron, Lord Montagu.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ELEANOR THORNTON",
+     "at": "eleanor",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "SECRET LOVE",
+     "at": "secret",
+     "x": 540,
+     "y": 800,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{S} sculpting a small figure of a woman in a sunlit studio while {T} poses with her arms stretched back",
+     "move": "push",
+     "video": "the sculptor shapes the clay figure, sunlight moves across the studio"
+    }
+   ]
+  },
+  {
+   "text": "An earlier statue even shows her with a finger on her lips. Its name? The Whisper.",
+   "say": "An earlier statue even shows her with a finger on her lips. Its name? [whispers] The Whisper.",
+   "big": "THE WHISPER",
+   "sync": "whisper.",
+   "shots": [
+    {
+     "prompt": "a small silver statuette of a woman holding a finger to her lips, on a velvet cloth, candle light",
+     "move": "push",
+     "video": "candle light flickers across the silver statuette"
+    }
+   ]
+  },
+  {
+   "text": "In 1915 her ship is torpedoed. Montagu survives. Eleanor is never seen again. Send this to a car lover. And follow for more.",
+   "say": "[softly] In 1915 her ship is torpedoed. Montagu survives. Eleanor is never seen again. [warmly] Send this to a car lover. And follow for more.",
+   "hud": 1915,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 1915 ocean liner on a dark stormy sea at dusk, lifeboats in the water, sad dramatic mood",
+     "move": "pull",
+     "video": "waves crash, the ship slowly fades into the mist"
+    }
+   ]
+  }
+ ]
+}

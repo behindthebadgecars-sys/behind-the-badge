@@ -1,0 +1,122 @@
+{
+ "id": "S19",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Saab built fighter planes before it built cars. #behindthebadge #saab #carfacts #cartok #aviation",
+ "sources": [
+  "encyclopedia.com - Saab Automobile AB (Svenska Aeroplan Aktiebolaget founded April 1937 for military aircraft; car project as WWII ended; Gunnar Ljungstrom aircraft engineer; 92 production 1949)",
+  "en.wikipedia.org/wiki/Saab_92 (production from 12 Dec 1949, Sixten Sason design, drag coefficient 0.30, green paint from surplus according to some sources)"
+ ],
+ "cast": {
+  "{N}": "a Swedish aircraft engineer in 1946 with short blond hair, rolled-up white shirt sleeves and a pencil behind his ear"
+ },
+ "scenes": [
+  {
+   "text": "Saab built fighter planes before cars.",
+   "say": "[excited] Saab built fighter planes before cars.",
+   "hook": "They built fighter planes before cars",
+   "shots": [
+    {
+     "prompt": "a 1940s propeller fighter plane flying low over snowy Swedish pine forest, wide dramatic shot",
+     "move": "left",
+     "video": "the plane roars low over the snowy trees, snow swirls behind"
+    }
+   ]
+  },
+  {
+   "text": "Sweden, 1937. War is coming. Saab is founded to build military aircraft.",
+   "say": "[dramatic] Sweden, 1937. War is coming. Saab is founded to build military aircraft.",
+   "hud": 1937,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SWEDISH AEROPLANE COMPANY",
+     "at": "saab",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 54
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a huge 1930s aircraft hangar with propeller planes being assembled, workers on ladders, bright work lights",
+     "move": "pull",
+     "video": "camera pulls back to reveal the full hangar, workers busy"
+    }
+   ]
+  },
+  {
+   "text": "Then the war ends. Suddenly, far fewer planes are needed. So the aircraft engineers start drawing a car.",
+   "say": "Then the war ends. Suddenly, far fewer planes are needed. [curious] So the aircraft engineers start drawing a car.",
+   "hud": 1945,
+   "shots": [
+    {
+     "prompt": "{N} drawing a smooth rounded car shape on a big drafting table next to a model airplane, 1946 office",
+     "move": "push",
+     "video": "his pencil sweeps a smooth curve across the paper"
+    }
+   ]
+  },
+  {
+   "text": "In 1949 it goes into production. Round, smooth and slippery, like a wing.",
+   "say": "In 1949 it goes into production. [proudly] Round, smooth and slippery, like a wing.",
+   "hud": 1949,
+   "big": "LIKE A WING",
+   "sync": "wing.",
+   "shots": [
+    {
+     "prompt": "a small rounded unbranded dark green 1949 car in a wind tunnel, smoke streams flowing over its smooth body",
+     "move": "push",
+     "video": "smoke lines flow smoothly over the curved roof of the little green car"
+    }
+   ]
+  },
+  {
+   "text": "And reportedly, early cars were green with leftover military paint. Send this to a Saab fan. And follow for more.",
+   "say": "[mischievously] And reportedly, early cars were green with leftover military paint. [excited] Send this to a Saab fan. And follow for more.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a small rounded unbranded dark green 1950 car racing along a snowy forest road, a propeller plane flying overhead",
+     "move": "left",
+     "video": "the green car slides through the snow as the plane flies above"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "S12",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Is that a snake eating a man on the Alfa Romeo badge? #behindthebadge #alfaromeo #carfacts #cartok #didyouknow",
+ "sources": [
+  "en.wikipedia.org/wiki/Biscione (Visconti serpent, Milan, swallowing or emerging child, Alfa Romeo 1910)",
+  "jalopnik.com - Alfa gives us the official line on its snake logo (red cross of Milan, 1910, man emerging renewed)",
+  "carthrottle.com - Why does the Alfa Romeo badge have a serpent (Merosi, Romano Cattaneo, tram stop at Sforza Castle)"
+ ],
+ "cast": {
+  "{C}": "a young Italian illustrator in 1910 with a neat moustache, flat cap, long grey coat and a sketchbook under his arm"
+ },
+ "scenes": [
+  {
+   "text": "A snake swallows a man on this badge. And people drive around with it every day.",
+   "say": "[mischievously] A snake swallows a man on this badge. And people drive around with it every day.",
+   "hook": "A snake eating a man?",
+   "shots": [
+    {
+     "prompt": "a glossy unbranded dark red Italian sports car parked on a cobblestone street in Milan at dusk, close-up of the plain smooth front",
+     "move": "push",
+     "video": "slow dramatic push-in toward the front of the red car, streetlights reflect on the paint"
+    }
+   ]
+  },
+  {
+   "text": "Milan, 1910. A new car company needs a logo. As the story goes, an artist finds one while waiting for a tram.",
+   "say": "[curious] Milan, 1910. A new car company needs a logo. As the story goes, an artist finds one... while waiting for a tram.",
+   "hud": 1910,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MILAN",
+     "at": "milan,",
+     "x": 540,
+     "y": 640,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{C} waiting at a tram stop in front of a huge medieval brick castle in 1910 Milan, an old tram arriving, morning light",
+     "move": "left",
+     "video": "the old tram slides past, the illustrator looks up at the castle tower"
+    }
+   ]
+  },
+  {
+   "text": "On the castle tower: a giant serpent. The Biscione. Symbol of the Visconti family, who once ruled Milan.",
+   "say": "[dramatic] On the castle tower: a giant serpent. The Biscione. Symbol of the Visconti family, who once ruled Milan.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "THE VISCONTI FAMILY",
+     "at": "visconti",
+     "x": 540,
+     "y": 760,
+     "color": [
+      40,
+      140,
+      70
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a giant coiled serpent carved in pale stone high on a medieval castle tower, dramatic low angle, blue sky",
+     "move": "push",
+     "video": "camera rises up the tower toward the carved serpent, clouds drift past"
+    }
+   ]
+  },
+  {
+   "text": "So the badge gets Milan's red cross and the snake. But is it eating him? Alfa Romeo says no. He comes out reborn.",
+   "say": "So the badge gets Milan's red cross and the snake. [suspicious] But is it eating him? Alfa Romeo says no. [dramatic pause] He comes out reborn.",
+   "big": "REBORN",
+   "sync": "reborn.",
+   "shots": [
+    {
+     "prompt": "a red cross on a white medieval banner waving next to a green stone serpent statue in a sunny Italian piazza",
+     "move": "right",
+     "video": "the banner ripples in the wind, camera glides past the serpent statue"
+    }
+   ]
+  },
+  {
+   "text": "Eaten or reborn? You decide. Send this to an Alfa fan. And follow for more.",
+   "say": "[playfully] Eaten or reborn? You decide. [excited] Send this to an Alfa fan. And follow for more.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an unbranded red Italian sports car racing along a winding road by Lake Como at golden hour",
+     "move": "left",
+     "video": "the red car speeds through the curves, sunlight flickers over the lake"
+    }
+   ]
+  }
+ ]
+}

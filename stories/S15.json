@@ -1,0 +1,180 @@
+{
+ "id": "S15",
+ "series": "BEHIND THE BADGE",
+ "mode": "film",
+ "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
+ "setting": "",
+ "pronounce": {},
+ "caption": "Nobody knows where the Chevy bowtie really comes from. #behindthebadge #chevrolet #chevy #carfacts #cartok",
+ "sources": [
+  "autoblog.com - How Chevrolet decided on its iconic bowtie logo (wallpaper 1908, daughter Margery's napkin, widow Catherine's 1912 newspaper, first ad Washington Post 2 Oct 1913)",
+  "yahoo.com/autos - After 100 years, no one knows how Chevy came up with the bowtie logo (same three stories, Coalettes ad)",
+  "slashgear.com - The mysterious history behind the Chevrolet logo"
+ ],
+ "cast": {
+  "{D}": "a dapper American businessman in 1908 with a high forehead, slicked dark hair, a dark suit and a pocket watch chain",
+  "{G}": "a young American woman in 1912 with a hat and an elegant summer dress"
+ },
+ "scenes": [
+  {
+   "text": "Nobody knows where Chevrolet's bowtie comes from.",
+   "say": "[mysteriously] Nobody knows where Chevrolet's bowtie comes from.",
+   "hook": "Nobody knows where this logo came from",
+   "shots": [
+    {
+     "prompt": "an unbranded classic 1950s American car with lots of chrome parked under a single streetlight at night, mysterious fog",
+     "move": "push",
+     "video": "slow push-in through the fog toward the gleaming chrome front"
+    }
+   ]
+  },
+  {
+   "text": "It first appears in a newspaper ad in 1913. And founder Billy Durant has a great story.",
+   "say": "It first appears in a newspaper ad in 1913. [excited] And founder Billy Durant has a great story.",
+   "hud": 1913,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "BILLY DURANT",
+     "at": "durant",
+     "x": 540,
+     "y": 660,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 1913 newsboy on a busy street corner holding up a newspaper, vintage cars passing, morning light",
+     "move": "left",
+     "video": "the newsboy waves the paper, a vintage car rolls past"
+    }
+   ]
+  },
+  {
+   "text": "Paris, 1908. He spots the shape on hotel wallpaper. And tears off a piece to take home.",
+   "say": "[dramatic] Paris, 1908. He spots the shape on hotel wallpaper. [mischievously] And tears off a piece to take home.",
+   "hud": 1908,
+   "fx": [
+    {
+     "type": "tag",
+     "text": "STORY 1: WALLPAPER",
+     "at": "wallpaper.",
+     "x": 540,
+     "y": 660,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{D} in a luxurious 1908 Paris hotel room peeling a strip of ornate patterned wallpaper off the wall, chandelier light",
+     "move": "push",
+     "video": "the man carefully tears a strip of wallpaper and smiles"
+    }
+   ]
+  },
+  {
+   "text": "His daughter says no, he drew it on a napkin at dinner. His wife says he saw it in a newspaper.",
+   "say": "[skeptical] His daughter says no, he drew it on a napkin at dinner. His wife says he saw it... in a newspaper.",
+   "fx": [
+    {
+     "type": "tag",
+     "text": "STORY 2: NAPKIN",
+     "at": "napkin",
+     "x": 540,
+     "y": 620,
+     "color": [
+      230,
+      170,
+      20
+     ],
+     "fg": [
+      20,
+      20,
+      20
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "STORY 3: NEWSPAPER",
+     "at": "newspaper.",
+     "x": 540,
+     "y": 780,
+     "color": [
+      40,
+      90,
+      200
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "{D} sketching on a white napkin at an elegant 1912 dinner table while {G} watches, candle light",
+     "move": "right",
+     "video": "his pencil moves over the napkin, candles flicker"
+    }
+   ]
+  },
+  {
+   "text": "Three stories. One logo. Which do you believe? Send this to a Chevy fan. And follow for more.",
+   "say": "[playfully] Three stories. One logo. Which do you believe? [excited] Send this to a Chevy fan. And follow for more.",
+   "fx": [
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 3,
+     "at": "three",
+     "x": 540,
+     "y": 640,
+     "label": "STORIES",
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "dur": 0.8
+    },
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A FRIEND",
+     "at": "send",
+     "x": 540,
+     "y": 1020,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "FOLLOW FOR MORE",
+     "at": "follow",
+     "x": 540,
+     "y": 1160,
+     "color": [
+      40,
+      90,
+      200
+     ],
+     "size": 58
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an unbranded vintage American pickup truck driving down an empty desert highway at sunset",
+     "move": "left",
+     "video": "the truck cruises into the sunset, dust glows in the light"
+    }
+   ]
+  }
+ ]
+}
