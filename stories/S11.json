@@ -21,7 +21,7 @@
  "scenes": [
   {
    "text": "Why is there a horse on every Ferrari? It has nothing to do with horses.",
-   "say": "[curious] Why is there a horse on every Ferrari? [mischievously] It has nothing to do with horses.",
+   "say": "[curious] Why is there a horse on every Ferrari? It has nothing to do with horses.",
    "hook": "Why is there a horse on every Ferrari?",
    "shots": [
     {
@@ -32,14 +32,14 @@
    ]
   },
   {
-   "text": "It starts in the sky. World War One. Italy's best fighter pilot, Francesco Baracca, paints a black prancing horse on his plane.",
-   "say": "[dramatic] It starts in the sky. World War One. Italy's best fighter pilot, Francesco Baracca... paints a black prancing horse on his plane.",
+   "text": "World War One. Italy's top fighter pilot, Francesco Baracca, paints a black prancing horse on his plane.",
+   "say": "[dramatic] World War One. Italy's top fighter pilot, Francesco Baracca, paints a black prancing horse on his plane.",
    "hud": 1917,
    "shots": [
     {
-     "prompt": "a World War One biplane flying above the clouds at sunrise, wide shot",
+     "prompt": "a single World War One biplane flying above golden clouds at sunrise, wide shot, empty sky, nothing on the ground visible",
      "move": "left",
-     "video": "the biplane banks through golden clouds, camera follows"
+     "video": "the biplane banks through golden clouds, only the plane and clouds in the sky"
     },
     {
      "prompt": "{B} standing next to his biplane, a black prancing horse painted on the side of the fuselage, close-up on the painted horse",
@@ -75,8 +75,8 @@
    ]
   },
   {
-   "text": "He shoots down thirty-four enemy planes. In 1918, he dies in battle. A national hero.",
-   "say": "He shoots down thirty-four enemy planes. [softly] In 1918, he dies in battle. A national hero.",
+   "text": "He shoots down thirty-four planes. Then, in 1918, he dies in battle.",
+   "say": "He shoots down thirty-four planes. [softly] Then, in 1918, he dies in battle.",
    "hud": 1918,
    "shots": [
     {
@@ -109,17 +109,17 @@
    ]
   },
   {
-   "text": "1923. A young driver wins a race near Ravenna. His name? Enzo Ferrari.",
-   "say": "[excited] 1923. A young driver wins a race near Ravenna. His name? [dramatic pause] Enzo Ferrari.",
+   "text": "1923. A young driver wins a race near Ravenna. Enzo Ferrari.",
+   "say": "[excited] 1923. A young driver wins a race near Ravenna. Enzo Ferrari.",
    "hud": 1923,
    "shots": [
     {
-     "prompt": "{E} crossing the finish line in a 1920s open racing car on a dusty Italian country road, crowd cheering",
+     "prompt": "{E} wearing plain white overalls with no patches, badges or logos crossing the finish line in a 1920s open racing car on a dusty Italian country road, crowd cheering",
      "move": "left",
      "video": "the racing car speeds past the cheering crowd, dust flying"
     },
     {
-     "prompt": "{E} holding up a trophy, smiling, crowd behind him",
+     "prompt": "{E} wearing plain white overalls with no patches, badges or logos holding up a trophy, smiling, crowd behind him",
      "move": "push",
      "video": "the driver lifts the trophy, confetti falls"
     }
@@ -140,13 +140,13 @@
    ]
   },
   {
-   "text": "After the race, Baracca's mother walks up to him. Put my son's horse on your cars, she says. It will bring you luck.",
-   "say": "After the race, Baracca's mother walks up to him. [whispers] Put my son's horse on your cars, she says. It will bring you luck.",
+   "text": "Baracca's mother tells him: put my son's horse on your cars. It will bring you luck.",
+   "say": "Baracca's mother tells him: [whispers] put my son's horse on your cars. It will bring you luck.",
    "quote": "It will bring you luck.",
    "sync": "luck",
    "shots": [
     {
-     "prompt": "{P} speaking warmly to {E} at a 1920s racetrack, holding a small framed photo of a pilot",
+     "prompt": "{P} speaking warmly to {E} wearing plain white overalls with no patches, badges or logos at a 1920s racetrack, holding a small framed photo of a pilot",
      "move": "push",
      "video": "the countess hands the framed photo to the driver, he looks at it"
     }
@@ -156,9 +156,9 @@
    "text": "Enzo keeps the horse black. And adds yellow. The color of his hometown, Modena.",
    "shots": [
     {
-     "prompt": "a black prancing horse silhouette painted on a canvas next to a can of bright canary yellow paint, artist's studio, warm light",
+     "prompt": "a black prancing horse silhouette painted on a blank canvas, a paint roller covering the background with canary yellow paint, artist's studio, warm light, no letters, no writing, no labels on cans",
      "move": "push",
-     "video": "a brush sweeps canary yellow paint across the canvas behind the black horse"
+     "video": "the paint roller sweeps canary yellow across the canvas behind the black horse"
     }
    ],
    "fx": [
@@ -194,8 +194,8 @@
    ]
   },
   {
-   "text": "So every Ferrari carries a fighter pilot's lucky charm. Send this to a Ferrari fan. And follow for more.",
-   "say": "[warmly] So every Ferrari carries a fighter pilot's lucky charm. [excited] Send this to a Ferrari fan. And follow for more.",
+   "text": "So every Ferrari carries a war hero's lucky charm. Follow for more.",
+   "say": "[warmly] So every Ferrari carries a war hero's lucky charm. [excited] Follow for more.",
    "shots": [
     {
      "prompt": "a modern unbranded red sports car racing on an Italian mountain road at golden hour, a vintage biplane flying overhead in the sky",
@@ -206,23 +206,10 @@
    "fx": [
     {
      "type": "tag",
-     "text": "SEND THIS TO A FRIEND",
-     "at": "send",
-     "x": 540,
-     "y": 1020,
-     "color": [
-      255,
-      106,
-      36
-     ],
-     "size": 58
-    },
-    {
-     "type": "tag",
      "text": "FOLLOW FOR MORE",
      "at": "follow",
      "x": 540,
-     "y": 1160,
+     "y": 1100,
      "color": [
       40,
       90,
