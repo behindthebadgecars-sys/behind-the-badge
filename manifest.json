@@ -1,0 +1,215 @@
+{
+ "generated": "2026-12-07T15:11:57.430114Z",
+ "voice": "chatterbox",
+ "elevenlabs": {
+  "tier": "starter",
+  "character_count": 4489,
+  "character_limit": 32340,
+  "next_character_count_reset_unix": 1799236889
+ },
+ "posts": [
+  {
+   "id": "S01",
+   "video": "videos/S01.mp4",
+   "caption": "Imagine buying a Ferrari\u2026 and finding a tractor part inside. #behindthebadge #lamborghini #ferrari #carstory #cartok",
+   "post_date": "2026-12-04",
+   "sources": [
+    "autos.yahoo.com - Lamborghini Supercars Exist Because of a 10-Lira Tractor Clutch (Car and Driver, Valentino Balboni)",
+    "automotivehalloffame.org - Ferruccio Lamborghini (1948 tractors, Ferrari 250GT, faulty clutch, same parts as tractors)",
+    "footmanjames.co.uk - Lamborghini Trattori 1948, built from discarded war trucks",
+    "uk.style.yahoo.com - Automobili Lamborghini founded May 1963 in Sant'Agata Bolognese, not far from Ferrari",
+    "Toronto Star - 'You stick to tractors and let me build the sports cars.' (as the story goes)",
+    "discoveryuk.com Ferrari vs Lamborghini (Balboni: 10 lire vs 1,000 lire clutch)",
+    "rmsothebys.com clutch price nearly 100 times",
+    "slashgear.com Ferrari 250GT 1958"
+   ],
+   "audio": [
+    "mean_volume: -19.5 dB",
+    "max_volume: -3.5 dB"
+   ],
+   "mb": 79.7
+  },
+  {
+   "id": "S02",
+   "video": "videos/S02.mp4",
+   "caption": "Mercedes is named after a 10-year-old girl. #behindthebadge #mercedes #carstory #cartok #carhistory",
+   "post_date": "2026-12-05",
+   "sources": [
+    "mercedes-benz-publicarchive.com Jellinek",
+    "group.mercedes-benz.com 120 years brand name",
+    "en.wikipedia.org/wiki/Emil_Jellinek"
+   ],
+   "audio": [
+    "mean_volume: -19.9 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 32.5
+  },
+  {
+   "id": "S03",
+   "video": "videos/S03.mp4",
+   "caption": "It was never a propeller. Send this to the one who always says it is. #behindthebadge #bmw #carstory #cartok",
+   "post_date": "2026-12-06",
+   "sources": [
+    "bmwgroup.com BMW logo propeller myth",
+    "africacheck.org BMW logo",
+    "thedrive.com BMW logo"
+   ],
+   "audio": [
+    "mean_volume: -19.6 dB",
+    "max_volume: -4.2 dB"
+   ],
+   "mb": 50.4
+  },
+  {
+   "id": "S04",
+   "video": "videos/S04.mp4",
+   "caption": "He lost his own name\u2026 so he translated it. #behindthebadge #audi #carstory #cartok #carhistory",
+   "post_date": "2026-12-07",
+   "sources": [
+    "audi.com history of the logo",
+    "audi-mediacenter.com Auto Union 90 years",
+    "audi.com 75th anniversary four rings",
+    "audi.com August Horch and the name Audi"
+   ],
+   "audio": [
+    "mean_volume: -19.5 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 55.2
+  },
+  {
+   "id": "S05",
+   "video": "videos/S05.mp4",
+   "caption": "Your Toyota started as\u2026 a weaving loom. #behindthebadge #toyota #carstory #cartok #carhistory",
+   "post_date": "2026-12-08",
+   "sources": [
+    "mag.toyota.co.uk from loom to vroom",
+    "toyota-industries.com history (Type G loom 1924, Platt Brothers 1929)",
+    "wikipedia History of Toyota",
+    "hagerty.com Toyota loom"
+   ],
+   "audio": [
+    "mean_volume: -19.8 dB",
+    "max_volume: -3.9 dB"
+   ],
+   "mb": 54.1
+  },
+  {
+   "id": "S06",
+   "video": "videos/S06.mp4",
+   "caption": "Check your kitchen. Seriously. #behindthebadge #peugeot #carstory #cartok #didyouknow",
+   "post_date": "2026-12-09",
+   "sources": [
+    "jalopnik.com Peugeot in your kitchen",
+    "tastingtable.com Peugeot pepper mill",
+    "us.peugeot-saveurs.com history"
+   ],
+   "audio": [
+    "mean_volume: -20.1 dB",
+    "max_volume: -3.8 dB"
+   ],
+   "mb": 40.9
+  },
+  {
+   "id": "S07",
+   "video": "videos/S07.mp4",
+   "caption": "The 911 was almost the 901. #behindthebadge #porsche #porsche911 #carstory #cartok",
+   "post_date": "2026-12-10",
+   "sources": [
+    "newsroom.porsche.com 901 911",
+    "porsche.com classic 901",
+    "wikipedia Porsche 901"
+   ],
+   "audio": [
+    "mean_volume: -19.7 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 43.7
+  },
+  {
+   "id": "S08",
+   "video": "videos/S08.mp4",
+   "caption": "The first road trip in history was a secret. #behindthebadge #berthabenz #carstory #cartok #carhistory",
+   "post_date": "2026-12-11",
+   "sources": [
+    "britannica.com Bertha Benz",
+    "dpma.de Bertha Benz",
+    "wikipedia Bertha Benz Memorial Route",
+    "mercedes-benz-publicarchive.com Bertha Benz 1888"
+   ],
+   "audio": [
+    "mean_volume: -19.8 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 56.3
+  },
+  {
+   "id": "S09",
+   "video": "videos/S09.mp4",
+   "caption": "Respect to Volvo for this one. #behindthebadge #volvo #carstory #cartok #seatbelt",
+   "post_date": "2026-12-12",
+   "sources": [
+    "volvocars.com three-point safety belt turns 50",
+    "volvogroup.com three points that saved one million lives",
+    "wikipedia Nils Bohlin"
+   ],
+   "audio": [
+    "mean_volume: -19.7 dB",
+    "max_volume: -4.0 dB"
+   ],
+   "mb": 49.1
+  },
+  {
+   "id": "S10",
+   "video": "videos/S10.mp4",
+   "caption": "There's a car logo in the night sky. #behindthebadge #subaru #carstory #cartok #space",
+   "post_date": "2026-12-13",
+   "sources": [
+    "media.subaru.com origin of Subaru",
+    "jalopnik.com Subaru badge meaning",
+    "slashgear.com Subaru logo"
+   ],
+   "audio": [
+    "mean_volume: -19.9 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 43.4
+  },
+  {
+   "id": "S11",
+   "video": "videos/S11.mp4",
+   "caption": "Why is there a horse on every Ferrari? It's not about horses. #behindthebadge #ferrari #carfacts #cartok #didyouknow",
+   "post_date": "2026-12-14",
+   "sources": [
+    "ferrari.com magazine: Prancing Horse first appearance (Enzo's account, Savio 17 June 1923)",
+    "en.wikipedia.org/wiki/Prancing_Horse (Baracca 1917, yellow = Modena, Scuderia 1932)",
+    "motor1.com why Ferrari logo has a horse (Museo Francesco Baracca)",
+    "goodwood.com GRR Ferrari's Prancing Horse history",
+    "slashgear.com story behind Ferrari's prancing horse (34 victories)"
+   ],
+   "audio": [
+    "mean_volume: -19.8 dB",
+    "max_volume: -4.3 dB"
+   ],
+   "mb": 41.0
+  },
+  {
+   "id": "S12",
+   "video": "videos/S12.mp4",
+   "caption": "There's a ghost on every Koenigsegg \ud83d\udc7b Did you know why? Which car logo should we explain next? #behindthebadge #koenigsegg #hypercar #carfacts #cartok",
+   "post_date": "2026-12-15",
+   "sources": [
+    "koenigsegg.com/about (Ghost Squadron, Johan R\u00f6d, \u00c4ngelholm)",
+    "en.wikipedia.org/wiki/Koenigsegg (fire 22 February 2003, move to air field)",
+    "slashgear.com why all Koenigsegg cars have a ghost emblem (squadron formed Nov 1940, pilots asked)",
+    "jalopnik.com why does Koenigsegg have a ghost (fire, motto 'the show must go on')"
+   ],
+   "audio": [
+    "mean_volume: -20.4 dB",
+    "max_volume: -4.2 dB"
+   ],
+   "mb": 38.2
+  }
+ ]
+}
