@@ -195,7 +195,9 @@ for i, fn in enumerate(files):
     hsh = story_hash(sp); video = os.path.join(OUT, f"{sid}-{hsh}.mp4")
     _prev = sorted((f for f in os.listdir(OUT) if f.startswith(sid + "-") and f.endswith(".mp4")),
                    key=lambda f: os.path.getmtime(os.path.join(OUT, f)))
-    if ONLY and sid not in ONLY and _prev and not os.path.exists(video):
+    if ONLY and sid not in ONLY and not os.path.exists(video):
+        if not _prev:
+            print("== skipped (not in RENDER_ONLY, never rendered)", sid); continue
         video = os.path.join(OUT, _prev[-1]); print("== kept (not in RENDER_ONLY)", sid)
     elif not os.path.exists(video):
         try:

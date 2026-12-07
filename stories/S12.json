@@ -2,144 +2,177 @@
  "id": "S12",
  "series": "BEHIND THE BADGE",
  "mode": "film",
- "style": "clean stylized 3D animated film look like a premium animated feature, soft cinematic lighting, simple readable shapes, rich warm palette, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no signs, no watermark",
- "setting": "",
- "pronounce": {},
- "caption": "Eaten or reborn: what do you see on the Alfa Romeo badge? Is that a snake eating a man on the Alfa Romeo badge? #behindthebadge #alfaromeo #carfacts #cartok #didyouknow",
- "sources": [
-  "en.wikipedia.org/wiki/Biscione (Visconti serpent, Milan, swallowing or emerging child, Alfa Romeo 1910)",
-  "jalopnik.com - Alfa gives us the official line on its snake logo (red cross of Milan, 1910, man emerging renewed)",
-  "carthrottle.com - Why does the Alfa Romeo badge have a serpent (Merosi, Romano Cattaneo, tram stop at Sforza Castle)"
- ],
- "cast": {
-  "{C}": "a young Italian illustrator in 1910 with a neat moustache, flat cap, long grey coat and a sketchbook under his arm"
+ "style": "clean stylized 3D explainer animation in the style of a premium educational short, soft studio lighting, simple readable shapes, warm muted palette with deep reds and golden yellow accents, one clear subject in the center, uncluttered background, vertical 9:16 composition, all cars are unbranded with plain grilles and no emblems, objects and vehicles have no faces, no text, no letters, no logos, no watermark",
+ "setting": "Sweden",
+ "pronounce": {
+  "Koenigsegg": "Kernigsegg",
+  "\u00c4ngelholm": "Engelholm"
  },
+ "caption": "There's a ghost on every Koenigsegg \ud83d\udc7b Did you know why? Which car logo should we explain next? #behindthebadge #koenigsegg #hypercar #carfacts #cartok",
+ "sources": [
+  "koenigsegg.com/about (Ghost Squadron, Johan R\u00f6d, \u00c4ngelholm)",
+  "en.wikipedia.org/wiki/Koenigsegg (fire 22 February 2003, move to air field)",
+  "slashgear.com why all Koenigsegg cars have a ghost emblem (squadron formed Nov 1940, pilots asked)",
+  "jalopnik.com why does Koenigsegg have a ghost (fire, motto 'the show must go on')"
+ ],
+ "cast": {},
  "scenes": [
   {
-   "text": "A snake swallows a man on this badge. And people drive around with it every day.",
-   "say": "[mischievously] A snake swallows a man on this badge. And people drive around with it every day.",
-   "hook": "A snake eating a man?",
+   "text": "There's a ghost on every Koenigsegg. Bet your car friends don't know why.",
+   "say": "[mysterious] There's a ghost on every Koenigsegg. [mischievously] Bet your car friends don't know why.",
+   "hook": "There's a ghost on every Koenigsegg",
    "shots": [
     {
-     "prompt": "a glossy unbranded dark red Italian sports car parked on a cobblestone street in Milan at dusk, close-up of the plain smooth front",
+     "prompt": "a sleek silver unbranded Swedish hypercar in a dark misty hangar, a faint ghostly white glow floating above its rear engine cover",
      "move": "push",
-     "video": "slow dramatic push-in toward the front of the red car, streetlights reflect on the paint"
+     "video": "slow push-in toward the rear of the hypercar, mist swirls, a faint ghostly glow pulses"
+    }
+   ],
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEND THIS TO A CAR FRIEND",
+     "at": "friends",
+     "x": 540,
+     "y": 1080,
+     "color": [
+      255,
+      106,
+      36
+     ],
+     "size": 54
     }
    ]
   },
   {
-   "text": "Milan, 1910. A new car company needs a logo. As the story goes, an artist finds one while waiting for a tram.",
-   "say": "[curious] Milan, 1910. A new car company needs a logo. As the story goes, an artist finds one while waiting for a tram.",
-   "hud": 1910,
+   "text": "2003. A fire tears through the company's factory in Sweden.",
+   "say": "[dramatic] 2003. A fire tears through the company's factory in Sweden.",
+   "hud": 2003,
+   "shots": [
+    {
+     "prompt": "a small car factory building in the Swedish countryside on fire at night, orange flames and smoke, firefighters",
+     "move": "push",
+     "video": "flames roar from the roof, smoke billows, firefighters spray water"
+    }
+   ],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "FIRE",
+     "at": "fire",
+     "x": 540,
+     "y": 700,
+     "color": [
+      200,
+      24,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It needs a new home. So it moves into an old air force base.",
+   "shots": [
+    {
+     "prompt": "an empty Swedish air force base at dawn with a huge arched hangar and a long runway, frost on the grass",
+     "move": "pull",
+     "video": "the camera pulls back over the empty runway toward the giant hangar"
+    }
+   ],
    "fx": [
     {
      "type": "tag",
-     "text": "MILAN",
-     "at": "milan,",
+     "text": "OLD AIR FORCE BASE",
+     "at": "air",
      "x": 540,
-     "y": 640,
+     "y": 660,
      "color": [
       40,
       90,
       200
      ]
-    },
-    {
-     "type": "tag",
-     "text": "SEND THIS TO A ALFA FAN",
-     "at": 0.2,
-     "x": 540,
-     "y": 1160,
-     "color": [
-      255,
-      106,
-      36
-     ],
-     "size": 50
-    }
-   ],
-   "shots": [
-    {
-     "prompt": "{C} waiting at a tram stop in front of a huge medieval brick castle in 1910 Milan, an old tram arriving, morning light",
-     "move": "left",
-     "video": "the old tram slides past, the illustrator looks up at the castle tower"
     }
    ]
   },
   {
-   "text": "On the castle tower: a giant serpent. The Biscione. Symbol of the Visconti family, who once ruled Milan.",
-   "say": "[dramatic] On the castle tower: a giant serpent. The Biscione. Symbol of the Visconti family, who once ruled Milan.",
+   "text": "That base belonged to a legendary squadron. They took off at dawn and flew above the clouds. People heard them... but never saw them.",
+   "say": "That base belonged to a legendary squadron. They took off at dawn and flew above the clouds. [whispers] People heard them... but never saw them.",
+   "shots": [
+    {
+     "prompt": "a formation of 1970s Swedish delta-wing fighter jets taking off from a runway at dawn",
+     "move": "left",
+     "video": "the fighter jets roar down the runway and lift off into the dawn sky"
+    },
+    {
+     "prompt": "fighter jets flying above a thick sea of clouds at sunrise, only their contrails visible, mysterious",
+     "move": "right",
+     "video": "the jets glide above the clouds and vanish into the light"
+    }
+   ],
    "fx": [
     {
      "type": "tag",
-     "text": "THE VISCONTI FAMILY",
-     "at": "visconti",
+     "text": "HEARD, NOT SEEN",
+     "at": "heard",
      "x": 540,
-     "y": 760,
+     "y": 660,
      "color": [
-      40,
-      140,
-      70
+      90,
+      100,
+      120
      ]
     }
-   ],
+   ]
+  },
+  {
+   "text": "So they got a nickname. The Ghost Squadron.",
+   "say": "So they got a nickname. [dramatic] The Ghost Squadron.",
+   "big": "GHOST SQUADRON",
+   "sync": "ghost",
    "shots": [
     {
-     "prompt": "a giant coiled serpent carved in pale stone high on a medieval castle tower, dramatic low angle, blue sky",
+     "prompt": "close-up of a jet fighter tail fin with a friendly cartoon ghost insignia painted on it, hangar lights",
      "move": "push",
-     "video": "camera rises up the tower toward the carved serpent, clouds drift past"
+     "video": "slow push-in on the painted ghost on the tail fin"
     }
    ]
   },
   {
-   "text": "So the badge gets Milan's red cross and the snake. But is it eating him? Alfa Romeo says no. He comes out reborn.",
-   "say": "So the badge gets Milan's red cross and the snake. [suspicious] But is it eating him? Alfa Romeo says no. He comes out reborn.",
-   "big": "REBORN",
-   "sync": "reborn.",
+   "text": "When the pilots left, they asked for one thing. Put our ghost on your cars.",
+   "say": "When the pilots left, they asked for one thing. [softly] Put our ghost on your cars.",
+   "quote": "Put our ghost on your cars.",
+   "sync": "ghost",
    "shots": [
     {
-     "prompt": "a red cross on a white medieval banner waving next to a green stone serpent statue in a sunny Italian piazza",
-     "move": "right",
-     "video": "the banner ripples in the wind, camera glides past the serpent statue"
+     "prompt": "Swedish fighter pilots in green flight suits shaking hands with car engineers in a hangar, a hypercar under a cover behind them",
+     "move": "push",
+     "video": "the pilots and engineers shake hands, the cover slides off the car"
     }
    ]
   },
   {
-   "text": "Eaten or reborn? You decide. Send this to an Alfa fan. And follow for more.",
-   "say": "[playfully] Eaten or reborn? You decide. [excited] Send this to an Alfa fan. And follow for more.",
-   "fx": [
+   "text": "And they did. On every single car. Follow for more.",
+   "say": "[warmly] And they did. On every single car. [excited] Follow for more.",
+   "shots": [
     {
-     "type": "tag",
-     "text": "SEND THIS TO A FRIEND",
-     "at": "send",
-     "x": 540,
-     "y": 1020,
-     "color": [
-      255,
-      106,
-      36
-     ],
-     "size": 58
-    },
+     "prompt": "a sleek silver unbranded Swedish hypercar driving fast on an empty runway at sunset, a ghostly white glow trailing behind it",
+     "move": "left",
+     "video": "the hypercar blasts down the runway, the ghostly glow trails behind it"
+    }
+   ],
+   "fx": [
     {
      "type": "tag",
      "text": "FOLLOW FOR MORE",
      "at": "follow",
      "x": 540,
-     "y": 1160,
+     "y": 1100,
      "color": [
       40,
       90,
       200
      ],
      "size": 58
-    }
-   ],
-   "shots": [
-    {
-     "prompt": "an unbranded red Italian sports car racing along a winding road by Lake Como at golden hour",
-     "move": "left",
-     "video": "the red car speeds through the curves, sunlight flickers over the lake"
     }
    ]
   }
