@@ -4,7 +4,7 @@ Nieuwste ronde bovenaan. Status per idee: 💡 idee · ✍️ in productie · �
 
 ## 7 december 2026 – ideeën voor half december tot eind december/begin januari
 
-Uitgangspunten (uit docs/STORY_RULES.md; docs/learnings.md bestaat nog niet): eerste zin max. 8 woorden met de clou erin, 35–55 s, hook vanaf frame 0, legendes hedgen, ≥2 bronnen per feit, geen merklogo's in beeld.
+Uitgangspunten (uit docs/STORY_RULES.md en docs/learnings.md van 7 dec): eerste seconde beslist, dus beweging en een grote hook-tekst vanaf frame 0; eerste zin max. 8 woorden met de clou erin; liefst 30–45 s; een share-trigger in de eerste 5 s en een vraag in het bijschrift; legendes hedgen; ≥2 bronnen per feit; geen merklogo's in beeld. Merkduels werken: idee 4 (Koenigsegg tegen Ferrari/Lambo-dieren) en idee 6 (Toyota-kronen tegen de rest) kun je als duel framen.
 Wat nu werkt in auto-content (okt–nov 2026): shock-statements als hook doen het best (34% haalt 2× de normale views), openingsbeeld met beweging, breakouts rond 39 s, storytime-formats hebben een hoge trefkans ([Virlo – Car TikTok ideas](https://virlo.ai/tiktok-ideas/cars)). Dat sluit aan op onze aanpak; extra reden om vanaf frame 0 actie te tonen.
 Al gemaakt (niet opnieuw voorstellen): Lamborghini/tractor (S01), Mercedes-naam (S02), BMW-propeller (S03), Audi-naam (S04), Toyota-weefgetouw (S05), Peugeot-pepermolen (S06), Porsche 901/911 (S07), Bertha Benz-roadtrip (S08), Volvo-gordel (S09), Subaru/Pleiaden (S10), Ferrari-paardje (S11).
 
