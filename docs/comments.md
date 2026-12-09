@@ -5,6 +5,7 @@ Bijgehouden door de dagelijkse community-check. Nieuwste bovenaan. Claude plaats
 ## 2026-12-09
 
 Geen reacties in TikTok Studio ("Nog geen reacties"), gecontroleerd om 17:40 UTC.
+Opnieuw gecontroleerd om 18:37 UTC: nog steeds geen reacties.
 
 ## 2026-12-07
 
