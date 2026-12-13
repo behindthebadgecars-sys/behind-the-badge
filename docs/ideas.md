@@ -2,6 +2,97 @@
 
 Nieuwste ronde bovenaan. Status per idee: 💡 idee · ✍️ in productie · ✅ gemaakt (zet het S-nummer erachter).
 
+## 13 december 2026 – 10 ideeën voor kerst, oud en nieuw en half januari
+
+Uitgangspunten (docs/learnings.md, 7 dec): de eerste seconde beslist, dus beweging en een grote hooktekst vanaf frame 0; 30–45 s en altijd onder 55 s; een share-trigger in de eerste 5 s en een vraag in het bijschrift; merkduels en verrassende twists werken. Idee 2, 5 en 10 zijn als duel te framen.
+Kalender: kerstavond (24 dec, 225 jaar Puffing Devil), oud en nieuw, CES (6–9 jan), Detroit Auto Show (pers 14 jan, publiek 16–24 jan), Tokyo Auto Salon (15–17 jan), Dakar en de Monte (al in eerdere rondes). Het is winter en cadeautijd, dus sneeuw- en speelgoedonderwerpen sluiten aan bij wat kijkers nu meemaken.
+Wat nu werkt (Virlo, auto-posts 6 okt–16 nov): shock-statement-hooks scoren het best (34% haalt 2× de normale views), gevolgd door story-tease en vraag-hooks; een eerste frame met beweging wint (41,5%) van alleen tekst; uitschieters duren gemiddeld 39 s. Storytime en explainers doen het goed. Dat bevestigt onze learnings: clou in de eerste zin, beweging vanaf frame 0, rond 40 s. ([Virlo – Car TikTok ideas](https://virlo.ai/tiktok-ideas/cars)) Stijl nemen we niet over.
+Niet dubbel met: S01–S12, drafts S13–S21 (Rolls-Royce, Model T, Chevy, Aston, Mazda, Mitsubishi, Saab, Jaguar, Datsun) en alle ideeën uit de twee rondes van 7 december hieronder.
+
+Top 3 voor nu: **1** (kerstavond, plaatsen 23–24 dec), **2** (merkduel, Mercedes al bewezen sterk met S02) en **3** (winter, gekke naamtwist).
+
+### 1. De eerste autorit ooit was op kerstavond, en eindigde in de kroeg 💡
+- **Hook:** "The first car ride ever? Christmas Eve."
+- **Waarom nu:** op 24 december 1801 reed Richard Trevithicks stoomwagen "Puffing Devil" met passagiers Camborne Hill op in Cornwall. Precies 225 jaar geleden, op kerstavond.
+- **Kernfeiten:** de stoomwagen nam zes (History.com: zeven) passagiers mee de heuvel op, met neef Andrew Vivian aan het stuur. Drie dagen later liep hij vast na een greppel. De bemanning liet hem staan met het vuur nog aan en ging naar een herberg voor gebraden gans en drank. De ketel kookte droog, en de hele wagen brandde af. Over de rit bestaat nog altijd het Cornische volksliedje "Camborne Hill". Twist: de eerste rit en het eerste "parkeerongeluk" in één week.
+- **Bronnen:** [Wikipedia – Puffing Devil](https://en.wikipedia.org/wiki/Puffing_Devil) · [History.com – Richard Trevithick introduces his Puffing Devil](https://www.history.com/this-day-in-history/december-24/richard-trevithick-introduces-his-puffing-devil) · [History Today – Richard Trevithick's First Steam Carriage](https://www.historytoday.com/archive/richard-trevithicks-first-steam-carriage) · [Grace's Guide – Puffing Devil](https://gracesguide.co.uk/Richard_Trevithick:_Puffing_Devil)
+- **Hedgen:** licht. "First car" is discutabel (Cugnot's stoomwagen van 1769 was eerder, maar zonder passagiers); zeg "one of the first passenger rides on a road" of "the first ride with passengers". Aantal passagiers verschilt per bron (6 of 7): noem geen getal of zeg "a handful of friends". Gans en drank: "as the story goes".
+- **Beeld:** zwarte stoommachine op wielen die 's avonds een besneeuwde dorpsheuvel op puft, mannen die meerennen, warm licht uit een herberg, ketel die rood gloeit. Geen tekst of borden.
+
+### 2. Daimler en Benz: hun namen staan samen op elke Mercedes, maar ze spraken elkaar nooit 💡
+- **Hook:** "These two rivals never spoke. Now they share a badge."
+- **Waarom nu:** in 2026 bestaat Daimler-Benz 100 jaar (fusie juni 1926); het jubileumjaar loopt over twee weken af. Merkduel, en S02 (Mercedes) liep goed.
+- **Kernfeiten:** Carl Benz (Mannheim) en Gottlieb Daimler (Cannstatt bij Stuttgart) bouwden in 1886 los van elkaar de eerste auto's, op zo'n 100 km van elkaar. Ze waren concurrenten. Benz zei later: "I never spoke to Daimler in all my life"; hij had hem één keer van een afstand gezien in Berlijn. Daimler stierf in 1900. Pas in 1926, na een samenwerking vanaf 1924, fuseerden hun bedrijven tot Daimler-Benz AG, en zo kwam Mercedes-Benz op de neus.
+- **Bronnen:** [Mercedes-Benz Group – 100 years brand Mercedes-Benz](https://group.mercedes-benz.com/company/tradition/company-history/100-years-brand-mb.html) · [Biography.com – Karl Benz](https://www.biography.com/inventor/karl-benz) · [History Hit – 10 Facts About Karl Benz](https://www.historyhit.com/facts-about-karl-benz-creator-of-the-first-automobile/)
+- **Hedgen:** JA, licht. Zeg "never spoke" (Benz' eigen citaat), niet "never met": volgens Biography.com zag Benz hem wel één keer. "As Benz himself said…" is sterk én veilig.
+- **Beeld:** split-screen-duel: twee werkplaatsen, twee mannen met baard, twee driewielers/koetsen die tegelijk starten; aan het eind schuiven de twee helften in elkaar. Geen ster, geen logo's.
+
+### 3. Ski-Doo had Ski-Dog moeten heten 💡
+- **Hook:** "This snow machine's name is a typo."
+- **Waarom nu:** winter, sneeuw, wintersportseizoen begint. Grappige naamtwist in de stijl van S21 (Datsun), maar met een emotionele kern.
+- **Kernfeiten:** de Canadees Joseph-Armand Bombardier sleutelde al jong aan sneeuwvoertuigen. In januari 1934 stierf zijn zoontje aan buikvliesontsteking omdat de familie het ziekenhuis niet op tijd kon bereiken. In 1937 kreeg hij patent op zijn rupsaandrijving en bracht hij de B7 op de markt, een sneeuwbus. Eind jaren 50 maakte hij een kleine eenpersoonsversie als vervanger voor de hondenslee: de "Ski-Dog". Door een fout (een verkeerd geverfd prototype of een drukker die de naam verkeerd las) werd het "Ski-Doo", en die naam bleef. In 1959 ging hij in de verkoop.
+- **Bronnen:** [The Canadian Encyclopedia – Joseph-Armand Bombardier](https://thecanadianencyclopedia.ca/en/article/joseph-armand-bombardier) · [Wikipedia – Ski-Doo](https://en.wikipedia.org/wiki/Skidoo_snowmobiles) · [Canadian Museum of History – Bombardier patents the snowmobile](https://historymuseum.ca/blog/?p=10350) · [Parks Canada – Bombardier, National Historic Person](https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=1702)
+- **Hedgen:** JA, op twee punten. Dat de sneeuw de weg naar het ziekenhuis blokkeerde, staat niet in The Canadian Encyclopedia ("could not reach the hospital in time"); zeg alleen dat. De typo zelf: twee versies (verf of drukker), dus "a mistake turned Ski-Dog into Ski-Doo". Houd het verdriet kort en respectvol; de naam is de clou.
+- **Beeld:** besneeuwde Canadese dorpsweg, garage met kerosinelamp, rupsvoertuig dat door sneeuw ploegt, hond die naast een kleine sneeuwscooter rent. Geen merknaam op het voertuig.
+
+### 4. De eerste navigatie in een auto bestond vóór GPS, met doorzichtige kaartvellen 💡
+- **Hook:** "Your car had navigation before GPS existed."
+- **Waarom nu:** CES (6–9 januari) draait om autotech en schermen. In december 1981 (45 jaar geleden) ging de Honda Electro Gyrocator in de verkoop.
+- **Kernfeiten:** de Electro Gyrocator kwam in 1981 als optie op de Honda Accord. Geen satellieten: een gasgyroscoop voelde de richting, een sensor bij de versnellingsbak mat de afstand, en een computertje berekende de positie. Je schoof zelf een doorzichtig kaartvel voor een zwart-wit-beeldbuisje van 6 inch, en een stip liet zien waar je reed. Het kostte bijna een kwart van de prijs van de auto en verdween snel weer. In 2017 werd het een officiële IEEE Milestone.
+- **Bronnen:** [IEEE Spectrum – First map-based car navigation system debuted 14 years before GPS](https://spectrum.ieee.org/first-mapbased-car-navigation-system-debuted-14-years-before-gps) · [ETHW – Milestones: Map-Based Automotive Navigation System, 1981](https://ethw.org/Milestones%3AMap-Based_Automotive_Navigation_System%2C_1981) · [Honda – Electro Gyrocator recognized as IEEE Milestone](https://global.honda/en/newsroom/news/2017/c170302eng.html) · [Motor1 – Honda praised for its Electro Gyrocator](https://www.motor1.com/news/137950/honda-electro-gyrocator-ieee-milestone/)
+- **Hedgen:** licht. "Before GPS existed" klopt niet letterlijk (GPS-satellieten bestonden al, maar niet voor burgers); zeg "before cars could use GPS". "World's first map-based" is de IEEE-formulering; gebruik die.
+- **Beeld:** jaren-80-dashboard met groen gloeiend schermpje, hand die een doorzichtige kaart in een gleuf schuift, stip die over een stadsplattegrond kruipt, daarna een modern scherm. Generieke auto, geen logo.
+
+### 5. Henry Ford reed een wereldrecord op een bevroren meer, en hield het 15 dagen 💡
+- **Hook:** "Henry Ford risked his life on a frozen lake."
+- **Waarom nu:** 12 januari 1904 (123 jaar), vlak voor de Detroit Auto Show (14–24 jan), die op een kwartier van dat meer plaatsvindt. Winter en ijs.
+- **Kernfeiten:** Ford had zijn bedrijf net opgericht en wilde aandacht. Op het bevroren Lake St. Clair bij Detroit reed hij met de "999" (houten chassis, geen carrosserie, 18,9-liter motor) een mijl in 39,4 s: 91,37 mph (147 km/h), een wereldrecord. Zonder bril, in de kou en wind. Later schreef hij: "One life to a car was enough." Twist (duel): het record hield maar 15 dagen stand. Op 27 januari reed William K. Vanderbilt harder op het strand in Florida, in een Mercedes.
+- **Bronnen:** [History.com – Henry Ford sets speed record](https://www.history.com/this-day-in-history/january-12/henry-ford-sets-speed-record) · [Hagerty – 119 years ago, Henry Ford made history in his 999](https://hagerty.com/media/automotive-history/119-years-ago-henry-ford-made-history-in-his-999) · [The Henry Ford – Stockholders with Arrow racer on Lake St. Clair, 12 Jan 1904](https://www.thehenryford.org/collections/explore/artifact/14475) · [ClickOnDetroit – Record-breaking drive on frozen Lake St. Clair](https://www.clickondetroit.com/news/local/2026/01/12/how-a-record-breaking-drive-on-a-frozen-lake-st-clair-helped-create-ford-motor-company)
+- **Hedgen:** licht. Naam van de auto: de racer heette "999", maar The Henry Ford noemt hem ook "Arrow" (zusterauto, mogelijk omgedoopt); zeg "his race car". De vaak genoemde sintels op het ijs niet gebruiken, die heb ik niet bevestigd.
+- **Beeld:** kaal houten racegeraamte over glad ijs, scheuren in het ijs, mannen in dikke jassen, stopwatch, daarna een tweede auto op een strand die er voorbij raast.
+
+### 6. Tel de veren op het oude Bentley-logo: links en rechts zijn niet gelijk 💡
+- **Hook:** "Count the feathers. They don't match."
+- **Waarom nu:** "can't unsee"-logo-uitleg loopt goed (Virlo, ronde 7 dec), en Bentley heeft net (2025) een nieuw logo; veel mensen hebben het oude nog op de weg. Share-trigger: "Send this to someone with a Bentley poster."
+- **Kernfeiten:** het gevleugelde B-logo uit 2002 was asymmetrisch: 10 veren links, 11 rechts. Volgens de verhalen werd dat bewust gedaan om namaak te herkennen. Het logo is in 106 jaar maar vijf keer echt herontworpen en de aantallen veranderden door de jaren heen. Bij het nieuwe logo van 2025 zijn de onderste veren helemaal weggehaald.
+- **Bronnen:** [Bentley Media – Bentley's vision of the future reveals New Wings](https://www.bentleymedia.com/en/newsitem/1718) · [Motoring Research – 10 things you didn't know about Bentley](https://www.motoringresearch.com/slideshow/10-things-you-didnt-know-about-bentley) · [Jalopnik – Bentley redesigns Winged B emblem](https://www.jalopnik.com/1901684/bentley-resdesigns-winged-b-emblem/)
+- **Hedgen:** JA. De asymmetrie (10/11) is door Bentley zelf bevestigd; het "tegen namaak"-motief niet. Zeg "some say it was to spot fakes". Zeg "the 2002 logo", niet "every Bentley". Check voor het script of het nieuwe logo nog asymmetrisch is.
+- **Beeld:** grote vleugels die uitwaaieren, veren die één voor één oplichten met een teller (type "counter"), vergrootglas. Geen Bentley-logo of B in beeld; generieke vleugels.
+
+### 7. Elke Lamborghini heet naar een stier, behalve die ene 💡
+- **Hook:** "Every Lamborghini is a bull. Except one."
+- **Waarom nu:** Lamborghini/Ferrari (S01) is ons best bekeken onderwerp; dit is een directe opvolger. Supercars horen bij de autoshows in januari.
+- **Kernfeiten:** Miura, Islero, Espada, Murciélago, Diablo: namen van vechtstieren of stierenrassen (Ferruccio Lamborghini was Stier van sterrenbeeld en fan van stierengevechten). De Countach brak die traditie. Volgens ontwerper Marcello Gandini riep een lange medewerker uit Piemonte steeds "countach!", een uitroep van verbazing (zoiets als "allemachtig"). Gandini stelde het grappend voor, en het werd de naam.
+- **Bronnen:** [Motor1 – The true story behind the Lamborghini Countach name](https://www.motor1.com/news/262018/lamborghini-countach-story/) · [CAR Magazine – A load of bulls: Lamborghini names](https://carmagazine.co.uk/features/car-culture/a-load-of-bulls-a-potted-history-of-lamborghini-names) · [SlashGear – Iconic Lamborghini car names and what they mean](https://www.slashgear.com/1815444/lamborghini-car-names-meaning/)
+- **Hedgen:** licht. "Every" is te sterk (Countach, en cijfernamen als 350 GT tellen niet mee); zeg "almost every". Gandini's verhaal is zijn eigen herinnering: "according to its designer". Sterrenbeeld/fan-feit: zeg "as the story goes".
+- **Beeld:** arena met stofwolken, stier die opdoemt, wigvormige supercar (unbranded) die de stier vervangt; slot: werkplaatsman die met open mond "countach" zegt (sync op het woord).
+
+### 8. Matchbox-autootjes bestaan door een schoolregel 💡
+- **Hook:** "A school rule created the world's tiniest cars."
+- **Waarom nu:** kerstcadeautijd; speelgoedauto's liggen onder de boom. Herkenbare jeugdherinnering, sterk deelbaar ("send this to whoever still has a box of them").
+- **Kernfeiten:** in 1952 mocht de dochter van Jack Odell (Lesney Products, Londen) alleen speelgoed mee naar school nemen dat in een luciferdoosje paste. Ze nam er volgens het verhaal spinnen in mee. Odell maakte een piepkleine versie van een wals van Lesney, stopte die in een luciferdoosje en gaf hem mee. Dat werd de Matchbox-serie; miljarden autootjes later kwam Matchbox in 2019 in de National Toy Hall of Fame.
+- **Bronnen:** [The Strong National Museum of Play – Matchbox cars into the National Toy Hall of Fame](https://www.museumofplay.org/blog/matchbox-cars-cross-the-finish-line-into-the-national-toy-hall-of-fame/) · [Wikipedia – Matchbox (brand)](https://en.wikipedia.org/wiki/Matchbox_Toys) · [Hagerty – The rise and fall of Matchbox's toy-car empire](https://hagerty.com/media/?p=432001)
+- **Hedgen:** JA. Het schoolregel- en spinnenverhaal is de bekende oorsprongsversie (de museumtekst zegt "reportedly"); zeg "the story goes". Jaartal verschilt (1952 of 1953); noem geen jaar of zeg "in the early 1950s".
+- **Beeld:** Engelse schoolklas, meisje dat een luciferdoosje opent, minuscule wals rolt over een tafel, camera zoomt uit naar een zee van speelgoedautootjes onder een kerstboom. Geen merknamen op doosjes.
+
+### 9. Honda's eerste motor had een kruik als tank 💡
+- **Hook:** "Honda's first fuel tank was a hot water bottle."
+- **Waarom nu:** Tokyo Auto Salon (15–17 januari) en de winter (kruiken!). Past bij de "Toyota begon als weefgetouw"-hit (S05).
+- **Kernfeiten:** na de oorlog, in 1946, kocht Soichiro Honda afgedankte kleine motoren van het leger (voor draagbare radiogeneratoren) en bouwde ze op fietsen. Voor zijn eerste prototype pakte hij een Japanse warmwaterkruik uit zijn eigen huis en gebruikte die als benzinetank. Uit dat fietsmotortje groeide de Honda A-Type (1947), en later 's werelds grootste motorfietsmaker en een automerk.
+- **Bronnen:** [Honda – Encounter with a cast-off military surplus engine (1946)](https://global.honda/en/heritage/episodes/1946encounter.html) · [Honda – The Honda A-Type, Honda's first product on the market (1947)](https://global.honda/heritage/episodes/1947atype.html) · [ASME – Soichiro Honda](https://www.asme.org/engineering-topics/articles/automotive/soichiro-honda)
+- **Hedgen:** nee; de kruik staat in Honda's eigen archief. Zeg wel "a Japanese-style hot water bottle" (niet "a rubber one").
+- **Beeld:** verwoeste stad die weer opbouwt, werkplaats, metalen kruik die op een fiets wordt gebonden, fiets die wegpuft door een Japanse straat. Geen logo's.
+
+### 10. Ferrari zei op het laatste moment nee tegen Ford, en Ford nam wraak 💡
+- **Hook:** "Ferrari said no to Ford. Ford never forgot."
+- **Waarom nu:** merkduel (learnings: duels trekken kijkers) en het jubileumjaar van Le Mans '66 (60 jaar) loopt af; Ferrari blijft groot nieuws in de racerij. Evergreen, dus ook goed voor januari.
+- **Kernfeiten:** in 1963 onderhandelde Ford lang over de overname van Ferrari. Op het laatste moment blies Enzo Ferrari de deal af (volgens de meeste verhalen omdat hij de controle over zijn raceteam wilde houden). Ford ging daarna de strijd aan op Le Mans, waar Ferrari jaren had gedomineerd. In 1966 eindigden drie Fords als 1, 2 en 3; geen enkele Ferrari haalde de finish.
+- **Bronnen:** [24h Le Mans – Ferrari and Ford, sparring partners at Le Mans](https://www.24h-lemans.com/en/news/ferrari-and-ford-sparring-partners-at-the-24-hours-of-le-mans-23662) · [Motor Sport Magazine – Ford v Ferrari: the real story of Le Mans '66](https://www.motorsportmagazine.com/articles/opinions/ford-vs-ferrari-real-story-le-mans-66-and-ken-miles) · [The Henry Ford – Ford celebrates 50th anniversary of Le Mans sweep](https://www.thehenryford.org/collections/explore/articles/ford-celebrates-50th-anniversary-of-le-mans-sweep) · [Goodwood – Le Mans 66: the story of Ford's triumph](https://www.goodwood.com/grr/race/historic/le-mans-66-the-story-of-fords-legendary-triumph/)
+- **Hedgen:** JA, voor de motieven. Dat Henry Ford II uit persoonlijke wraak handelde en de beledigende woorden van Enzo zijn vooral verhalen (en Hollywood, film "Ford v Ferrari"); zeg "the story goes". Feitelijk: deal geklapt, Ford 1-2-3 in 1966. Let op: niet te veel lijken op de film; geen acteurs of filmbeelden.
+- **Beeld:** duel-format: kantoor met contract dat verscheurd wordt, rood tegen blauw (unbranded), nachtelijke racebaan met koplampen, drie auto's die naast elkaar finishen. Geen logo's of nummers van echte auto's.
+
+---
+
 ## 7 december 2026 (avondronde) – 10 extra ideeën voor half december tot eind januari
 
 Uitgangspunten (docs/learnings.md, 7 dec): de eerste seconde beslist, dus beweging en een grote hooktekst vanaf frame 0; liefst 30–45 s en altijd onder 55 s; een share-trigger in de eerste 5 s en een vraag in het bijschrift; merkduels en verrassende twists werken. Idee 1 en 5 zijn als duel te framen (Mercedes tegen de rest, Mini tegen Citroën).
