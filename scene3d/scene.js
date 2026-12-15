@@ -65,9 +65,9 @@ const cloudTex = canvasTex(512, 256, (g, w, h) => {
   }
 });
 for (let i = 0; i < 46; i++) {
-  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: cloudTex, transparent: true, depthWrite: false, opacity: 0.85, fog: true }));
-  const a = -Math.PI / 2 + (rnd() - 0.5) * 2.6, d = 160 + 260 * rnd();
-  s.position.set(Math.cos(a) * d, 22 + 70 * rnd(), Math.sin(a) * d);
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: cloudTex, transparent: true, depthWrite: false, opacity: 0.7, fog: false }));
+  const a = -Math.PI / 2 + (rnd() - 0.5) * 2.6, d = 300 + 400 * rnd();
+  s.position.set(Math.cos(a) * d, 45 + 120 * rnd(), Math.sin(a) * d);
   const sc = 60 + 90 * rnd(); s.scale.set(sc, sc / 2, 1);
   scene.add(s);
 }
@@ -115,7 +115,10 @@ const plane = new THREE.Group(); plane.position.y = 1.66; scene.add(plane);
 {
   const prof = [[0.04, -4.3], [0.22, -3.9], [0.42, -2.6], [0.66, -0.9], [0.8, 0.6], [0.84, 1.6], [0.84, 1.95], [0, 1.95]].map(([r, y]) => new THREE.Vector2(r, y));
   const fus = mesh(new THREE.LatheGeometry(prof, 64), M.paint); fus.rotation.x = Math.PI / 2; plane.add(fus);
-  const cowl = mesh(new THREE.CylinderGeometry(0.88, 0.86, 0.55, 64), M.silver, 0, 0, 2.1); cowl.rotation.x = Math.PI / 2; plane.add(cowl);
+  const cowl = mesh(new THREE.CylinderGeometry(0.9, 0.86, 0.6, 64, 1, true), M.silver, 0, 0, 2.15); cowl.rotation.x = Math.PI / 2; cowl.material = M.silver.clone(); cowl.material.side = THREE.DoubleSide; plane.add(cowl);
+  plane.add(mesh(new THREE.TorusGeometry(0.89, 0.05, 16, 96), M.chrome, 0, 0, 2.45));
+  plane.add(mesh(new THREE.CircleGeometry(0.86, 64), M.dark, 0, 0, 1.9));
+  for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2, c = mesh(new THREE.CylinderGeometry(0.1, 0.12, 0.62, 16), M.dark, Math.cos(a) * 0.5, Math.sin(a) * 0.5, 2.12); c.rotation.z = a - Math.PI / 2; plane.add(c); }
   for (let i = 0; i < 7; i++) { // radial engine cylinders
     const a = i / 7 * Math.PI * 2, c = mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.42, 16), M.dark, Math.cos(a) * 0.95, Math.sin(a) * 0.95, 2.05);
     c.rotation.z = a - Math.PI / 2; plane.add(c);
@@ -179,9 +182,9 @@ const flagTex = canvasTex(1600, 1100, (g, w, h) => {  // Bavarian lozenges (diam
     g.beginPath(); g.moveTo(cx, cy - v / 2); g.lineTo(cx + s / 2, cy); g.lineTo(cx, cy + v / 2); g.lineTo(cx - s / 2, cy); g.closePath(); g.fill();
   }
 });
-const flagGeo = new THREE.PlaneGeometry(12, 8, 80, 50); flagGeo.translate(6, 0, 0);
+const flagGeo = new THREE.PlaneGeometry(13, 11, 80, 60); flagGeo.translate(6.5, 0, 0);
 const flagBase = flagGeo.attributes.position.array.slice();
-const flag = mesh(flagGeo, new THREE.MeshStandardMaterial({ map: flagTex, roughness: 0.85, side: THREE.DoubleSide }), -6, 0.6, -4.5);
+const flag = mesh(flagGeo, new THREE.MeshStandardMaterial({ map: flagTex, roughness: 0.85, side: THREE.DoubleSide }), -6.5, 0.2, -4.5);
 studio.add(flag);
 const key2 = new THREE.SpotLight('#ffffff', 260, 40, 0.6, 0.5, 2); key2.position.set(BADGE.x + 3, BADGE.y + 6, BADGE.z + 9);
 key2.target.position.copy(BADGE); scene.add(key2, key2.target);
@@ -227,7 +230,7 @@ function update(t) {
     const unfurl = easeInOut((t - 5.45) / 0.9);
     flag.scale.set(Math.max(0.001, unfurl), 1, 1);
     const p = flagGeo.attributes.position.array;
-    for (let i = 0; i < p.length; i += 3) { const x = flagBase[i], y = flagBase[i + 1]; p[i + 2] = flagBase[i + 2] + Math.sin(x * 0.9 - t * 3.2 + y * 0.25) * 0.32 * (x / 12) + Math.sin(x * 2.1 - t * 5) * 0.05; }
+    for (let i = 0; i < p.length; i += 3) { const x = flagBase[i], y = flagBase[i + 1]; p[i + 2] = flagBase[i + 2] + Math.sin(x * 0.9 - t * 3.2 + y * 0.25) * 0.32 * (x / 13) + Math.sin(x * 2.1 - t * 5) * 0.05; }
     flagGeo.attributes.position.needsUpdate = true; flagGeo.computeVertexNormals();
     const sp = sparkGeo.attributes.position.array; for (let i = 0; i < NS; i++) sp[i * 3 + 1] = ((sparkBase[i * 3 + 1] + t * 0.6 + 11) % 22) - 11;
     sparkGeo.attributes.position.needsUpdate = true;
