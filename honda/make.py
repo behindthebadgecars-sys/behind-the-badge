@@ -62,12 +62,34 @@ def clip_path(sh):
     return os.path.join(OUT, f"clip_{sh['id']}_{hsh(sh['veo'], frames[sh['id']][1], sh['dur'])}.mp4")
 
 
+_hist = None
+def recover(sh):
+    """Find an earlier successful Veo request with the same frame + prompt (paid already) and reuse its output."""
+    global _hist
+    if _hist is None:
+        _hist = []
+        try:
+            u = "https://api.fal.ai/v1/models/requests/by-endpoint?endpoint_id=fal-ai/veo3.1/fast/image-to-video&expand=payloads&status=success&limit=100&start=" + time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - 3 * 86400))
+            req = urllib.request.Request(u, headers={"Authorization": f"Key {os.environ['FAL_KEY']}"})
+            with urllib.request.urlopen(req, timeout=60) as r: _hist = json.load(r).get("items", [])
+            print("fal history:", len(_hist), "requests")
+        except Exception as e:
+            print("history unavailable", e)
+    for it in _hist:
+        ji, jo = it.get("json_input") or {}, it.get("json_output") or {}
+        if ji.get("image_url") == frames[sh["id"]][1] and ji.get("prompt") == sh["veo"] and (jo.get("video") or {}).get("url"):
+            return jo["video"]["url"]
+    return None
+
+
 if "clips" in STAGE:
     want = STAGE[STAGE.index("clips") + 1].split(",")
     for sh in spec["shots"]:
         if want != ["all"] and sh["id"] not in want: continue
         p = clip_path(sh)
         if os.path.exists(p): print("clip cached", sh["id"]); continue
+        old = recover(sh)
+        if old: urllib.request.urlretrieve(old, p); print("clip recovered (no cost)", sh["id"]); continue
         pay(f"veo {sh['id']} {sh['dur']}s", 0.15 * sh["dur"])
         res = fal("fal-ai/veo3.1/fast/image-to-video", {"prompt": sh["veo"], "image_url": frames[sh["id"]][1], "duration": f"{sh['dur']}s",
                                                          "aspect_ratio": "9:16", "resolution": "1080p", "generate_audio": True})
@@ -123,9 +145,14 @@ for sh in spec["shots"]:
             from faster_whisper import WhisperModel
             m = WhisperModel("small.en", device="cpu", compute_type="int8")
             segs, _ = m.transcribe(n, word_timestamps=True, vad_filter=True)
-            for sg in segs:
-                for w in sg.words: cap_words.append([w.word.strip(), t + w.start, t + w.end, "dlg"])
-            print("DIALOGUE", sh["id"], " ".join(w[0] for w in cap_words if w[3] == "dlg" and w[1] >= t))
+            ws = [w for sg in segs for w in sg.words]
+            print("WHISPER", sh["id"], " ".join(w.word for w in ws))
+            lines = sh.get("lines") or []
+            if ws and lines:
+                a0, a1 = ws[0].start, ws[-1].end
+                toks = [x for ln in lines for x in ln.split()]
+                step = (a1 - a0) / max(1, len(toks))
+                for k, x in enumerate(toks): cap_words.append([x, t + a0 + k * step, t + a0 + (k + 1) * step - 0.02, "dlg"])
         except Exception as e: print("whisper failed", e)
     t += d
 # end card: last frame of the final shot, darkened, slow zoom
@@ -197,6 +224,6 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(ev) + "\n")
 final = os.path.join(OUT, "honda_rejected.mp4")
 run("ffmpeg", "-y", "-loglevel", "error", "-i", cat, "-i", mix, "-map", "0:v", "-map", "1:a",
-    "-vf", f"subtitles={ass}:fontsdir={os.path.join(ROOT, 'fonts')}", "-c:v", "libx264", "-crf", "18", "-preset", "slow",
+    "-vf", f"subtitles={ass}:fontsdir={os.path.join(ROOT, 'fonts')}", "-c:v", "libx264", "-crf", "20", "-preset", "slow", "-maxrate", "9M", "-bufsize", "18M",
     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final)
 print("FINAL", final, f"{dur_of(final):.1f}s", "spend", spend["total"])

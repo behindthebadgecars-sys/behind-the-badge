@@ -7,43 +7,128 @@
     "keyart": "05_keyart_bicycle"
   },
   "sheets": [
-    {"name": "soichiro", "refs": ["keyart"], "aspect": "16:9",
-     "prompt": "Character turnaround sheet of ONLY the man from the reference image (Japanese mechanic with round wire-rim glasses, short messy black hair, oil-stained blue work overalls), but about 30 years old, shown three times side by side on a plain warm-grey studio background: front view, three-quarter view, side view. Same face, same glasses, same overalls. Determined eyes, a stubborn half-grin, grease on his cheek."}
+    {
+      "name": "soichiro",
+      "refs": [
+        "keyart"
+      ],
+      "aspect": "16:9",
+      "prompt": "Character turnaround sheet of ONLY the man from the reference image (Japanese mechanic with round wire-rim glasses, short messy black hair, oil-stained blue work overalls), but about 30 years old, shown three times side by side on a plain warm-grey studio background: front view, three-quarter view, side view. Same face, same glasses, same overalls. Determined eyes, a stubborn half-grin, grease on his cheek."
+    }
   ],
   "shots": [
-    {"id": "S1", "dur": 6, "refs": ["inspector", "soichiro"],
-     "frame": "Inside a 1930s Japanese car factory inspection room in cool blue light. In the foreground left, the stern inspector from the reference stands behind a long wooden table, holding one small metal piston ring and looking down at it with cold disappointment. Across the table on the right, the young mechanic from the reference (round glasses, oil-stained blue overalls) stares at him, tense and hopeful. A wooden crate full of metal rings sits on the table between them.",
-     "veo": "The inspector drops the piston ring into the wooden crate with a metallic clink and slides the crate back across the table to the mechanic. The inspector says coldly: \"Forty-seven out of fifty... useless.\" The mechanic's hopeful face falls. Slow push-in. Only the inspector speaks, in English. Sound: metal clink, low factory hum. No music."},
-    {"id": "S2", "dur": 6, "refs": ["soichiro"],
-     "frame": "Outside a 1930s factory gate at dusk in light rain. The young mechanic from the reference (round glasses, oil-stained blue overalls, wet messy hair) walks away alone carrying a wooden crate of rejected metal rings, shoulders down but jaw clenched. Puddles reflect warm gate lamps.",
-     "veo": "He stops, looks back over his shoulder at the factory with burning determination, then turns and walks on into the rain. Camera slowly tracks beside him. Sound: rain, puddle splashes, a distant factory whistle. No dialogue, no voices, no music.",
-     "vo": "Toyota had just rejected him. They had no idea who he would become.", "vo_at": 0.3},
-    {"id": "S3", "dur": 8, "refs": ["soichiro"],
-     "frame": "A night class in a 1930s Japanese technical school lit by warm hanging lamps: rows of wooden desks with young students in school uniforms. In the front row sits the mechanic from the reference, clearly older than everyone, still in his oil-stained blue overalls, writing notes intensely, a metal piston ring on his desk.",
-     "veo": "He writes fast, then looks up at the blackboard and nods to himself; two students glance at him curiously and whisper. Gentle dolly-in. Sound: chalk tapping on a blackboard, pencils scratching. No intelligible dialogue, no music.",
-     "vo": "He had no diploma. So at thirty... he went back to school. At night.", "vo_at": 0.4},
-    {"id": "S4", "dur": 6, "refs": ["soichiro"],
-     "frame": "A small 1930s Japanese workshop in bright morning sun. The mechanic from the reference holds up a sheet of paper (no readable writing) and grins widely; behind him two workers cheer; shelves full of shiny metal piston rings glint in the light.",
-     "veo": "He laughs and pumps his fist; a worker slaps him on the back; sunlight flares. Quick push-in. Sound: cheering and laughter, no words. No music.",
-     "vo": "Two years later... Toyota placed the order.", "vo_at": 0.3},
-    {"id": "S5", "dur": 8, "refs": ["soichiro", "sachi"],
-     "frame": "The smoking ruins of a destroyed wooden factory in 1945 under a grey overcast sky: broken beams, twisted machines, ash in the air. The mechanic from the reference (now about 38, same round glasses, dusty overalls) stands in the rubble; beside him his wife from the reference holds his arm. Both stare silently at what is left.",
-     "veo": "Slow push-in on their faces; dust drifts past; a charred beam creaks and falls in the background; she squeezes his hand and he closes his eyes. Sound: wind, creaking wood, a distant low rumble. No dialogue, no music.",
-     "vo": "Then the war destroyed his factory... and an earthquake took the next one.", "vo_at": 0.4},
-    {"id": "S6", "dur": 8, "refs": ["soichiro", "inspector"],
-     "frame": "A plain 1945 Japanese office. The mechanic from the reference (about 38, round glasses, worn suit jacket over his work shirt) shakes hands across a desk with the stern inspector from the reference, who is now older with grey hair and looks slightly smug. A document lies on the desk with no readable writing.",
-     "veo": "They shake hands; the mechanic gives a tight, knowing smile while the inspector nods. Camera slowly arcs around them. Sound: quiet room tone, a clock ticking. No dialogue, no music.",
-     "vo": "So he sold what was left... to Toyota. The same company that rejected him.", "vo_at": 0.3},
-    {"id": "S7", "dur": 8, "refs": ["soichiro", "sachi"],
-     "frame": "A small wooden shed workshop in 1946, warm afternoon light through the doorway. A black bicycle with a small army-surplus engine clamped to its frame stands in the middle. The mechanic from the reference (about 40, round glasses, oil-stained overalls) proudly presents it with both hands; his wife from the reference stands with hands on her hips and one raised eyebrow.",
-     "veo": "She looks at the bicycle, then at him, and says in English, amused and doubtful: \"You want ME to ride that?\" He grins and answers: \"Trust me.\" Natural lip-synced dialogue between the two. Sound: workshop ambience, a bird outside. No music.",
-     "vo": null},
-    {"id": "S8", "dur": 8, "refs": ["keyart", "soichiro", "sachi"],
-     "frame": "Same scene as the key-art reference: in 1946 post-war Japan the wife rides the bicycle with the small engine down a dusty street of patched wooden houses, laughing, a puff of exhaust behind her; the mechanic runs beside her waving; neighbours stare in amazement. Golden late-afternoon sun.",
-     "veo": "She rides past laughing as the little engine putters loudly; neighbours point, gasp and start clapping; he runs alongside cheering, then stops, out of breath, and smiles at the camera. Tracking shot. Sound: a small two-stroke engine going bata-bata, laughter, applause. No words, no music.",
-     "vo": "Everyone wanted one. So he put his own name on it... Honda.", "vo_at": 0.6}
+    {
+      "id": "S1",
+      "dur": 6,
+      "refs": [
+        "inspector",
+        "soichiro"
+      ],
+      "frame": "Inside a 1930s Japanese car factory inspection room in cool blue light. In the foreground left, the stern inspector from the reference stands behind a long wooden table, holding one small metal piston ring and looking down at it with cold disappointment. Across the table on the right, the young mechanic from the reference (round glasses, oil-stained blue overalls) stares at him, tense and hopeful. A wooden crate full of metal rings sits on the table between them.",
+      "veo": "The inspector drops the piston ring into the wooden crate with a metallic clink and slides the crate back across the table to the mechanic. The inspector says coldly: \"Forty-seven out of fifty... useless.\" The mechanic's hopeful face falls. Slow push-in. Only the inspector speaks, in English. Sound: metal clink, low factory hum. No music.",
+      "lines": [
+        "Forty-seven out of fifty...",
+        "Useless."
+      ]
+    },
+    {
+      "id": "S2",
+      "dur": 6,
+      "refs": [
+        "soichiro"
+      ],
+      "frame": "Outside a 1930s factory gate at dusk in light rain. The young mechanic from the reference (round glasses, oil-stained blue overalls, wet messy hair) walks away alone carrying a wooden crate of rejected metal rings, shoulders down but jaw clenched. Puddles reflect warm gate lamps.",
+      "veo": "He stops, looks back over his shoulder at the factory with burning determination, then turns and walks on into the rain. Camera slowly tracks beside him. Sound: rain, puddle splashes, a distant factory whistle. No dialogue, no voices, no music.",
+      "vo": "Toyota had just rejected him. They had no idea who he would become.",
+      "vo_at": 0.3
+    },
+    {
+      "id": "S3",
+      "dur": 8,
+      "refs": [
+        "soichiro"
+      ],
+      "frame": "A night class in a 1930s Japanese technical school lit by warm hanging lamps: rows of wooden desks with young students in school uniforms. In the front row sits the mechanic from the reference, clearly older than everyone, still in his oil-stained blue overalls, writing notes intensely, a metal piston ring on his desk.",
+      "veo": "He writes fast, then looks up at the blackboard and nods to himself; two students glance at him curiously and whisper. Gentle dolly-in. Sound: chalk tapping on a blackboard, pencils scratching. No intelligible dialogue, no music.",
+      "vo": "He had no diploma. So at thirty... he went back to school. At night.",
+      "vo_at": 0.4
+    },
+    {
+      "id": "S4",
+      "dur": 6,
+      "refs": [
+        "soichiro"
+      ],
+      "frame": "A small 1930s Japanese workshop in bright morning sun. The mechanic from the reference holds up a sheet of paper (no readable writing) and grins widely; behind him two workers cheer; shelves full of shiny metal piston rings glint in the light.",
+      "veo": "He laughs and pumps his fist; a worker slaps him on the back; sunlight flares. Quick push-in. Sound: cheering and laughter, no words. No music.",
+      "vo": "Two years later... Toyota placed the order.",
+      "vo_at": 0.3
+    },
+    {
+      "id": "S5",
+      "dur": 8,
+      "refs": [
+        "soichiro",
+        "sachi"
+      ],
+      "frame": "The smoking ruins of a destroyed wooden factory in 1945 under a grey overcast sky: broken beams, twisted machines, ash in the air. The mechanic from the reference (now about 38, same round glasses, dusty overalls) stands in the rubble; beside him his wife from the reference holds his arm. Both stare silently at what is left.",
+      "veo": "Slow push-in on their faces; dust drifts past; a charred beam creaks and falls in the background; she squeezes his hand and he closes his eyes. Sound: wind, creaking wood, a distant low rumble. No dialogue, no music.",
+      "vo": "Then the war destroyed his factory... and an earthquake took the next one.",
+      "vo_at": 0.4
+    },
+    {
+      "id": "S6",
+      "dur": 8,
+      "refs": [
+        "soichiro",
+        "inspector"
+      ],
+      "frame": "A plain 1945 Japanese office. The mechanic from the reference (about 38, round glasses, worn suit jacket over his work shirt) shakes hands across a desk with the stern inspector from the reference, who is now older with grey hair and looks slightly smug. A document lies on the desk with no readable writing.",
+      "veo": "They shake hands; the mechanic gives a tight, knowing smile while the inspector nods. Camera slowly arcs around them. Sound: quiet room tone, a clock ticking. No dialogue, no music.",
+      "vo": "So he sold what was left... to Toyota. The same company that rejected him.",
+      "vo_at": 0.3
+    },
+    {
+      "id": "S7",
+      "dur": 8,
+      "refs": [
+        "soichiro",
+        "sachi"
+      ],
+      "frame": "A small wooden shed workshop in 1946, warm afternoon light through the doorway. A black bicycle with a small army-surplus engine clamped to its frame stands in the middle. The mechanic from the reference (about 40, round glasses, oil-stained overalls) proudly presents it with both hands; his wife from the reference stands with hands on her hips and one raised eyebrow.",
+      "veo": "She looks at the bicycle, then at him, and says in English, amused and doubtful: \"You want ME to ride that?\" He grins and answers: \"Trust me.\" Natural lip-synced dialogue between the two. Sound: workshop ambience, a bird outside. No music.",
+      "vo": null,
+      "lines": [
+        "You want ME to ride that?",
+        "Trust me."
+      ]
+    },
+    {
+      "id": "S8",
+      "dur": 8,
+      "refs": [
+        "keyart",
+        "soichiro",
+        "sachi"
+      ],
+      "frame": "Same scene as the key-art reference: in 1946 post-war Japan the wife rides the bicycle with the small engine down a dusty street of patched wooden houses, laughing, a puff of exhaust behind her; the mechanic runs beside her waving; neighbours stare in amazement. Golden late-afternoon sun.",
+      "veo": "She rides past laughing as the little engine putters loudly; neighbours point, gasp and start clapping; he runs alongside cheering, then stops, out of breath, and smiles at the camera. Tracking shot. Sound: a small two-stroke engine going bata-bata, laughter, applause. No words, no music.",
+      "vo": "Everyone wanted one. So he put his own name on it... Honda.",
+      "vo_at": 0.6
+    }
   ],
-  "end": {"dur": 4.8, "vo": "Soichiro Honda once said: success is ninety-nine percent failure.",
-          "lines": ["SUCCESS IS 99%", "FAILURE.", "— Soichiro Honda"], "cta": "FOLLOW FOR PART 2"},
-  "hook": ["TOYOTA REJECTED HIM.", "BIG MISTAKE."]
+  "end": {
+    "dur": 4.8,
+    "vo": "Soichiro Honda once said: success is ninety-nine percent failure.",
+    "lines": [
+      "SUCCESS IS 99%",
+      "FAILURE.",
+      "— Soichiro Honda"
+    ],
+    "cta": "FOLLOW FOR PART 2"
+  },
+  "hook": [
+    "TOYOTA REJECTED HIM.",
+    "BIG MISTAKE."
+  ]
 }

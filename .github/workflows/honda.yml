@@ -36,7 +36,7 @@ jobs:
         env:
           FAL_KEY: ${{ secrets.FAL_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          SPEND_LIMIT: "12"
+          SPEND_LIMIT: "1.7"
         run: python honda/make.py
       - name: Publish to honda-out branch
         if: always()
