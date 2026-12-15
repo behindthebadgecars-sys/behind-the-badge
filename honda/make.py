@@ -125,6 +125,7 @@ for sh in spec["shots"]:
             segs, _ = m.transcribe(n, word_timestamps=True, vad_filter=True)
             for sg in segs:
                 for w in sg.words: cap_words.append([w.word.strip(), t + w.start, t + w.end, "dlg"])
+            print("DIALOGUE", sh["id"], " ".join(w[0] for w in cap_words if w[3] == "dlg" and w[1] >= t))
         except Exception as e: print("whisper failed", e)
     t += d
 # end card: last frame of the final shot, darkened, slow zoom
