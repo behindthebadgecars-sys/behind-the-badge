@@ -2,15 +2,31 @@
   "model": "fal-ai/nano-banana-2",
   "style": "Stylized 3D animated feature-film look: expressive cartoon proportions, big soulful eyes, soft subsurface skin, detailed fabric and grease textures, cinematic soft lighting with warm rim light, shallow depth of field, rich color grading. No text, no letters, no logos anywhere in the image.",
   "images": [
-    {"name": "01_soichiro_sheet", "aspect": "16:9",
-     "prompt": "Character turnaround sheet of one character shown three times side by side on a plain warm-grey studio background: front view, three-quarter view, side view. The character: a Japanese mechanic around 30 years old in the late 1930s, slim and wiry, short messy black hair, round wire-rim glasses, a stubborn grin and intense determined eyes, oil-stained blue cotton work overalls with rolled-up sleeves, grease on his cheek and hands, a rag in his back pocket."},
-    {"name": "02_soichiro_workshop", "aspect": "9:16",
-     "prompt": "The same mechanic (Japanese man about 30, round wire-rim glasses, short messy black hair, oil-stained blue overalls) alone in a cramped 1930s Japanese workshop late at night, lit by one bare hanging light bulb, holding up a small metal piston ring to the light and staring at it with tired, obsessed eyes. Workbench full of tools, metal shavings, a small furnace glowing orange in the background."},
-    {"name": "03_sachi_sheet", "aspect": "16:9",
-     "prompt": "Character turnaround sheet of one character shown three times side by side on a plain warm-grey studio background: front view, three-quarter view, side view. The character: a Japanese woman around 30 years old in the mid-1940s, kind and brave, warm smile with a hint of mischief, black hair tied back in a simple low bun, wearing a plain indigo work blouse and loose patterned monpe trousers, sleeves rolled up."},
-    {"name": "04_inspector", "aspect": "9:16",
-     "prompt": "A stern factory quality inspector in a 1930s Japanese car factory: middle-aged man in a dark suit and tie, thin moustache, glasses pushed up on his forehead, holding a small metal piston ring between two fingers and looking down at it with cold disappointment. Behind him a long inspection table with rows of rejected metal rings. Cool blue factory light."},
-    {"name": "05_keyart_bicycle", "aspect": "9:16",
-     "prompt": "Key art: in 1946 post-war Japan, a smiling Japanese woman about 30 (black hair in a low bun, indigo work blouse, patterned monpe trousers) rides a bicycle with a small noisy engine clamped to its frame, a puff of exhaust smoke behind it, down a dusty street of patched-up wooden houses. Running beside her, laughing and waving, a Japanese man about 40 with round wire-rim glasses and oil-stained overalls. Neighbours stop and stare in amazement. Golden late-afternoon sun."}
-  ]
+    {
+      "name": "01_soichiro_sheet",
+      "aspect": "16:9",
+      "prompt": "Character turnaround sheet of one character shown three times side by side on a plain warm-grey studio background: front view, three-quarter view, side view. The character: a Japanese mechanic around 30 years old in the late 1930s, slim and wiry, short messy black hair, round wire-rim glasses, a stubborn grin and intense determined eyes, oil-stained blue cotton work overalls with rolled-up sleeves, grease on his cheek and hands, a rag in his back pocket."
+    },
+    {
+      "name": "02_soichiro_workshop",
+      "aspect": "9:16",
+      "prompt": "The same mechanic (Japanese man about 30, round wire-rim glasses, short messy black hair, oil-stained blue overalls) alone in a cramped 1930s Japanese workshop late at night, lit by one bare hanging light bulb, holding up a small metal piston ring to the light and staring at it with tired, obsessed eyes. Workbench full of tools, metal shavings, a small furnace glowing orange in the background."
+    },
+    {
+      "name": "03_sachi_sheet",
+      "aspect": "16:9",
+      "prompt": "Character turnaround sheet of one character shown three times side by side on a plain warm-grey studio background: front view, three-quarter view, side view. The character: a Japanese woman around 30 years old in the mid-1940s, kind and brave, warm smile with a hint of mischief, black hair tied back in a simple low bun, wearing a plain indigo work blouse and loose patterned monpe trousers, sleeves rolled up."
+    },
+    {
+      "name": "04_inspector",
+      "aspect": "9:16",
+      "prompt": "A stern factory quality inspector in a 1930s Japanese car factory: middle-aged man in a dark suit and tie, thin moustache, glasses pushed up on his forehead, holding a small metal piston ring between two fingers and looking down at it with cold disappointment. Behind him a long inspection table with rows of rejected metal rings. Cool blue factory light."
+    },
+    {
+      "name": "05_keyart_bicycle",
+      "aspect": "9:16",
+      "prompt": "Key art: in 1946 post-war Japan, a smiling Japanese woman about 30 (black hair in a low bun, indigo work blouse, patterned monpe trousers) rides a bicycle with a small noisy engine clamped to its frame, a puff of exhaust smoke behind it, down a dusty street of patched-up wooden houses. Running beside her, laughing and waving, a Japanese man about 40 with round wire-rim glasses and oil-stained overalls. Neighbours stop and stare in amazement. Golden late-afternoon sun."
+    }
+  ],
+  "run": 2
 }
