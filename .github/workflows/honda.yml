@@ -1,0 +1,49 @@
+name: Honda pilot
+
+on:
+  push:
+    branches: [main]
+    paths: ["honda/**", ".github/workflows/honda.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: honda
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Tools
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          if grep -q final honda/STAGE; then pip install faster-whisper; fi
+      - name: Restore earlier outputs (nothing paid is made twice)
+        run: |
+          mkdir -p charsheet/out honda/out
+          git fetch --depth 1 origin +charsheet-out:refs/remotes/origin/charsheet-out && git archive origin/charsheet-out | tar -x -C charsheet/out
+          if git fetch --depth 1 origin +honda-out:refs/remotes/origin/honda-out; then git archive origin/honda-out | tar -x -C honda/out; fi
+          ls honda/out
+      - name: Make
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SPEND_LIMIT: "12"
+        run: python honda/make.py
+      - name: Publish to honda-out branch
+        if: always()
+        run: |
+          cd honda/out && rm -rf work
+          git init -q -b honda-out
+          git config user.name "Behind The Badge bot"
+          git config user.email "behindthebadgecars@gmail.com"
+          git add -A && git commit -q -m "honda ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" honda-out
