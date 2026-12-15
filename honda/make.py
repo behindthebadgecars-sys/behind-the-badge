@@ -103,11 +103,11 @@ EL_VOICE = "nPczCjzI2devNBz1zQrb"
 
 
 def speak(text):
-    key = hsh(text, EL_VOICE, "v3b")
+    key = hsh(text, EL_VOICE, "v4tags")
     wav, js = os.path.join(OUT, f"vo_{key}.wav"), os.path.join(OUT, f"vo_{key}.json")
     if os.path.exists(js): return wav, json.load(open(js))
-    for model in ("eleven_v3", "eleven_multilingual_v2"):
-        body = {"text": text, "model_id": model, "voice_settings": {"stability": 0.5 if model == "eleven_v3" else 0.35, "similarity_boost": 0.8, "style": 0.45, "speed": 1.05}}
+    for model in ("eleven_v4", "eleven_v3"):
+        body = {"text": text, "model_id": model, "voice_settings": {"stability": 0.0, "similarity_boost": 0.8, "style": 0.6, "speed": 1.05}}
         try:
             req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{EL_VOICE}/with-timestamps?output_format=mp3_44100_128",
                                          data=json.dumps(body).encode(), headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
@@ -116,8 +116,12 @@ def speak(text):
             print("EL", model, e, e.read()[:300])
     mp3 = wav[:-4] + ".mp3"; open(mp3, "wb").write(base64.b64decode(res["audio_base64"]))
     run("ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ac", "2", "-ar", "48000", wav)
-    al = res["alignment"]; words, cur, st = [], "", None
+    al = res["alignment"]; words, cur, st, depth = [], "", None, 0
+    print("VO", model, text[:40])
     for c, t0, t1 in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if c == "[": depth += 1; continue
+        if c == "]": depth -= 1; continue
+        if depth: continue
         if c.isspace():
             if cur: words.append([cur, st, last]); cur = ""
         else:
@@ -140,6 +144,7 @@ for sh in spec["shots"]:
     if sh.get("vo"):
         wav, words = speak(sh["vo"]); at = t + sh.get("vo_at", 0.3)
         vo_items.append((wav, at)); cap_words += [[w, at + a, at + b, "vo"] for w, a, b in words]
+        print("VO-LEN", sh["id"], round(dur_of(wav), 2), "of", round(d - sh.get("vo_at", 0.3), 2))
     else:  # dialogue shot: transcribe the Veo audio for captions
         try:
             from faster_whisper import WhisperModel

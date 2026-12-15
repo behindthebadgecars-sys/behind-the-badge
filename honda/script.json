@@ -39,7 +39,7 @@
       ],
       "frame": "Outside a 1930s factory gate at dusk in light rain. The young mechanic from the reference (round glasses, oil-stained blue overalls, wet messy hair) walks away alone carrying a wooden crate of rejected metal rings, shoulders down but jaw clenched. Puddles reflect warm gate lamps.",
       "veo": "He stops, looks back over his shoulder at the factory with burning determination, then turns and walks on into the rain. Camera slowly tracks beside him. Sound: rain, puddle splashes, a distant factory whistle. No dialogue, no voices, no music.",
-      "vo": "Toyota had just rejected him. They had no idea who he would become.",
+      "vo": "[serious] Toyota had just rejected him. [low, intense] They had no idea... who he would become.",
       "vo_at": 0.3
     },
     {
@@ -50,7 +50,7 @@
       ],
       "frame": "A night class in a 1930s Japanese technical school lit by warm hanging lamps: rows of wooden desks with young students in school uniforms. In the front row sits the mechanic from the reference, clearly older than everyone, still in his oil-stained blue overalls, writing notes intensely, a metal piston ring on his desk.",
       "veo": "He writes fast, then looks up at the blackboard and nods to himself; two students glance at him curiously and whisper. Gentle dolly-in. Sound: chalk tapping on a blackboard, pencils scratching. No intelligible dialogue, no music.",
-      "vo": "He had no diploma. So at thirty... he went back to school. At night.",
+      "vo": "[thoughtful] He had no diploma. [determined] So at thirty... he went back to school. [softly] At night.",
       "vo_at": 0.4
     },
     {
@@ -61,7 +61,7 @@
       ],
       "frame": "A small 1930s Japanese workshop in bright morning sun. The mechanic from the reference holds up a sheet of paper (no readable writing) and grins widely; behind him two workers cheer; shelves full of shiny metal piston rings glint in the light.",
       "veo": "He laughs and pumps his fist; a worker slaps him on the back; sunlight flares. Quick push-in. Sound: cheering and laughter, no words. No music.",
-      "vo": "Two years later... Toyota placed the order.",
+      "vo": "[building excitement] Two years later... [triumphant] Toyota placed the order!",
       "vo_at": 0.3
     },
     {
@@ -73,7 +73,7 @@
       ],
       "frame": "The smoking ruins of a destroyed wooden factory in 1945 under a grey overcast sky: broken beams, twisted machines, ash in the air. The mechanic from the reference (now about 38, same round glasses, dusty overalls) stands in the rubble; beside him his wife from the reference holds his arm. Both stare silently at what is left.",
       "veo": "Slow push-in on their faces; dust drifts past; a charred beam creaks and falls in the background; she squeezes his hand and he closes his eyes. Sound: wind, creaking wood, a distant low rumble. No dialogue, no music.",
-      "vo": "Then the war destroyed his factory... and an earthquake took the next one.",
+      "vo": "[somber] Then the war destroyed his factory... [voice breaking] and an earthquake took the next one.",
       "vo_at": 0.4
     },
     {
@@ -85,7 +85,7 @@
       ],
       "frame": "A plain 1945 Japanese office. The mechanic from the reference (about 38, round glasses, worn suit jacket over his work shirt) shakes hands across a desk with the stern inspector from the reference, who is now older with grey hair and looks slightly smug. A document lies on the desk with no readable writing.",
       "veo": "They shake hands; the mechanic gives a tight, knowing smile while the inspector nods. Camera slowly arcs around them. Sound: quiet room tone, a clock ticking. No dialogue, no music.",
-      "vo": "So he sold what was left... to Toyota. The same company that rejected him.",
+      "vo": "[quiet, bitter] So he sold what was left... to Toyota. [ironic] The same company that rejected him.",
       "vo_at": 0.3
     },
     {
@@ -113,13 +113,13 @@
       ],
       "frame": "Same scene as the key-art reference: in 1946 post-war Japan the wife rides the bicycle with the small engine down a dusty street of patched wooden houses, laughing, a puff of exhaust behind her; the mechanic runs beside her waving; neighbours stare in amazement. Golden late-afternoon sun.",
       "veo": "She rides past laughing as the little engine putters loudly; neighbours point, gasp and start clapping; he runs alongside cheering, then stops, out of breath, and smiles at the camera. Tracking shot. Sound: a small two-stroke engine going bata-bata, laughter, applause. No words, no music.",
-      "vo": "Everyone wanted one. So he put his own name on it... Honda.",
+      "vo": "[warm, rising] Everyone wanted one. [proud] So he put his own name on it... [triumphant] Honda!",
       "vo_at": 0.6
     }
   ],
   "end": {
     "dur": 4.8,
-    "vo": "Soichiro Honda once said: success is ninety-nine percent failure.",
+    "vo": "[reflective, slow] Soichiro Honda once said... [emphatic] success is ninety-nine percent failure.",
     "lines": [
       "SUCCESS IS 99%",
       "FAILURE.",
