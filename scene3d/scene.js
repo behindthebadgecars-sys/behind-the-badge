@@ -29,7 +29,7 @@ function canvasTex(w, h, draw, repeat) {
 // ---------- renderer ----------
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H);
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.88;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.domElement.style.display = 'none';
 document.body.appendChild(renderer.domElement);
@@ -37,14 +37,14 @@ document.body.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-scene.fog = new THREE.Fog('#cfe3fb', 80, 520);
+scene.fog = new THREE.Fog('#b9d4f3', 140, 760);
 const camera = new THREE.PerspectiveCamera(50, W / H, 0.1, 2000);
 
 // ---------- sky ----------
-const sunDir = new THREE.Vector3(-0.45, 0.32, -0.83).normalize();
+const sunDir = new THREE.Vector3(0.55, 0.38, 0.74).normalize();
 const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 24), new THREE.ShaderMaterial({
   side: THREE.BackSide, depthWrite: false, fog: false,
-  uniforms: { top: { value: new THREE.Color('#1a4fae') }, hor: { value: new THREE.Color('#d4e8ff') }, sunDir: { value: sunDir } },
+  uniforms: { top: { value: new THREE.Color('#123f96') }, hor: { value: new THREE.Color('#b9d6f7') }, sunDir: { value: sunDir } },
   vertexShader: 'varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
   fragmentShader: `uniform vec3 top; uniform vec3 hor; uniform vec3 sunDir; varying vec3 vDir;
     void main(){ vec3 d = normalize(vDir); float h = clamp(d.y, 0.0, 1.0);
@@ -99,7 +99,8 @@ const fill = new THREE.DirectionalLight('#b5d2ff', 1.1); fill.position.set(6, 5,
 
 // ---------- materials ----------
 const M = {
-  silver: new THREE.MeshStandardMaterial({ color: '#dfe3e9', metalness: 0.9, roughness: 0.26 }),
+  silver: new THREE.MeshStandardMaterial({ color: '#cfd5dc', metalness: 1, roughness: 0.2 }),
+  paint: new THREE.MeshPhysicalMaterial({ color: '#0e2a5e', metalness: 0.35, roughness: 0.28, clearcoat: 1, clearcoatRoughness: 0.04 }),
   dark: new THREE.MeshStandardMaterial({ color: '#2a2d33', metalness: 0.7, roughness: 0.35 }),
   fabric: new THREE.MeshStandardMaterial({ color: '#efe5cf', roughness: 0.7 }),
   wood: new THREE.MeshStandardMaterial({ color: '#7d4f2b', roughness: 0.35, metalness: 0.05, transparent: true }),
@@ -113,8 +114,8 @@ const mesh = (geo, mat, x = 0, y = 0, z = 0) => { const m = new THREE.Mesh(geo, 
 const plane = new THREE.Group(); plane.position.y = 1.66; scene.add(plane);
 {
   const prof = [[0.04, -4.3], [0.22, -3.9], [0.42, -2.6], [0.66, -0.9], [0.8, 0.6], [0.84, 1.6], [0.84, 1.95], [0, 1.95]].map(([r, y]) => new THREE.Vector2(r, y));
-  const fus = mesh(new THREE.LatheGeometry(prof, 64), M.silver); fus.rotation.x = Math.PI / 2; plane.add(fus);
-  const cowl = mesh(new THREE.CylinderGeometry(0.88, 0.86, 0.55, 64), M.dark, 0, 0, 2.1); cowl.rotation.x = Math.PI / 2; plane.add(cowl);
+  const fus = mesh(new THREE.LatheGeometry(prof, 64), M.paint); fus.rotation.x = Math.PI / 2; plane.add(fus);
+  const cowl = mesh(new THREE.CylinderGeometry(0.88, 0.86, 0.55, 64), M.silver, 0, 0, 2.1); cowl.rotation.x = Math.PI / 2; plane.add(cowl);
   for (let i = 0; i < 7; i++) { // radial engine cylinders
     const a = i / 7 * Math.PI * 2, c = mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.42, 16), M.dark, Math.cos(a) * 0.95, Math.sin(a) * 0.95, 2.05);
     c.rotation.z = a - Math.PI / 2; plane.add(c);
@@ -163,26 +164,28 @@ const roundelTex = canvasTex(1024, 1024, (g, w) => {
 });
 const badge = new THREE.Group(); studio.add(badge);
 {
-  const ring = mesh(new THREE.CylinderGeometry(1.5, 1.5, 0.26, 128), new THREE.MeshStandardMaterial({ color: '#0c0d10', metalness: 0.55, roughness: 0.18 }));
+  const ring = mesh(new THREE.CylinderGeometry(1.5, 1.5, 0.26, 128), new THREE.MeshStandardMaterial({ color: '#08090b', metalness: 0.3, roughness: 0.3 }));
   ring.rotation.x = Math.PI / 2; badge.add(ring);
   badge.add(mesh(new THREE.TorusGeometry(1.5, 0.075, 24, 160), M.chrome, 0, 0, 0.1));
   badge.add(mesh(new THREE.TorusGeometry(0.98, 0.055, 24, 160), M.chrome, 0, 0, 0.14));
   badge.add(mesh(new THREE.CircleGeometry(0.96, 128), new THREE.MeshStandardMaterial({ map: roundelTex, roughness: 0.22, metalness: 0.15 }), 0, 0, 0.135));
 }
-const flagTex = canvasTex(1600, 1100, (g, w, h) => {  // Bavarian lozenges
+const flagTex = canvasTex(1600, 1100, (g, w, h) => {  // Bavarian lozenges (diamonds)
   g.fillStyle = '#ffffff'; g.fillRect(0, 0, w, h);
-  g.save(); g.translate(w / 2, h / 2); g.rotate(-0.42);
-  const s = 150; g.fillStyle = '#1f8fd8';
-  for (let i = -12; i < 12; i++) for (let j = -12; j < 12; j++) if ((i + j) % 2 === 0) g.fillRect(i * s, j * s * 0.62, s, s * 0.62);
-  g.restore();
+  const s = 170, v = 110; g.fillStyle = '#2b8ed6';
+  for (let j = -1; j < h / v * 2 + 2; j++) for (let i = -1; i < w / s + 2; i++) {
+    if (((j % 2) + 2) % 2) continue;                       // blue on even rows; odd rows = the white diamonds between
+    const cx = i * s, cy = j * v / 2;
+    g.beginPath(); g.moveTo(cx, cy - v / 2); g.lineTo(cx + s / 2, cy); g.lineTo(cx, cy + v / 2); g.lineTo(cx - s / 2, cy); g.closePath(); g.fill();
+  }
 });
 const flagGeo = new THREE.PlaneGeometry(12, 8, 80, 50); flagGeo.translate(6, 0, 0);
 const flagBase = flagGeo.attributes.position.array.slice();
-const flag = mesh(flagGeo, new THREE.MeshStandardMaterial({ map: flagTex, roughness: 0.6, side: THREE.DoubleSide }), -6, 0.6, -4.5);
+const flag = mesh(flagGeo, new THREE.MeshStandardMaterial({ map: flagTex, roughness: 0.85, side: THREE.DoubleSide }), -6, 0.6, -4.5);
 studio.add(flag);
-const key2 = new THREE.SpotLight('#ffffff', 900, 40, 0.6, 0.5, 2); key2.position.set(BADGE.x + 3, BADGE.y + 6, BADGE.z + 9);
+const key2 = new THREE.SpotLight('#ffffff', 260, 40, 0.6, 0.5, 2); key2.position.set(BADGE.x + 3, BADGE.y + 6, BADGE.z + 9);
 key2.target.position.copy(BADGE); scene.add(key2, key2.target);
-const rim2 = new THREE.PointLight('#7fb4ff', 140, 20, 2); rim2.position.set(BADGE.x - 4, BADGE.y + 3, BADGE.z - 2); scene.add(rim2);
+const rim2 = new THREE.PointLight('#7fb4ff', 60, 20, 2); rim2.position.set(BADGE.x - 4, BADGE.y + 3, BADGE.z - 2); scene.add(rim2);
 // floating sparks
 const sparkTex = canvasTex(64, 64, (g) => { const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); });
 const NS = 260, sparkBase = new Float32Array(NS * 3);
@@ -194,7 +197,7 @@ studio.add(sparks);
 // ---------- post ----------
 const composer = new EffectComposer(renderer); composer.setPixelRatio(1); composer.setSize(W, H);
 composer.addPass(new RenderPass(scene, camera));
-const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.32, 0.55, 0.88); composer.addPass(bloom);
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.2, 0.5, 0.93); composer.addPass(bloom);
 composer.addPass(new OutputPass());
 
 // ---------- timeline ----------
@@ -214,7 +217,7 @@ function update(t) {
   if (!inStudio) {
     let pos, look;
     if (t < T_DECEL) { const u = t / T_DECEL; pos = [lerp(3.6, 1.7, easeInOut(u)), lerp(0.75, 1.0, u), lerp(11.5, 7.6, easeInOut(u))]; look = [0.15, 2.05, 2.4]; }
-    else { const u = (t - T_DECEL) / (T_CUT - T_DECEL); pos = [lerp(0.5, 0.15, ease(u)), 1.7, lerp(7.4, 6.4, ease(u))]; look = [0, 1.85, 2.5]; }
+    else { const u = (t - T_DECEL) / (T_CUT - T_DECEL); pos = [lerp(0.6, 0.2, ease(u)), 1.8, lerp(10.4, 9.2, ease(u))]; look = [0, 1.55, 2.5]; }
     const [sx, sy] = shake(t, T_WRONG, 0.06);
     camera.position.set(pos[0] + sx, pos[1] + sy, pos[2]); camera.lookAt(look[0] + sx, look[1] + sy, look[2]);
   } else {
@@ -269,15 +272,16 @@ function overlay(t) {
   g.fillStyle = topShade; g.fillRect(0, 0, W, 640);
   g.save(); g.font = '700 30px Poppins'; g.fillStyle = 'rgba(255,255,255,0.75)'; g.textAlign = 'center'; g.fillText('BEHIND THE BADGE', W / 2, 92); g.restore();
   if (t < T_CUT) {
-    label('THE BMW LOGO', 300, 112, '#ffffff', pop(t / 0.35 + 0.35));
-    label('IS A PROPELLER?', 430, 112, '#ffb020', pop((t - 0.12) / 0.35 + 0.35));
+    const br = 1 + 0.025 * Math.sin(t * 5);
+    label('THE BMW LOGO', 300, 112, '#ffffff', br);
+    label('IS A PROPELLER?', 430, 112, '#ffb020', br);
     stamp('WRONG', T_WRONG, t, W / 2, 1380);
   } else {
     const k = t - T_CUT;
     g.save(); g.globalAlpha = clamp(1 - k / 0.25); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.restore();
     label("IT'S THE FLAG", 300, 112, '#ffffff', pop((t - 5.9) / 0.35));
     label('OF BAVARIA', 430, 112, '#5fb4ff', pop((t - 6.05) / 0.35));
-    label('Bayerische Motoren Werke', 1540, 52, '#ffffff', pop((t - 7.1) / 0.35));
+    label('BMW = Bayerische Motoren Werke', 1540, 52, '#ffffff', pop((t - 7.1) / 0.35));
     pill('SEND THIS TO A CAR FRIEND', 1700, 48, '#ff7a1a', pop((t - 8.2) / 0.35));
   }
 }
