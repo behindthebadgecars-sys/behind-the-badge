@@ -2,6 +2,10 @@
 
 Bijgehouden door de dagelijkse community-check. Nieuwste bovenaan. Claude plaatst zelf niets; Ray beslist.
 
+## 2026-12-18
+
+Geen reacties in TikTok Studio ("Nog geen reacties"), gecontroleerd om 06:40 UTC.
+
 ## 2026-12-17
 
 Geen reacties in TikTok Studio ("Nog geen reacties"), gecontroleerd om 15:55 UTC. Het berichtenoverzicht bevestigt dit: beide video's (6 en 7 dec) staan op 0 reacties.
