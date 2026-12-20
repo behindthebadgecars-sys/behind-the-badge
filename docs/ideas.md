@@ -2,6 +2,97 @@
 
 Nieuwste ronde bovenaan. Status per idee: 💡 idee · ✍️ in productie · ✅ gemaakt (zet het S-nummer erachter).
 
+## 20 december 2026 – 10 ideeën voor kerst tot eind januari (CES, Brussel, Detroit, Dakar)
+
+Uitgangspunten (docs/learnings.md, 7 en 14 dec): clou in de eerste zin met beweging en grote hooktekst vanaf frame 0; 30–45 s, altijd onder 55 s; share-trigger in de eerste 5 s en een vraag in het bijschrift; duels en "dat wist je niet" over bekende merken; kernwoorden (merknaam) in het bijschrift, want zoeken levert verkeer op. Idee 3 en 5 zijn als duel te framen.
+Kalender: kerst (idee 2 heeft een echte kerstkaart uit 1955), nieuwjaar (Lotus 75 jaar op 1 jan), CES Las Vegas 6–9 jan (mediadagen 4–5 jan, Waymo-keynote 5 jan; Kia, BMW, Ford en Geely stellen uit), Autosalon Brussel 8–17 jan, Dakar 9–23 jan (dit jaar van Portugal naar Marrakech, terug in Afrika), Detroit Auto Show (pers 14 jan, publiek 16–24 jan). Nieuws: Nissan onthulde op 14 dec een nieuwe Skyline met twin-turbo V6 en handbak; Fiat maakt dit jaar volgens een vakbond maar ~51.000 Fiat 500's. Jubileumjaar 2027: Nürburgring 100, Land Rover-schets 80, Lotus 75, Cadillac 125.
+Trends: TikTok-ontdekpagina's zijn niet uit te lezen (robots), dus geen nieuwe kijkcijfers. De Virlo-cijfers van 13 dec gelden nog (shock-statement-hooks, beweging in frame 1, ~39 s). Breed loopt de nostalgietrend "2026 is the new 2016" ([Wikipedia](https://en.wikipedia.org/wiki/2026_is_the_new_2016)): "terug naar vroeger"-verhalen passen in die stemming. Stijl nemen we niet over.
+Niet dubbel met: S01–S12, drafts S13–S21 (Rolls-Royce, Model T, Chevy, Aston, Mazda, Mitsubishi, Saab, Jaguar, Datsun), de Honda-pilot en alle 30 ideeën van 7 en 13 december hieronder (o.a. Dakar-ontstaan, Hyundai-logo, Volvo-naam, Ferrari/Ford, Maserati, Mini).
+
+Top 3 voor nu: **2** (kerst, plaatsen 22–24 dec), **1** (CES/zelfrijdende auto's, plaatsen 4–6 jan) en **3** (Ford-tegen-Cadillac-duel rond Detroit, 14–16 jan).
+
+### 1. De eerste zelfrijdende auto crashte op Broadway, en Houdini werd woedend 💡
+- **Hook:** "You think self-driving cars are new? This one crashed in 1925."
+- **Waarom nu:** CES 2027 (6–9 jan) heeft volgens de organisatie de grootste mobiliteitsafdeling ooit, met een Waymo-keynote op 5 jan. Robotaxi's zijn het gesprek van de week.
+- **Kernfeiten:** op 27 juli 1925 liet Houdina Radio Control in New York de auto "American Wonder" rijden zonder bestuurder: een tweede auto erachter stuurde hem per radio. Hij ging Broadway op en Fifth Avenue af, miste ternauwernood vrachtwagens en een melkkar en botste uiteindelijk op een auto (Jalopnik: met cameramensen erin). Twist: post voor uitvinder Francis Houdina belandde soms bij Harry Houdini. In juli 1925 stormde Houdini het kantoor binnen, beschuldigde het bedrijf van misbruik van zijn naam en sloeg meubels en een kroonluchter kapot. Hij kreeg een dagvaarding wegens wanordelijk gedrag; die verviel omdat de manager niet op de zitting kwam.
+- **Bronnen:** [Wikipedia – Houdina Radio Control](https://en.wikipedia.org/wiki/Houdina_Radio_Control) · [Jalopnik – The man who tested the first driverless car in 1925 had a bizarre feud with Harry Houdini](https://jalopnik.com/the-man-who-tested-the-first-driverless-car-in-1925-had-1792312207) · [Discover Magazine – The driverless car era began more than 90 years ago](https://discovermagazine.com/technology/the-driverless-car-era-began-more-than-90-years-ago)
+- **Hedgen:** JA. Het was op afstand bestuurd, niet echt "zelfrijdend": zeg "driverless" of "no one inside". Houdini's inbraak noemt Jalopnik "allegedly": "as the story goes, Houdini stormed in…". Zeg "summons", niet "arrested".
+- **Beeld:** jaren-20-straat in New York, lege auto zonder bestuurder die tussen koetsen en vrachtwagens slingert, een tweede auto erachter met een man met antenne; dan een goochelaar in pak die een kantoor binnenstormt. Geen namen of borden.
+
+### 2. Ford liet een dichteres een auto bedenken, en zij noemde hem "Utopian Turtletop" 💡
+- **Hook:** "Ford asked a poet to name a car. Her best idea? Utopian Turtletop."
+- **Waarom nu:** op 23 december 1955 stuurde Ford haar een kerstkaart "To our Favorite Turtletopper", met twee dozijn rozen. Een kerstverhaal van precies 71 jaar geleden. De Edsel wordt in 2027 70 jaar (sept. 1957).
+- **Kernfeiten:** in 1955 vroeg Fords afdeling marketingonderzoek dichteres Marianne Moore (winnares van de Pulitzerprijs) om een naam voor een nieuwe auto. Van oktober tot december stuurde ze tientallen voorstellen: Resilient Bullet, Mongoose Civique, Pastelogram, Andante con Moto, en op 8 december als laatste "Utopian Turtletop". Ford koos geen enkele: de auto werd de Edsel, naar Henry Fords zoon, en flopte. Share-trigger: "Send this to the friend who names everything."
+- **Bronnen:** [Letters of Note – May I submit Utopian Turtletop](https://news.lettersofnote.com/p/may-i-submit-utopian-turtletop) · [The Morgan Library – kerstkaart van David Wallace aan Marianne Moore, 23 dec 1955](https://www.themorgan.org/literary-historical/303116) · [Poetry Foundation – The Ford Fabergé, by Marianne Moore](https://www.poetryfoundation.org/poetry-news/63112/the-ford-faberge-by-marianne-moore)
+- **Hedgen:** nee, het staat in de gepubliceerde brieven. Zeg "one of the biggest flops", niet een exact verliesbedrag.
+- **Beeld:** typemachine die steeds gekkere namen tikt (los, zonder echte merknamen in beeld), schildpad met een autodak, rozen en een kerstkaart op een bureau, een lange ongemarkeerde jaren-50-auto die in de regen staat. Bijschrift-vraag: "Which name would you have picked?"
+
+### 3. Je Cadillac had een Ford moeten zijn 💡
+- **Hook:** "Your Cadillac was supposed to be a Ford."
+- **Waarom nu:** Detroit Auto Show (14–24 jan, Ford en GM doen mee). Cadillac wordt in 2027 125 jaar (augustus 1902). Merkduel, zoals de learnings vragen.
+- **Kernfeiten:** in november 1901 begon de Henry Ford Company. In maart 1902 vertrok Ford na ruzie met zijn geldschieters, met alleen zijn naam en 900 dollar. In augustus haalden de investeerders Henry Leland erbij om de fabriek te taxeren voor de verkoop. Leland overtuigde ze om door te gaan met zijn eigen motor, en het bedrijf werd Cadillac, naar de stichter van Detroit. Twist twee: Leland begon later Lincoln. Dat ging in 1921 failliet, en wie kocht het voor 12 miljoen dollar? Henry Ford, die de Lelands binnen enkele weken ontsloeg.
+- **Bronnen:** [Wikipedia – Henry Ford Company](https://en.wikipedia.org/wiki/Henry_Ford_Company) · [Hagerty – American frenemies: Cadillac and Lincoln were launched by the same man](https://www.hagerty.com/media/?p=4839)
+- **Hedgen:** licht. "Wraak" is onze interpretatie: zeg "And guess who bought it?" in plaats van "Ford took revenge". Bedragen en datums staan in de bronnen.
+- **Beeld:** split-screen-duel: jonge monteur loopt met een koffertje een fabriek uit, oudere man met witte baard loopt erin met een motor in zijn handen; later koopt de eerste man de fabriek van de tweede. Geen logo's.
+
+### 4. Niemand weet waarom Lotus Lotus heet 💡
+- **Hook:** "Nobody knows why Lotus is called Lotus. He took it to his grave."
+- **Waarom nu:** Lotus Engineering werd opgericht op 1 januari 1952: op nieuwjaarsdag 75 jaar. Plaatsen 31 dec of 1 jan.
+- **Kernfeiten:** Colin Chapman begon met zijn partners in een oude stal achter het Railway Hotel in Hornsey, Londen. Waarom "Lotus"? Chapman heeft het nooit verteld. Theorieën: de lotusbloem (zuiverheid), zijn koosnaampje "Lotus blossom" voor zijn vrouw Hazel, of "us lot" achterstevoren. Twist: de letters boven LOTUS in het logo zijn ACBC, zijn eigen initialen (Anthony Colin Bruce Chapman). Vraag in bijschrift: "Which theory do you believe?"
+- **Bronnen:** [Classic Team Lotus – The early years 1950s](https://classicteamlotus.co.uk/en/past/the-early-years-1950s) · [GG Lotus – The men who made Lotus (opgericht 1 jan 1952)](https://gglotus.org/ggtech/allenbros/body-allens.htm) · [Mail on Sunday via PressReader – Lotus: its route to iconic status](https://www.pressreader.com/uk/the-mail-on-sunday/20180902/283910228779298) · [Rewind & Capture – Lotus-naam en ACBC](https://www.rewindandcapture.com/?p=6897) · [Grace's Guide – Lotus Engineering Co](https://gracesguide.co.uk/Lotus_Engineering_Co)
+- **Hedgen:** JA, het hele verhaal draait om onzekerheid: "One theory says… another says…". ACBC is goed onderbouwd, maar haal voor productie nog een tweede bron voor de initialen (bijv. Lotus' eigen erfgoedpagina).
+- **Beeld:** oude stal met een klein lichtgewicht raceautootje, een lotusbloem die opengaat, vier letters die als puzzelstukjes op hun plek vallen (geen echt logo). Geen tekst/borden.
+
+### 5. Godzilla is geen Japanse bijnaam, die kwam uit Australië 💡
+- **Hook:** "You know this car as Godzilla. Japan didn't name it."
+- **Waarom nu:** Nissan onthulde op 14 december een nieuwe Skyline (twin-turbo V6, optionele handbak, verkoop vanaf voorjaar 2027). Groot nieuws bij autofans.
+- **Kernfeiten:** de Skyline debuteerde in 1957, niet bij Nissan maar bij Prince, een bedrijf met wortels in vliegtuigbouwer Tachikawa en genoemd naar kroonprins Akihito (1952). Pas in 1966 fuseerde Prince met Nissan. De bijnaam "Godzilla" ontstond in juli 1989 bij het Australische blad Wheels: een journalist stelde "Obakemono!" (monster) als coverkop voor, de hoofdredacteur vond dat te vreemd en zei "What, like Godzilla?". Aanleiding: de R32 GT-R won alles in het Australische touring car-kampioenschap.
+- **Bronnen:** [Nissan – persbericht nieuwe Skyline (14 dec 2026)](https://global.nissannews.com/en/releases/261214-01-j) · [Wikipedia – Prince Motor Company](https://en.wikipedia.org/wiki/Prince_Motor_Company) · [WhichCar/Wheels – How Godzilla got its name](https://www.whichcar.com.au/features/how-godzilla-got-its-name) · [SlashGear – Why is the Nissan GT-R called Godzilla?](https://www.slashgear.com/1765380/nissan-gt-r-godzilla-name-explained/)
+- **Hedgen:** licht. Het redactiegesprek komt uit Wheels zelf: "as Wheels tells it…". Zeg niet dat de Skyline van de nieuwe generatie "GT-R" heet.
+- **Beeld:** monsterschaduw over een racecircuit, dan een redactiekamer met een tijdschriftomslag zonder tekst, daarna een ongemarkeerde vierkante sportsedan met vier ronde achterlichten. Geen logo's of echte omslag.
+
+### 6. Het zwaarste circuit ter wereld werd gebouwd om banen te maken 💡
+- **Hook:** "The world's scariest racetrack was a job program."
+- **Waarom nu:** de Nürburgring wordt in 2027 100 jaar (eerste races 19 juni 1927); het jubileumjaar begint over twee weken, en fabrikanten testen er al hun nieuwe modellen.
+- **Kernfeiten:** in de jaren 20 had Duitsland geen echt racecircuit; de Eifelrennen werden op openbare bergwegen verreden. Districtsbestuurder Otto Creuz stelde een circuit voor dat ook banen en welvaart moest brengen naar de arme Eifel. De overheid investeerde zo'n 15 miljoen Reichsmark. Het oorspronkelijke circuit was ruim 28 km (Nordschleife ~22,8 km + Südschleife), met meer dan 170 bochten en bijna 300 m hoogteverschil per ronde. Bomen en heggen groeiden zo dicht langs de baan dat Jackie Stewart hem "The Green Hell" noemde.
+- **Bronnen:** [evo – Birth of an icon: 1927, the Nürburgring](https://www.evo.co.uk/features/features/236701/birth_of_an_icon_1927_the_nrburgring.html) · [Pirelli – The Nürburgring turns 100](https://www.pirelli.com/global/en-ww/road/cars/nurburgring-turns-100-182431/)
+- **Hedgen:** licht. Lengtes verschillen per bron (evo 14,1 + 4,8 mijl, Pirelli 22 km origineel): noem één getal ("over 170 corners") en geen exacte km. Opening: Pirelli 18 juni, evo 19 juni: zeg "June 1927".
+- **Beeld:** arbeiders met scheppen in een bebost heuvellandschap, een middeleeuwse burcht op de achtergrond, dan een ongemarkeerde jaren-60-raceauto die tussen dichte groene bomen door een bocht scheurt in de regen.
+
+### 7. Je Kia begon als een fietszadel 💡
+- **Hook:** "Your Kia started as a bicycle seat."
+- **Waarom nu:** Kia werd in december 1944 opgericht (deze maand 82 jaar) en staat op CES 2027 (6–9 jan) tussen de grote namen. Bekend merk, "dat wist je niet"-format.
+- **Kernfeiten:** Kia begon in december 1944 als Kyungsung Precision Industry in Seoul en maakte fietsonderdelen: banden, pedalen, zadels. De eerste export (1949) waren Koreaanse fietszadels naar Hongkong. In 1952 kwam de Samchully, de eerste fiets van Korea; de naam staat voor de lengte van het hele Koreaanse schiereiland, als wens voor hereniging. Datzelfde jaar werd het bedrijf Kia Industries; volgens Kia zelf betekent 起亞 "rising from Asia to the world".
+- **Bronnen:** [Kia Heritage Archive – History chapter 1](https://worldwide.kia.com/en/brand/our-brand/heritage/history/chapter-1) · [Kia Europe – Kia's history](https://www.kia.com/eu/about-kia/kia-company/history-3/)
+- **Hedgen:** licht. De maand waarin de Samchully uitkwam en de naam veranderde verschilt (Kia Heritage: feb/maart 1952, Kia Europe: april): zeg alleen "in 1952". De naambetekenis komt alleen van Kia zelf: zeg "Kia says the name means…".
+- **Beeld:** werkplaats met fietszadels en wielen aan de muur, een fiets die over een lange weg rijdt van het zuiden naar het noorden van een kaart (zonder tekst), dan via een morph een moderne ongemarkeerde SUV.
+
+### 8. Deze Nederlandse auto reed achteruit net zo hard als vooruit 💡
+- **Hook:** "This car was as fast in reverse as forward."
+- **Waarom nu:** Autosalon Brussel (8–17 jan), het grootste autosalon van de Lage Landen, en een Nederlands verhaal voor Ray's eigen publiek. Lekker absurd: geschikt als share ("Send this to the friend who can't reverse park").
+- **Kernfeiten:** DAF bracht in 1958 de Variomatic op de markt (eerst in de DAF 600): een automaat met riemen en zonder vaste versnellingen. Daardoor kon een DAF achteruit ongeveer even snel als vooruit. In Nederland werden oude DAF's achteruit geracet, onder meer op Zandvoort: rijders keken via spiegels en over hun schouder, met veel crashes. Bij de Nederlandse kampioenschappen achteruitrijden moesten de DAF's in een eigen klasse, omdat geen andere auto ze bijhield.
+- **Bronnen:** [Wikipedia – Variomatic](https://en.wikipedia.org/wiki/Variomatic) · [Goodwood – The four weirdest motorsport series you've never seen](https://www.goodwood.com/grr/race/historic/2019/5/axons-automotive-anorak-the-four-weirdest-motorsport-series-youve-never-seen/) · [BangShift – Reverse DAF racing](https://bangshift.com/?p=426228)
+- **Hedgen:** JA, licht. Goodwood noemt "up to about 80 mph" achteruit; dat getal hangt af van het model, dus zeg "almost as fast". Wikipedia noemt geen verbod: zeg niet "banned". Een ongeveer-tijdlijn ("until the late 1980s") volgens Goodwood.
+- **Beeld:** kleine ronde jaren-60-auto's (ongemarkeerd) die achterstevoren over een circuit in de duinen scheuren, bestuurders die over hun schouder kijken, een paar die tegen elkaar botsen. Grote hooktekst: REVERSE ONLY.
+
+### 9. De Land Rover werd getekend in het zand op een strand 💡
+- **Hook:** "The first Land Rover was drawn in the sand."
+- **Waarom nu:** de oorsprong gaat terug tot 1947, dus 2027 is 80 jaar; de nieuwe Defender is populair, en "terug naar het begin" past bij de nostalgietrend.
+- **Kernfeiten:** Rover-ontwerper Maurice Wilks gebruikte een oude Amerikaanse legerjeep op zijn boerderij op Anglesey. Toen zijn broer Spencer vroeg wat hij moest doen als die versleten was, tekende Maurice op het strand van Red Wharf Bay de omtrek van een nieuwe terreinwagen in het zand. Twist: na de oorlog was staal op de bon, en aluminium was er genoeg, dus werden de carrosserie en zelfs de stoelen van aluminium. Het eerste model kwam in april 1948.
+- **Bronnen:** [CAR Magazine – Events that rocked the car world: the Land Rover is born](https://carmagazine.co.uk/car-news/motoring-issues/2015/events-that-rocked-the-car-world-the-land-rover-is-born-car-january-2016) · [RoverParts – Chasing the early history of Land Rover in Wales](https://www.roverparts.com/roverlog-news-blog/chasing-the-early-history-of-land-rover-in-wales/) · [ITV Wales – Conceived on Anglesey](https://itv.com/news/wales/update/2016-01-29/conceived-on-anglesey-land-rover-defender-production-ends-today)
+- **Hedgen:** JA. De zandtekening is een geliefd oprichtingsverhaal (ITV noemt alleen het ontwerp op Red Wharf Bay); zeg "as the story goes, he drew it in the sand". Jaar: "late 1946 or 1947", zeg "after the war".
+- **Beeld:** twee broers op een leeg strand bij eb, een stok die de vorm van een hoekige terreinwagen in het zand trekt, de golf die eroverheen spoelt, en uit het water rijdt een ongemarkeerde hoekige 4x4. Geen logo's.
+
+### 10. Deze Fiat werd genoemd naar Mickey Mouse 💡
+- **Hook:** "This Fiat was named after Mickey Mouse."
+- **Waarom nu:** de Topolino werd gelanceerd in juni 1936, dus 2026 is zijn 90e jaar (laatste kans), en de Fiat 500 ligt in het nieuws (vakbond: dit jaar maar ~51.000 gebouwd). De "Nuova 500" wordt in 2027 70 jaar.
+- **Kernfeiten:** de eerste Fiat 500 (1936–1955) was een van de kleinste auto's van zijn tijd, met een 569 cc-motor van 13 pk. Officieel heette hij gewoon 500, maar Italianen noemden hem "Topolino": "muisje", en de Italiaanse naam van Mickey Mouse. Ingenieur Dante Giacosa was toen 29. Er werden bijna 520.000 verkocht, en hij speelt mee in Roman Holiday (1953) met Audrey Hepburn.
+- **Bronnen:** [Wikipedia – Fiat 500 "Topolino"](https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22) · [Simanaitis Says – Fiat's mouse, the 500 Topolino](https://simanaitissays.com/2015/04/15/fiats-mouse-the-500-topolino/) · [Daily Kanban – nieuws 14 dec 2026 (Fiat 500-productie)](https://dailykanban.com/2026/12/14/monday-morning-auto-news-dec-14-2026-volkswagen-loses-1-25bn-indian-tax-appeal-chery-nio-jac-plan-to-form-new-jv-nissan-bets-on-retro-skyline-more/)
+- **Hedgen:** licht. Het was een bijnaam, geen officiële naam en geen samenwerking met Disney: zeg "Italians nicknamed it". Geen Disney-figuur in beeld (auteursrecht, zie regels).
+- **Beeld:** piepklein rond jaren-30-autootje (ongemarkeerd) in een Italiaanse straat, een echte (gewone) muis die ernaast meeloopt voor de schaalgrap, filmset met een zwart-witcamera. Geen tekenfilmfiguren.
+
+---
+
 ## 13 december 2026 – 10 ideeën voor kerst, oud en nieuw en half januari
 
 Uitgangspunten (docs/learnings.md, 7 dec): de eerste seconde beslist, dus beweging en een grote hooktekst vanaf frame 0; 30–45 s en altijd onder 55 s; een share-trigger in de eerste 5 s en een vraag in het bijschrift; merkduels en verrassende twists werken. Idee 2, 5 en 10 zijn als duel te framen.
